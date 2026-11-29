@@ -13,6 +13,39 @@
 
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/site.css?v=site-evidence-dossier-20261129-r4">
+<script id="portfolio-live-viewport-probe">
+(()=> {
+ const params=new URLSearchParams(location.search);
+ if(!params.has('debugViewport')) return;
+ const css=document.createElement('style');
+ css.textContent='#viewport-probe{position:fixed;z-index:2147483647;left:8px;right:8px;bottom:8px;max-height:48vh;overflow:auto;background:#111214;color:#fff;border:2px solid #ff5a1f;padding:12px;font:12px/1.45 ui-monospace,monospace;box-shadow:0 4px 30px #0008}#viewport-probe button{padding:8px;margin:4px 6px 8px 0}#viewport-probe pre{white-space:pre-wrap;overflow-wrap:anywhere;margin:4px 0}';
+ document.head.appendChild(css);
+ const box=document.createElement('section');box.id='viewport-probe';
+ box.innerHTML='<b>LIVE PORTFOLIO VIEWPORT DIAGNOSTIC</b><br><button id="vp-scan">Run scan</button><button id="vp-copy">Copy report</button><pre id="vp-out">Preparing scan…</pre>';
+ document.body.appendChild(box);
+ let report;
+ const px=n=>Math.round(n*100)/100;
+ const label=e=>e.tagName.toLowerCase()+(e.id?'#'+e.id:'')+(e.classList&&e.classList.length?'.'+[...e.classList].slice(0,4).join('.'):'' );
+ function scan(){
+  const root=document.documentElement,body=document.body,iw=innerWidth,cw=root.clientWidth;
+  const rows=[];
+  for(const el of document.querySelectorAll('body *')){
+   if(box.contains(el))continue;
+   const cs=getComputedStyle(el),r=el.getBoundingClientRect();
+   if(cs.display==='none'||cs.visibility==='hidden'||(!r.width&&!r.height))continue;
+   if(r.right>cw+1||r.left< -1){
+    rows.push({element:label(el),left:px(r.left),right:px(r.right),width:px(r.width),excessRight:px(r.right-cw),position:cs.position,display:cs.display,overflowX:cs.overflowX,transform:cs.transform,whiteSpace:cs.whiteSpace});
+   }
+  }
+  rows.sort((a,b)=>Math.max(b.excessRight,-b.left)-Math.max(a.excessRight,-a.left));
+  report={timestamp:new Date().toISOString(),url:location.href,userAgent:navigator.userAgent,viewport:{innerWidth:iw,innerHeight,documentClientWidth:cw,documentScrollWidth:root.scrollWidth,horizontalOverflow:root.scrollWidth-cw,screenWidth:screen.width,devicePixelRatio,visualViewportWidth:visualViewport?px(visualViewport.width):null,visualViewportScale:visualViewport?visualViewport.scale:null},root:{htmlWidth:getComputedStyle(root).width,bodyWidth:getComputedStyle(body).width,bodyScrollWidth:body.scrollWidth},elementsOutsideViewport:rows.slice(0,50),note:root.scrollWidth===cw?'No document-level horizontal overflow detected.':'Document is wider than its client viewport.'};
+  document.getElementById('vp-out').textContent=JSON.stringify(report,null,2);
+ }
+ document.getElementById('vp-scan').addEventListener('click',scan);
+ document.getElementById('vp-copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(JSON.stringify(report,null,2));document.getElementById('vp-copy').textContent='Copied'}catch(e){document.getElementById('vp-copy').textContent='Copy unavailable — select report'}});
+ setTimeout(scan,500);
+})();
+</script>
 </head>
 <body class="page-transition">
 <header class="nav"><div class="wrap navin">
