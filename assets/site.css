@@ -190,21 +190,25 @@ img,svg,video,iframe{max-width:100%}
   max-width: 100%;
 }
 .phone-layout .wrap {
-  width: calc(100% - 32px) !important;
+  width: calc(var(--phone-screen-width, 384px) - 32px) !important;
   max-width: 1320px;
   min-width: 0;
-  margin-inline: auto;
+  margin-left: 16px !important;
+  margin-right: 0 !important;
 }
 .phone-layout .nav {
-  width: calc(100% - 24px) !important;
+  width: calc(var(--phone-screen-width, 384px) - 24px) !important;
   max-width: 1320px;
   min-width: 0;
-  margin-inline: auto;
+  margin-left: 12px !important;
+  margin-right: 0 !important;
 }
 .phone-layout .nav > .wrap {
   width: 100% !important;
   max-width: none;
   min-width: 0;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
   padding-inline: 12px;
 }
 .phone-layout .navin {gap:10px}
