@@ -95,7 +95,7 @@
  const params=new URLSearchParams(location.search);
  if(!params.has('debugViewport')) return;
  const css=document.createElement('style');
- css.textContent='#viewport-probe{position:fixed;z-index:2147483647;left:8px;right:8px;bottom:8px;max-height:48vh;overflow:auto;background:#111214;color:#fff;border:2px solid #ff5a1f;padding:12px;font:12px/1.45 ui-monospace,monospace;box-shadow:0 4px 30px #0008}#viewport-probe button{padding:8px;margin:4px 6px 8px 0}#viewport-probe pre{white-space:pre-wrap;overflow-wrap:anywhere;margin:4px 0}';
+ css.textContent='#viewport-probe{position:fixed;z-index:2147483647;left:8px;right:8px;bottom:8px;max-height:58vh;overflow:auto;background:#111214;color:#fff;border:2px solid #ff5a1f;padding:12px;font:12px/1.45 ui-monospace,monospace;box-shadow:0 4px 30px #0008}#viewport-probe button{padding:8px;margin:4px 6px 8px 0}#viewport-probe pre{white-space:pre-wrap;overflow-wrap:anywhere;margin:4px 0}';
  document.head.appendChild(css);
  const box=document.createElement('section');box.id='viewport-probe';
  box.innerHTML='<b>LIVE PORTFOLIO VIEWPORT DIAGNOSTIC</b><br><button id="vp-scan">Run scan</button><button id="vp-copy">Copy report</button><pre id="vp-out">Preparing scan…</pre>';
@@ -104,18 +104,24 @@
  const px=n=>Math.round(n*100)/100;
  const label=e=>e.tagName.toLowerCase()+(e.id?'#'+e.id:'')+(e.classList&&e.classList.length?'.'+[...e.classList].slice(0,4).join('.'):'' );
  function scan(){
-  const root=document.documentElement,body=document.body,iw=innerWidth,cw=root.clientWidth;
+  const root=document.documentElement,body=document.body,vv=window.visualViewport;
+  const iw=window.innerWidth,cw=root.clientWidth,visibleLeft=vv?vv.offsetLeft:0,visibleRight=visibleLeft+(vv?vv.width:iw);
+  const selectors=['body','main','.nav','.nav > .wrap','.hero','.hero-copy','.readout','.about-band','.tools-panel','.section','.service-grid','.service-card'];
+  const boxes=selectors.flatMap(sel=>[...document.querySelectorAll(sel)].map(el=>{
+   const r=el.getBoundingClientRect(),cs=getComputedStyle(el);
+   return {selector:sel,element:label(el),left:px(r.left),right:px(r.right),width:px(r.width),clientWidth:el.clientWidth,scrollWidth:el.scrollWidth,computedWidth:cs.width,minWidth:cs.minWidth,maxWidth:cs.maxWidth,marginLeft:cs.marginLeft,marginRight:cs.marginRight,display:cs.display,gridTemplateColumns:cs.gridTemplateColumns,position:cs.position,transform:cs.transform};
+  }));
   const rows=[];
   for(const el of document.querySelectorAll('body *')){
    if(box.contains(el))continue;
    const cs=getComputedStyle(el),r=el.getBoundingClientRect();
    if(cs.display==='none'||cs.visibility==='hidden'||(!r.width&&!r.height))continue;
-   if(r.right>cw+1||r.left< -1){
-    rows.push({element:label(el),left:px(r.left),right:px(r.right),width:px(r.width),excessRight:px(r.right-cw),position:cs.position,display:cs.display,overflowX:cs.overflowX,transform:cs.transform,whiteSpace:cs.whiteSpace});
+   if(r.right>visibleRight+1||r.left<visibleLeft-1){
+    rows.push({element:label(el),left:px(r.left),right:px(r.right),width:px(r.width),outsideLeft:px(Math.max(0,visibleLeft-r.left)),outsideRight:px(Math.max(0,r.right-visibleRight)),position:cs.position,display:cs.display,overflowX:cs.overflowX,transform:cs.transform,whiteSpace:cs.whiteSpace});
    }
   }
-  rows.sort((a,b)=>Math.max(b.excessRight,-b.left)-Math.max(a.excessRight,-a.left));
-  report={timestamp:new Date().toISOString(),url:location.href,userAgent:navigator.userAgent,viewport:{innerWidth:iw,innerHeight,documentClientWidth:cw,documentScrollWidth:root.scrollWidth,horizontalOverflow:root.scrollWidth-cw,screenWidth:screen.width,devicePixelRatio,visualViewportWidth:visualViewport?px(visualViewport.width):null,visualViewportScale:visualViewport?visualViewport.scale:null},root:{htmlWidth:getComputedStyle(root).width,bodyWidth:getComputedStyle(body).width,bodyScrollWidth:body.scrollWidth},elementsOutsideViewport:rows.slice(0,50),note:root.scrollWidth===cw?'No document-level horizontal overflow detected.':'Document is wider than its client viewport.'};
+  rows.sort((a,b)=>Math.max(b.outsideRight,b.outsideLeft)-Math.max(a.outsideRight,a.outsideLeft));
+  report={timestamp:new Date().toISOString(),url:location.href,userAgent:navigator.userAgent,deviceClass:{htmlClasses:root.className,phoneLayoutActive:root.classList.contains('phone-layout'),screenWidth:screen.width,screenHeight:screen.height,cssPhoneWidth:root.style.getPropertyValue('--phone-screen-width')||'(not set; CSS fallback applies)'},viewport:{innerWidth:iw,innerHeight:window.innerHeight,documentClientWidth:cw,documentScrollWidth:root.scrollWidth,horizontalDocumentOverflow:root.scrollWidth-cw,visualViewportWidth:vv?px(vv.width):null,visualViewportOffsetLeft:vv?px(vv.offsetLeft):null,visualViewportScale:vv?vv.scale:null,visualViewportRight:px(visibleRight),devicePixelRatio},root:{htmlWidth:getComputedStyle(root).width,bodyWidth:getComputedStyle(body).width,bodyScrollWidth:body.scrollWidth},homepageElementBoxes:boxes,elementsOutsideVisibleViewport:rows.slice(0,35),note:'Compare homepage element right edges to visualViewportRight, not only documentClientWidth.'};
   document.getElementById('vp-out').textContent=JSON.stringify(report,null,2);
  }
  document.getElementById('vp-scan').addEventListener('click',scan);
