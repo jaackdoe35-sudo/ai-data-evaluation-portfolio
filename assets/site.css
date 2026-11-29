@@ -172,33 +172,71 @@ img,svg,video,iframe{max-width:100%}
 }
 
 
-/* Device-width fallback for mobile browsers requesting the desktop viewport.
-   Keep the layout tied to the phone's usable width when "Desktop site" is enabled. */
-@media screen and (max-device-width: 720px) and (orientation: portrait) {
+
+/* Touch-device layout fallback.
+   Desktop-site mode can widen the browser's layout viewport while the physical
+   screen remains a phone. Use the input-device capability to retain a readable
+   single-column phone layout without relying on max-width breakpoints. */
+@media (pointer: coarse) and (hover: none) {
   html, body {
     width: 100%;
     min-width: 0;
     max-width: 100%;
   }
-  body {
+  body, main {
     margin-inline: 0;
-  }
-  main {
     width: 100%;
     min-width: 0;
     max-width: 100%;
   }
   .wrap {
-    width: calc(100vw - 36px) !important;
+    width: calc(100% - 32px) !important;
     max-width: 1320px;
     min-width: 0;
     margin-inline: auto;
   }
   .nav {
-    width: calc(100vw - 24px) !important;
+    width: calc(100% - 24px) !important;
     max-width: 1320px;
     min-width: 0;
     margin-inline: auto;
+  }
+  .nav > .wrap {
+    width: 100% !important;
+    max-width: none;
+    padding-inline: 12px;
+  }
+  .navin {
+    gap: 10px;
+  }
+  .nav .menu {
+    display: block;
+    flex: 0 0 40px;
+  }
+  .nav .navcta {
+    display: none;
+  }
+  .nav .links {
+    display: none;
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 64px;
+    width: 100%;
+    min-width: 0;
+    padding: 18px 22px;
+    background: rgba(255,255,255,.98);
+    border: 1px solid var(--line);
+    border-radius: 3px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+  }
+  .nav .links.open {
+    display: flex;
+  }
+  .nav .links a {
+    font-size: 13px;
   }
   .hero,
   .about-band,
@@ -208,27 +246,36 @@ img,svg,video,iframe{max-width:100%}
   .assessment-grid {
     grid-template-columns: minmax(0, 1fr);
   }
+  .hero {
+    gap: 24px;
+    padding-block: 40px 30px;
+  }
   .service-grid,
   .disc-grid,
-  .stats,
-  .arena-grid,
-  .hub-stats,
-  .panel-grid,
-  .case-grid,
-  .case-kpis,
   .related-grid,
   .case-jumps,
-  .guide-steps,
-  .assessment-steps,
-  .process-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+  .guide-steps {
+    grid-template-columns: minmax(0, 1fr);
   }
   .project-grid,
   .project-list,
   .cards,
   .evidence-grid,
-  .contact-grid {
+  .contact-grid,
+  .case-grid,
+  .panel-grid {
     grid-template-columns: minmax(0, 1fr);
+  }
+  .stats,
+  .arena-grid,
+  .hub-stats,
+  .case-kpis,
+  .assessment-steps,
+  .process-grid,
+  .mini-stats,
+  .readout-grid,
+  .readout-major {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
   .hero-copy,
   .readout,
@@ -242,9 +289,16 @@ img,svg,video,iframe{max-width:100%}
   .case-panel,
   .assessment-card,
   .stat,
-  .arena-number {
+  .arena-number,
+  .case-kpi,
+  .process-grid > div,
+  .readout-grid > div,
+  .readout-major > div {
     min-width: 0;
     max-width: 100%;
+  }
+  .tools-panel {
+    width: calc(100% - 32px) !important;
   }
   .toolsplit {
     display: grid;
@@ -263,24 +317,5 @@ img,svg,video,iframe{max-width:100%}
     max-width: 100%;
     overflow-x: auto;
     overscroll-behavior-inline: contain;
-  }
-}
-@media screen and (max-device-width: 440px) and (orientation: portrait) {
-  .service-grid,
-  .disc-grid,
-  .related-grid,
-  .case-jumps,
-  .guide-steps {
-    grid-template-columns: minmax(0, 1fr);
-  }
-  .readout {
-    padding: 16px;
-  }
-  .readout-major > div {
-    padding-right: 8px;
-  }
-  .readout-major > div + div,
-  .readout-grid > div:nth-child(2n) {
-    padding-left: 8px;
   }
 }
