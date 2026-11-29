@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Viewport diagnostic · Patrick Tobe</title>
+<style>
+:root{color-scheme:light;--ink:#15161a;--paper:#f3f3f0;--line:#d9d9d4;--accent:#ff5a1f}
+*{box-sizing:border-box}body{margin:0;padding:22px;background:var(--paper);color:var(--ink);font:14px/1.55 system-ui,sans-serif}
+main{max-width:900px;margin:auto}h1{font-size:23px;margin:0 0 8px}p{color:#5c5f6b}button{padding:12px 16px;margin:6px 8px 12px 0;border:1px solid var(--line);background:#fff;color:var(--ink);font-weight:600}button.primary{background:var(--ink);color:white}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#fff;border:1px solid var(--line);padding:14px;min-height:200px;font:12px/1.5 ui-monospace,monospace}small{color:#5c5f6b}
+</style>
+</head>
+<body>
+<main>
+<h1>Portfolio viewport diagnostic</h1>
+<p>This temporary test reads the browser viewport and identifies rendered elements extending beyond its right or left edge. It does not change the portfolio layout or collect personal data.</p>
+<button class="primary" id="scan">Run diagnostic</button><button id="copy">Copy report</button>
+<pre id="report">Running initial scan…</pre>
+<small>Run once with Desktop site off and again with Desktop site on. Keep the browser menu closed during each scan.</small>
+</main>
+<script>
+(()=> {
+const out=document.getElementById('report');
+const px=n=>Math.round(n*100)/100;
+const path=e=>{
+ let s=e.tagName.toLowerCase();
+ if(e.id)s+='#'+e.id;
+ if(e.classList&&e.classList.length)s+='.'+[...e.classList].slice(0,4).join('.');
+ return s;
+};
+function scan(){
+ const root=document.documentElement,body=document.body;
+ const iw=window.innerWidth, cw=root.clientWidth, sw=root.scrollWidth;
+ const rows=[];
+ for(const el of document.querySelectorAll('body *')){
+  const cs=getComputedStyle(el);
+  if(cs.display==='none'||cs.visibility==='hidden')continue;
+  const r=el.getBoundingClientRect();
+  if(r.width===0&&r.height===0)continue;
+  const left=r.left, right=r.right;
+  if(right>cw+1||left< -1){
+   rows.push({
+    excessRight:px(right-cw),excessLeft:px(Math.max(0,-left)),
+    element:path(el),left:px(left),right:px(right),width:px(r.width),
+    position:cs.position,display:cs.display,overflowX:cs.overflowX,
+    transform:cs.transform,whiteSpace:cs.whiteSpace
+   });
+  }
+ }
+ rows.sort((a,b)=>Math.max(b.excessRight,b.excessLeft)-Math.max(a.excessRight,a.excessLeft));
+ const report={
+  timestamp:new Date().toISOString(),
+  userAgent:navigator.userAgent,
+  viewport:{
+   innerWidth:iw,innerHeight:window.innerHeight,
+   documentClientWidth:cw,documentScrollWidth:sw,
+   horizontalOverflow:sw-cw,
+   screenWidth:screen.width,screenAvailWidth:screen.availWidth,
+   devicePixelRatio:window.devicePixelRatio,
+   visualViewportWidth:window.visualViewport?px(window.visualViewport.width):null,
+   visualViewportScale:window.visualViewport?window.visualViewport.scale:null
+  },
+  root:{
+   htmlWidth:getComputedStyle(root).width,htmlMinWidth:getComputedStyle(root).minWidth,
+   bodyWidth:getComputedStyle(body).width,bodyMinWidth:getComputedStyle(body).minWidth,
+   bodyScrollWidth:body.scrollWidth
+  },
+  elementsOutsideViewport:rows.slice(0,35),
+  note:sw===cw?'No document-level horizontal overflow detected.': 'Document is wider than its client viewport.'
+ };
+ window.__portfolioViewportDiagnostic=report;
+ out.textContent=JSON.stringify(report,null,2);
+}
+document.getElementById('scan').addEventListener('click',scan);
+document.getElementById('copy').addEventListener('click',async()=>{
+ try{await navigator.clipboard.writeText(JSON.stringify(window.__portfolioViewportDiagnostic,null,2));document.getElementById('copy').textContent='Copied';}
+ catch(e){out.focus?.();document.getElementById('copy').textContent='Copy unavailable — select report';}
+});
+setTimeout(scan,350);
+})();
+</script>
+</body>
+</html>
