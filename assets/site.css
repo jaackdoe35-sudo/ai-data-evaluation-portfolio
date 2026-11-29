@@ -173,149 +173,118 @@ img,svg,video,iframe{max-width:100%}
 
 
 
-/* Touch-device layout fallback.
-   Desktop-site mode can widen the browser's layout viewport while the physical
-   screen remains a phone. Use the input-device capability to retain a readable
-   single-column phone layout without relying on max-width breakpoints. */
-@media (pointer: coarse) and (hover: none) {
-  html, body {
-    width: 100%;
-    min-width: 0;
-    max-width: 100%;
-  }
-  body, main {
-    margin-inline: 0;
-    width: 100%;
-    min-width: 0;
-    max-width: 100%;
-  }
-  .wrap {
-    width: calc(100% - 32px) !important;
-    max-width: 1320px;
-    min-width: 0;
-    margin-inline: auto;
-  }
-  .nav {
-    width: calc(100% - 24px) !important;
-    max-width: 1320px;
-    min-width: 0;
-    margin-inline: auto;
-  }
-  .nav > .wrap {
-    width: 100% !important;
-    max-width: none;
-    padding-inline: 12px;
-  }
-  .navin {
-    gap: 10px;
-  }
-  .nav .menu {
-    display: block;
-    flex: 0 0 40px;
-  }
-  .nav .navcta {
-    display: none;
-  }
-  .nav .links {
-    display: none;
-    position: absolute;
-    left: 0;
-    right: 0;
-    top: 64px;
-    width: 100%;
-    min-width: 0;
-    padding: 18px 22px;
-    background: rgba(255,255,255,.98);
-    border: 1px solid var(--line);
-    border-radius: 3px;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 14px;
-  }
-  .nav .links.open {
-    display: flex;
-  }
-  .nav .links a {
-    font-size: 13px;
-  }
-  .hero,
-  .about-band,
-  .toolsplit,
-  .vuln-layout,
-  .network-panel,
-  .assessment-grid {
-    grid-template-columns: minmax(0, 1fr);
-  }
-  .hero {
-    gap: 24px;
-    padding-block: 40px 30px;
-  }
-  .service-grid,
-  .disc-grid,
-  .related-grid,
-  .case-jumps,
-  .guide-steps {
-    grid-template-columns: minmax(0, 1fr);
-  }
-  .project-grid,
-  .project-list,
-  .cards,
-  .evidence-grid,
-  .contact-grid,
-  .case-grid,
-  .panel-grid {
-    grid-template-columns: minmax(0, 1fr);
-  }
-  .stats,
-  .arena-grid,
-  .hub-stats,
-  .case-kpis,
-  .assessment-steps,
-  .process-grid,
-  .mini-stats,
-  .readout-grid,
-  .readout-major {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-  .hero-copy,
-  .readout,
-  .about-intro,
-  .about-copy,
-  .toolgroup,
-  .service-card,
-  .discipline,
-  .project-card,
-  .evidence-card,
-  .case-panel,
-  .assessment-card,
-  .stat,
-  .arena-number,
-  .case-kpi,
-  .process-grid > div,
-  .readout-grid > div,
-  .readout-major > div {
-    min-width: 0;
-    max-width: 100%;
-  }
-  .tools-panel {
-    width: calc(100% - 32px) !important;
-  }
-  .toolsplit {
-    display: grid;
-  }
-  .toolgroup,
-  .toolgroup + .toolgroup {
-    padding-inline: 0;
-    border-left: 0;
-  }
-  .toolgroup + .toolgroup {
-    border-top: 1px solid var(--line);
-  }
-  .assessment-table,
-  .risk-table {
-    display: block;
-    max-width: 100%;
-    overflow-x: auto;
-    overscroll-behavior-inline: contain;
-  }
+
+/* Phone layout is activated by a pre-CSS screen-width test in the document head.
+   This remains effective when Android Chrome's Desktop site changes the CSS viewport. */
+.phone-layout,
+.phone-layout body {
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+}
+.phone-layout body,
+.phone-layout main {
+  margin-inline: 0;
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+}
+.phone-layout .wrap {
+  width: calc(100% - 32px) !important;
+  max-width: 1320px;
+  min-width: 0;
+  margin-inline: auto;
+}
+.phone-layout .nav {
+  width: calc(100% - 24px) !important;
+  max-width: 1320px;
+  min-width: 0;
+  margin-inline: auto;
+}
+.phone-layout .nav > .wrap {
+  width: 100% !important;
+  max-width: none;
+  min-width: 0;
+  padding-inline: 12px;
+}
+.phone-layout .navin {gap:10px}
+.phone-layout .nav .menu {display:block;flex:0 0 40px}
+.phone-layout .nav .navcta {display:none}
+.phone-layout .nav .links {
+  display:none;
+  position:absolute;
+  left:0;
+  right:0;
+  top:64px;
+  width:100%;
+  min-width:0;
+  padding:18px 22px;
+  background:rgba(255,255,255,.98);
+  border:1px solid var(--line);
+  border-radius:3px;
+  flex-direction:column;
+  align-items:flex-start;
+  gap:14px;
+}
+.phone-layout .nav .links.open {display:flex}
+.phone-layout .nav .links a {font-size:13px}
+.phone-layout .hero,
+.phone-layout .about-band,
+.phone-layout .toolsplit,
+.phone-layout .vuln-layout,
+.phone-layout .network-panel,
+.phone-layout .assessment-grid {grid-template-columns:minmax(0,1fr)}
+.phone-layout .hero {gap:24px;padding-block:40px 30px}
+.phone-layout .service-grid,
+.phone-layout .disc-grid,
+.phone-layout .related-grid,
+.phone-layout .case-jumps,
+.phone-layout .guide-steps {grid-template-columns:minmax(0,1fr)}
+.phone-layout .project-grid,
+.phone-layout .project-list,
+.phone-layout .cards,
+.phone-layout .evidence-grid,
+.phone-layout .contact-grid,
+.phone-layout .case-grid,
+.phone-layout .panel-grid {grid-template-columns:minmax(0,1fr)}
+.phone-layout .stats,
+.phone-layout .arena-grid,
+.phone-layout .hub-stats,
+.phone-layout .case-kpis,
+.phone-layout .assessment-steps,
+.phone-layout .process-grid,
+.phone-layout .mini-stats,
+.phone-layout .readout-grid,
+.phone-layout .readout-major {grid-template-columns:repeat(2,minmax(0,1fr))}
+.phone-layout .hero-copy,
+.phone-layout .readout,
+.phone-layout .about-intro,
+.phone-layout .about-copy,
+.phone-layout .toolgroup,
+.phone-layout .service-card,
+.phone-layout .discipline,
+.phone-layout .project-card,
+.phone-layout .evidence-card,
+.phone-layout .case-panel,
+.phone-layout .assessment-card,
+.phone-layout .stat,
+.phone-layout .arena-number,
+.phone-layout .case-kpi,
+.phone-layout .process-grid > div,
+.phone-layout .readout-grid > div,
+.phone-layout .readout-major > div {
+  min-width:0;
+  max-width:100%;
+}
+.phone-layout .tools-panel {width:calc(100% - 32px) !important}
+.phone-layout .toolsplit {display:grid}
+.phone-layout .toolgroup,
+.phone-layout .toolgroup + .toolgroup {padding-inline:0;border-left:0}
+.phone-layout .toolgroup + .toolgroup {border-top:1px solid var(--line)}
+.phone-layout .assessment-table,
+.phone-layout .risk-table {
+  display:block;
+  max-width:100%;
+  overflow-x:auto;
+  overscroll-behavior-inline:contain;
 }
