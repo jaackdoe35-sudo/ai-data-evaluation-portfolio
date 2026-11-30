@@ -9,7 +9,7 @@
   const root=document.documentElement;
   root.classList.add('phone-layout');
   const setPhoneCssWidth=()=>{
-   const width=window.innerWidth;
+   const width=window.visualViewport&&Number.isFinite(window.visualViewport.width)?window.visualViewport.width:window.innerWidth;
    root.style.setProperty('--phone-screen-width',width+'px');
   };
   setPhoneCssWidth();
@@ -25,7 +25,7 @@
 <title>Patrick Tobe — AI Security & Evaluation</title>
 
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css?v=site-evidence-dossier-20261129-r7">
+<link rel="stylesheet" href="/assets/site.css?v=site-evidence-dossier-20261129-r8">
 
 </head>
 <body class="page-transition">
