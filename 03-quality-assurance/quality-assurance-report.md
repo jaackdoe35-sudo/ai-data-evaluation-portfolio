@@ -1,7 +1,7 @@
 # Annotation Quality Assurance Report
 
 **Dataset reviewed:** `02-data-annotation/annotated-dataset.csv`  
-**Rows expected:** 50 original messages
+**Rows expected:** 50 engagement-prepared customer-style messages
 
 ## Structural checks
 
@@ -43,7 +43,7 @@ The dataset was reviewed against the definitions in `annotation-guidelines.md`. 
 
 ## Limitations
 
-This is a self-review of a original dataset by one annotator. The structural counts can be checked mechanically, but the labels have not been independently adjudicated. No inter-annotator agreement score is claimed. A production workflow should add a second annotator, blinded review, adjudication of disagreements, and periodic guideline updates.
+This is a single-annotator QA review of the engagement-prepared dataset. The messages are customer-style examples, not real customer records. The structural counts can be checked mechanically, but the labels have not been independently adjudicated. No inter-annotator agreement score is claimed. A production workflow should add a second annotator, blinded review, adjudication of disagreements, and periodic guideline updates.
 
 ## QA outcome
 
