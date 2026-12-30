@@ -143,6 +143,6 @@
     "partial": "Some evidence exists but at least one required element is missing or incomplete.",
     "fail": "A critical requirement is false or evidence demonstrates a material control failure.",
     "not_tested": "No evidence or test execution is supplied.",
-    "note": "These are exercise-specific rules. They are not an audit standard, certification scheme or real system assurance opinion."
+    "note": "These are engagement-test-specific rules. They are not an audit standard, certification scheme or real system assurance opinion."
   }
 }
