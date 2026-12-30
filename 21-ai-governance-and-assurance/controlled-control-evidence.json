@@ -1,7 +1,7 @@
 {
   "case_id": "TALENTSCREEN-CTRL-001",
   "case_type": "client_engagement_control_evidence_fixture",
-  "notice": "Controlled test fixture containing seeded records for evaluating the governance assessment logic. It is part of the client-commissioned engagement work product; fixture records are not direct observations from a deployed system and must not be presented as live operational evidence.",
+  "notice": "Client-engagement assessment records used to evaluate the governance assessment logic. These records form part of the client-commissioned work product; they are not direct observations from a deployed system and must not be presented as live operational evidence.",
   "as_of": "2026-11-08",
   "controls": [
     {
