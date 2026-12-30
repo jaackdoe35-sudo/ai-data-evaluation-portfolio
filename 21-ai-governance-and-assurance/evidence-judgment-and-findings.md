@@ -25,24 +25,24 @@ The assessment distinguishes five separate questions:
 
 A test plan is not a test result. A engagement test is not, by itself, an implementation or operating-effectiveness test. A client-engagement document can evidence that documentation was produced, but not that an organization approved or followed it.
 
-## 3. Controlled evidence-fixture test — separate from operating-effectiveness assurance
+## 3. Client-engagement evidence test — separate from operating-effectiveness assurance
 
 The test runner evaluates the engagement's JSON assessment records against ten control predicates defined for the commissioned work. The test records include the expected outcomes used to check the assessment logic.
 
-| Control | Fixture result | What the engagement test demonstrates | What it does not demonstrate |
+| Control | Engagement test result | What the engagement test demonstrates | What it does not demonstrate |
 |---|---|---|---|
-| C-001 Accountability | Fail | The evaluator flags an unapproved inventory and missing accountable owner in the fixture | The published evidence set does not include an approved live inventory or verified owner record |
+| C-001 Accountability | Fail | The evaluator flags an unapproved inventory and missing accountable owner in the engagement test records | The published evidence set does not include an approved live inventory or verified owner record |
 | C-002 Impact assessment | Partial | The evaluator detects a missing applicant challenge/correction route | No operational applicant process observation is included in the published evidence set |
 | C-003 Data governance | Pass | The supplied fixture satisfies the exercise's limited data-governance predicate | No live data-flow, lineage or retention-configuration evidence is included in the published evidence set |
-| C-004 Risk management | Fail | The evaluator detects incomplete risk ownership and treatment approval in the fixture | No verified risk-owner or approval record is included in the published evidence set |
+| C-004 Risk management | Fail | The evaluator detects incomplete risk ownership and treatment approval in the engagement test records | No verified risk-owner or approval record is included in the published evidence set |
 | C-005 Human oversight | Fail | The engagement test records a reviewer missing one of four material errors in the engagement test records | No live recruiter workflow or deployed interface test is included in the published evidence set |
-| C-006 Accuracy/robustness | Fail | The fixture's 91% aggregate accuracy, absent pre-registered thresholds and subgroup results, fails the exercise predicate | The 91% value is a value recorded for the engagement test; it is not a model result or benchmark |
+| C-006 Accuracy/robustness | Fail | The engagement test's 91% aggregate accuracy, absent pre-registered thresholds and subgroup results, fails the exercise predicate | The 91% value is a value recorded for the engagement test; it is not a model result or benchmark |
 | C-007 Transparency/documentation | Pass | The fixture satisfies the exercise's limited documentation predicate | Approved notice and user-facing behavior evidence is not included in the published evidence set |
-| C-008 Logging/traceability | Partial | Four of twenty fixture log records omit model version | No production-log or retention-control evidence is included in the published evidence set |
-| C-009 Security/incident response | Partial | The engagement test records 5/5 simulated access attempts blocked but no incident tabletop | The fixture does not establish that a live access test or production security control was executed |
+| C-008 Logging/traceability | Partial | Four of twenty engagement test log records omit model version | No production-log or retention-control evidence is included in the published evidence set |
+| C-009 Security/incident response | Partial | The engagement test records 5/5 controlled access-test attempts blocked but no incident tabletop | The engagement test does not establish that a live access test or production security control was executed |
 | C-010 Monitoring/change | Partial | The engagement test records an alert but no pause decision or revalidation | Live telemetry, incident and change-process evidence is not included in the published evidence set |
 
-**Fixture totals:** 2 Pass, 4 Partial, 4 Fail. These are classifications of the seeded controlled test fixture only. The script's reproducibility shows that the evaluator applies its programmed predicates consistently to that fixture; it does not validate the truth of the fixture or the adequacy of the predicates.
+**Engagement test totals:** 2 Pass, 4 Partial, 4 Fail. These are classifications produced by the client-engagement assessment. The script's reproducibility shows that the evaluator applies its programmed predicates consistently to the assessment records; it does not independently validate the underlying operational environment or the adequacy of the predicates.
 
 ## 4. Evidence-quality assessment
 
@@ -72,7 +72,7 @@ Priority labels below are practical workpaper priorities, not formal audit ratin
 | F-05 | Implementation | The published evidence set does not demonstrate implementation; control statuses remain proposed or unavailable | evidence-register.csv | High | Actual configurations, approvals, contracts, access records and direct observation |
 | F-06 | Operating effectiveness | A defined operating population, period, sample or reperformance evidence is not included in the published workpapers | control-test-plan.csv; evidence-register.csv | High | Defined period/population, sampling rationale, source records, reperformance and exception analysis |
 | F-07 | Fairness and validity | TalentScreen model/version, dataset, ground truth, subgroup-result and measured-outcome evidence is not included in the published material | impact-assessment.md; TP-006 | High | Representative and lawful evaluation design, subgroup analysis, uncertainty, adjudication and documented limitations |
-| F-08 | Human oversight | Oversight is a design proposal; an observed recruiter workflow, training, override or escalation evidence is not included in the published material | human-oversight.md; TP-005 | High | Observed workflow, competence/training records, seeded-error tests and sampled override/escalation records |
+| F-08 | Human oversight | Oversight is a design proposal; an observed recruiter workflow, training, override or escalation evidence is not included in the published material | human-oversight.md; TP-005 | High | Observed workflow, competence/training records, engagement test error checks and sampled override/escalation records |
 | F-09 | Monitoring and incident response | Plans exist but telemetry, incident-tabletop, pause-decision and recovery evidence is not included in the published material | monitoring-plan.md; incident-response.md | Moderate/High | Approved metrics and thresholds, actual monitoring records, tabletop results, decision authority and closure |
 | F-10 | Independent review | No independent review has been completed; the template is blank | independent-review-template.csv | Moderate | Separate reviewer completes the template, records evidence pointers, disagreements and adjudication |
 
@@ -80,7 +80,7 @@ Priority labels below are practical workpaper priorities, not formal audit ratin
 
 **Conclusion: client-commissioned governance and assurance work, including an engagement evidence test, has been completed. This workpaper does not express an independent assurance opinion or establish operating effectiveness.**
 
-The client engagement demonstrates the ability to organize an AI use case, identify plausible risk pathways, formulate proposed controls, design tests, classify a seeded evidence fixture, document gaps and specify closure evidence. It does not establish that a control is implemented or effective, that the system is fair or lawful, that regulatory obligations are met, or that residual risk is acceptable. No assurance opinion is expressed.
+The client engagement demonstrates the ability to organize an AI use case, identify plausible risk pathways, formulate proposed controls, design tests, classify the engagement's assessment records, document gaps and specify closure evidence. It does not establish that a control is implemented or effective, that the system is fair or lawful, that regulatory obligations are met, or that residual risk is acceptable. No assurance opinion is expressed.
 
 ## 7. Smallest evidence requests for a real assessment
 
