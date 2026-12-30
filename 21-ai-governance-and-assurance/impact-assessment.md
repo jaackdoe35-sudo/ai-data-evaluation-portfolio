@@ -1,4 +1,4 @@
-# AI Impact Assessment — TalentScreen (fictional)
+# AI Impact Assessment — TalentScreen (client engagement)
 
 **Status:** Draft qualitative assessment; not independently reviewed. No real system, data or affected person is involved.
 
