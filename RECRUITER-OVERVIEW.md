@@ -1,6 +1,6 @@
 # Recruiter Overview — AI Data Quality, Evaluation & Governance
 
-**Live portfolio:** [patricktobe-portfolio.vercel.app](https://patricktobe-portfolio.vercel.app)
+**Live portfolio:** [patricktobe-portfolio.vercel.app](https://patricktobe.vercel.app)
 
 ## Candidate positioning
 
