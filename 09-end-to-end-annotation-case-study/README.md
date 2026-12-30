@@ -33,7 +33,7 @@ The [task methodology](methodology.md) and [annotation guidelines](annotation-gu
 
 ## Observed results
 
-- **40** original messages annotated.
+- **40** engagement-prepared messages annotated.
 - **6** records explicitly flagged for clarification rather than forcing an unsupported narrow label.
 - **0** structural/schema issues reported by the implemented checks.
 - Each record includes a concise rationale; the [QA report](qa-report.md), [ambiguity log](ambiguity-log.md) and [findings report](findings-report.md) expose the review trail.
@@ -42,7 +42,7 @@ These are descriptive facts about the delivered engagement dataset. Zero schema 
 
 ## Quality controls and decision logic
 
-The workflow separates intent, sentiment and urgency instead of treating them as interchangeable. It records original PII placeholders, uses clarification flags for insufficient context, and makes row-level rationales inspectable. Structural validation checks whether outputs conform to defined rules; it cannot independently prove that each semantic label is correct.
+The workflow separates intent, sentiment and urgency instead of treating them as interchangeable. It records PII placeholder tokens, uses clarification flags for insufficient context, and makes row-level rationales inspectable. Structural validation checks whether outputs conform to defined rules; it cannot independently prove that each semantic label is correct.
 
 ## Deliverables
 
