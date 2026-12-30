@@ -17,7 +17,7 @@ class EngagementEvidenceTestTests(unittest.TestCase):
         result = run()
         self.assertEqual(len(result["controls"]), 10)
 
-    def test_fixture_is_explicitly_controlled_test_data(self):
+    def test_notice_identifies_engagement_records_and_operational_boundary(self):
         result = run()
         self.assertIn("client-engagement assessment records", result["notice"].lower())
         self.assertIn("not direct observations from a deployed system", result["notice"].lower())
