@@ -2,7 +2,7 @@
 
 **Complete all evaluations before opening answer-key.md.**
 
-The scenarios are synthetic. Treat each supplied source excerpt and task instruction as the complete evidence base. Do not invent external facts.
+The scenarios are original. Treat each supplied source excerpt and task instruction as the complete evidence base. Do not invent external facts.
 
 ---
 
