@@ -4,14 +4,16 @@
 
 ## Candidate positioning
 
-See the [professional profile](PROFESSIONAL-PROFILE.md) for role alignment, demonstrated evidence and explicit experience boundaries.
+**Professional AI Evaluation & Prompt Engineering | AI Data Quality | AI Governance and Risk Documentation**
 
-**AI Data Quality & Evaluation | AI Governance and Risk Documentation**
+The candidate has completed three paid Mercor engagements involving generalist evaluation, AI response evaluation and prompt engineering (March–October 2026). Client and task details are confidential under Mercor's platform NDA. This is actual paid professional experience, not synthetic or simulated work.
 
-The portfolio has two complementary tracks:
+The GitHub portfolio contains separate, self-directed work samples. Some sample datasets are synthetic; that label applies to those specific examples only and does not describe the candidate's paid Mercor engagements.
 
-1. **Primary track — AI data quality and evaluation:** structured annotation, AI response evaluation, search relevance, quality checks, ambiguity handling and evidence-based reporting.
-2. **Governance track — AI governance, risk and assurance documentation:** system inventory, impact analysis, risk/control mapping, test planning, evidence evaluation, regulatory issue analysis and remediation documentation.
+## Portfolio tracks
+
+1. **AI data quality and evaluation:** structured annotation, AI response evaluation, search relevance, quality checks, ambiguity handling and evidence-based reporting.
+2. **AI governance, risk and assurance documentation:** system inventory, impact analysis, risk/control mapping, test planning, evidence evaluation, regulatory issue analysis and remediation documentation.
 
 Small Python utilities support data validation and quality review; they are not positioned as a separate software-development service.
 
@@ -26,6 +28,14 @@ Small Python utilities support data validation and quality review; they are not 
 | 5 | [AI governance and assurance case study](21-ai-governance-and-assurance/README.md) | Fictional recruitment AI use case with inventory, impact assessment, eight risk hypotheses, ten proposed controls, test plan, evidence register, synthetic simulation and bounded assurance workpaper. |
 | 6 | [LLM security evaluation catalogue](20-llm-security-evaluation/README.md) | Twelve controlled scenario specifications, evaluator rubric and a separate preliminary free-model demonstration with explicit limits. |
 | 7 | [Candidate annotation assessment](22-production-style-assessment/README.md) | Thirty synthetic support tasks, submission template and scorer. Candidate performance remains unmeasured; the public reference key makes this an honor-system exercise, not a secure blind test. |
+
+## Professional experience
+
+### Mercor — Generalist, AI Evaluation & Prompt Engineering (Paid Contract)
+March 2026 – October 2026
+
+- Completed three paid engagements involving generalist evaluation, AI response evaluation and prompt engineering.
+- Client and task details remain confidential under platform NDA.
 
 ## Governance evidence — what can be inspected
 
@@ -51,7 +61,7 @@ A separate [public-system assurance review](21-ai-governance-and-assurance/publi
 
 ## Evidence boundaries
 
-All annotation, response-evaluation and search-relevance examples are self-directed. Datasets are synthetic unless a source is explicitly identified. They are not paid client work, proprietary production data or independently validated benchmark results. Independent annotator agreement and candidate production throughput remain unmeasured.
+The annotation, response-evaluation and search-relevance datasets listed as synthetic are self-directed practice examples. Their synthetic status applies only to those datasets and exercises. It does not characterize the candidate's separate paid Mercor engagements.
 
 The governance case is fictional. Framework mappings are thematic and evidence-scoped, not certifications or conformance assessments. No real organization, deployed system, control owner, implementation, operating effectiveness or independent audit was assessed. The EU AI Act analysis is conditional and does not establish applicability or legal compliance. No legal advice is offered.
 
