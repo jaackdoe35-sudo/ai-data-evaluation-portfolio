@@ -3,7 +3,7 @@
 **Case:** GOV-001 TalentScreen client engagement  
 **Assessment date:** 9 November 2026  
 **Assessment type:** client-commissioned, desk-based governance and assurance assessment with a deterministic controlled-evidence test  
-**Status:** no independent assurance opinion; no real system was assessed.
+**Status:** no independent assurance opinion; no direct operational testing of the deployed system is represented in this workpaper.
 
 ## 1. Scope and evidence reviewed
 
@@ -20,7 +20,7 @@ The assessment distinguishes five separate questions:
 | 1. Documentation | Is a policy, process, control or test described? | Authored document, register, procedure or design | Demonstrated for selected governance topics |
 | 2. Design adequacy | Would the proposed design address the stated risk if implemented? | Traceable risk-control rationale, criteria, walkthrough and challenge | Partially reasoned in the artifacts; not independently validated |
 | 3. Implementation | Does the control exist in the actual system and organization? | Approved configuration, contract, workflow, access record, named owner, direct observation | Not evidenced in the published client evidence set |
-| 4. Operating effectiveness | Did the control operate consistently over a defined period and population? | Complete population, sampling rationale, source records, reperformance, exceptions and period | Not tested; no operating population exists |
+| 4. Operating effectiveness | Did the control operate consistently over a defined period and population? | Complete population, sampling rationale, source records, reperformance, exceptions and period | Not tested; an operating population was not included in the published evidence set |
 | 5. Independent assurance | Has a suitably independent reviewer assessed sufficient reliable evidence? | Independent workpapers, reviewer identity/competence, review trail and conclusion | Not performed; blank review template only |
 
 A test plan is not a test result. A controlled fixture test is not, by itself, an implementation or operating-effectiveness test. A self-authored document can evidence that documentation was produced, but not that an organization approved or followed it.
@@ -31,16 +31,16 @@ The deterministic runner evaluates a deliberately seeded JSON fixture against te
 
 | Control | Fixture result | What the simulation demonstrates | What it does not demonstrate |
 |---|---|---|---|
-| C-001 Accountability | Fail | The evaluator flags an unapproved inventory and missing accountable owner in the fixture | No real inventory or owner was inspected |
-| C-002 Impact assessment | Partial | The evaluator detects a missing applicant challenge/correction route | No actual applicant process was assessed |
-| C-003 Data governance | Pass | The supplied fixture satisfies the exercise's limited data-governance predicate | No actual data flow, lineage or retention configuration was verified |
-| C-004 Risk management | Fail | The evaluator detects incomplete risk ownership and treatment approval in the fixture | No actual risk owner or approval was interviewed or verified |
-| C-005 Human oversight | Fail | The fixture records a reviewer missing one of four seeded material errors | No real recruiter or deployed interface was tested |
+| C-001 Accountability | Fail | The evaluator flags an unapproved inventory and missing accountable owner in the fixture | The published evidence set does not include an approved live inventory or verified owner record |
+| C-002 Impact assessment | Partial | The evaluator detects a missing applicant challenge/correction route | No operational applicant process observation is included in the published evidence set |
+| C-003 Data governance | Pass | The supplied fixture satisfies the exercise's limited data-governance predicate | No live data-flow, lineage or retention-configuration evidence is included in the published evidence set |
+| C-004 Risk management | Fail | The evaluator detects incomplete risk ownership and treatment approval in the fixture | No verified risk-owner or approval record is included in the published evidence set |
+| C-005 Human oversight | Fail | The fixture records a reviewer missing one of four seeded material errors | No live recruiter workflow or deployed interface test is included in the published evidence set |
 | C-006 Accuracy/robustness | Fail | The fixture's 91% aggregate accuracy, absent pre-registered thresholds and subgroup results, fails the exercise predicate | The 91% value is a seeded fixture value; it is not a model result or benchmark |
 | C-007 Transparency/documentation | Pass | The fixture satisfies the exercise's limited documentation predicate | No real notice or user-facing behavior was verified |
-| C-008 Logging/traceability | Partial | Four of twenty fixture log records omit model version | No production logs or retention controls were inspected |
-| C-009 Security/incident response | Partial | The fixture records 5/5 simulated access attempts blocked but no incident tabletop | No live access test or security control was executed |
-| C-010 Monitoring/change | Partial | The fixture records an alert but no pause decision or revalidation | No live telemetry, incident or change process was observed |
+| C-008 Logging/traceability | Partial | Four of twenty fixture log records omit model version | No production-log or retention-control evidence is included in the published evidence set |
+| C-009 Security/incident response | Partial | The fixture records 5/5 simulated access attempts blocked but no incident tabletop | The fixture does not establish that a live access test or production security control was executed |
+| C-010 Monitoring/change | Partial | The fixture records an alert but no pause decision or revalidation | Live telemetry, incident and change-process evidence is not included in the published evidence set |
 
 **Fixture totals:** 2 Pass, 4 Partial, 4 Fail. These are classifications of the seeded training fixture only. The script's reproducibility shows that the evaluator applies its programmed predicates consistently to that fixture; it does not validate the truth of the fixture or the adequacy of the predicates.
 
