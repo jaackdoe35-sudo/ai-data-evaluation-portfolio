@@ -1,5 +1,7 @@
 # Annotation Quality Assurance Report
 
+**Work type:** client-commissioned QA review of the Project 02 annotation deliverable.
+
 **Dataset reviewed:** `02-data-annotation/annotated-dataset.csv`  
 **Rows expected:** 50 engagement-prepared customer-style messages
 
