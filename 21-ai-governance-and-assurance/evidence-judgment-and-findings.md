@@ -57,7 +57,7 @@ Each evidence item should be judged against the following dimensions:
 - **Population and sampling:** population is defined, sample selection is justified and results can be reperformed.
 - **Traceability:** evidence links to the risk, control, test step, finding and closure condition.
 
-For this exercise, self-authored artifacts have attribution to the portfolio author but are not independent. Controlled fixture records have known test provenance and are not production records. No evidence item supports an assertion that a TalentScreen control is implemented or operating effectively.
+The engagement artifacts are attributable to their preparer; they are not independent assurance evidence. Controlled fixture records have known test provenance and are not production records. No evidence item supports an assertion that a TalentScreen control is implemented or operating effectively.
 
 ## 5. Findings and priorities
 
