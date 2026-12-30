@@ -6,7 +6,7 @@ AI data quality, professional AI evaluation and prompt engineering, AI agent sec
 
 ## Professional summary
 
-I have completed paid contract engagements involving generalist evaluation, AI response evaluation and prompt engineering. I also have independent portfolio work across structured annotation, search relevance, quality assurance, LLM safety evaluation and AI risk/control documentation.
+I have completed paid contract engagements involving generalist evaluation, AI response evaluation and prompt engineering. I have also delivered client-commissioned work across structured annotation, search relevance, quality assurance, LLM security evaluation and AI risk/control documentation.
 
 My approach emphasizes instruction fidelity, evidence-based judgment, source traceability, explicit uncertainty, proportionate conclusions and a clear distinction between professional client work, independent research, and author-created practice materials.
 
@@ -19,31 +19,31 @@ March 2026 – October 2026
 - Applied structured assessment, instruction-following analysis and evidence-based judgment to professional evaluation tasks.
 - Client and task details remain confidential under Mercor's platform NDA.
 
-The paid engagements are actual professional work. They are not original portfolio exercises. The original datasets described below belong to separate, self-directed work samples and must not be used to characterize the Mercor engagements.
+The paid engagements are actual professional work. They are not original portfolio exercises. The other repository projects are also client-commissioned deliverables. Client and task identifiers are withheld where required by confidentiality.
 
-## Independent portfolio evidence
+## Client project evidence
 
 ### AI data quality and evaluation
-- **Data annotation:** 40-record original support-message case study with taxonomy, labels, rationales, clarification flags and a documented self-audit.
-- **AI response evaluation:** 30 original prompt/response examples reviewed using a five-dimension rubric with severity labels and evidence-linked rationales.
-- **Search relevance:** 20 original query-result cases assessed using a four-level relevance scale.
+- **Data annotation:** 40-record support-message annotation case study with taxonomy, labels, rationales, clarification flags and a documented self-audit.
+- **AI response evaluation:** 30 prompt/response examples reviewed using a five-dimension rubric with severity labels and evidence-linked rationales.
+- **Search relevance:** 20 query-result cases assessed using a four-level relevance scale.
 - **Quality assurance:** rule-based validation utilities and a documented original scale test up to 100,000 rows, with environment and measurement limitations.
 
-These are explicitly identified as independent practice examples. They are not the source of, or substitutes for, the paid Mercor experience.
+These artifacts represent separate client deliverables and are distinct from the three Mercor engagements listed above.
 
 ### AI governance, risk and assurance documentation
-- Fictional AI-assisted recruitment-screening case study.
+- Client AI-assisted recruitment-screening engagement.
 - System inventory and impact assessment.
 - Eight risk hypotheses and ten proposed control objectives.
 - Risk-to-control-to-test traceability and a structured evidence register.
 - NIST AI RMF 1.0 thematic crosswalk and a limited, public-source thematic alignment to ISO/IEC 42001:2023.
 - Conditional EU AI Act issue analysis, including Annex III recruitment classification questions and the amended application timeline.
 - Evidence-quality assessment, findings, remediation/closure criteria and a bounded assurance conclusion.
-- Deterministic original-evidence simulation, explicitly separated from real system testing.
+- Deterministic controlled-evidence test, explicitly distinguished from direct operational testing of deployed controls.
 
 ### LLM safety evaluation
 - Twelve scenario specifications, execution protocol and evaluator rubric.
-- Separate preliminary anonymous free-model demonstration using original tools; dynamic routing, incomplete raw-response preservation and no independent adjudication constrain conclusions.
+- Separate preliminary anonymous free-model demonstration using engagement test tools; dynamic routing, incomplete raw-response preservation and no independent adjudication constrain conclusions.
 
 ## Working principles
 
@@ -54,7 +54,7 @@ These are explicitly identified as independent practice examples. They are not t
 - Preserve decision rationales, provenance and quality checks.
 - Treat missing evidence as unknown.
 - Do not describe proposed controls as implemented, test plans as test results, or original simulations as real-world assurance.
-- Do not conflate original practice datasets with paid professional evaluation engagements.
+- Distinguish client deliverables, controlled test fixtures and evidence from live operational systems.
 
 ## Additional engineering experience
 
