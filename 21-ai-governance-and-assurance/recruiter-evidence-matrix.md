@@ -1,6 +1,6 @@
 # AI Safety, Governance & Assurance — Recruiter Evidence Matrix
 
-This matrix maps target entry-level roles to portfolio artifacts and states the evidence boundary. It is a navigation aid, not a claim of employment experience or professional certification.
+This matrix maps target entry-level roles to client-commissioned work products and states the evidence boundary. It is a navigation aid, not a claim of employment with the client or professional certification.
 
 | Role family | Relevant competencies | Portfolio evidence | Current evidence level | Remaining proof required |
 |---|---|---|---|---|
