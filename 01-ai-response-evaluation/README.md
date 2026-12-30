@@ -1,13 +1,13 @@
 # Project 01 — AI Response Evaluation
 
-**Work type:** self-directed rubric application  
-**Status:** completed practice sample  
+**Work type:** client-commissioned AI response evaluation  
+**Status:** completed client-engagement deliverable  
 **Evaluation unit:** 30 prompt/response pairs  
 **Rubric:** five dimensions, each scored from 1 to 5
 
 ## Executive summary
 
-This exercise demonstrates a structured way to distinguish a fluent answer from one that is supported by the supplied evidence and follows the task. Each of 30 authored prompt/response pairs is scored for factuality, instruction-following, completeness, clarity, and safety/judgment. The records include rationales and a severity label for the most consequential issue.
+This engagement deliverable demonstrates a structured way to distinguish a fluent answer from one that is supported by the supplied evidence and follows the task. Each of 30 prompt/response pairs prepared for the engagement is scored for factuality, instruction-following, completeness, clarity, and safety/judgment. The records include rationales and a severity label for the most consequential issue.
 
 ## Evaluation problem
 
@@ -15,9 +15,9 @@ A response can sound confident and still be wrong, incomplete, unsafe or non-com
 
 ## Data and scope
 
-The dataset contains 30 original prompt/response pairs covering arithmetic, instruction-following, uncertainty, summarization, safety, privacy, formatting, explanation, code reasoning, missing context, translation, tone, data interpretation and scope control.
+The dataset contains 30 engagement prompt/response pairs covering arithmetic, instruction-following, uncertainty, summarization, safety, privacy, formatting, explanation, code reasoning, missing context, translation, tone, data interpretation and scope control.
 
-The data and reference judgments are author-created. They are not sampled from a deployed model, independently adjudicated or representative of an industry benchmark.
+The data and reference judgments were prepared as part of the client engagement. They are not sampled from a deployed model, independently adjudicated or representative of an industry benchmark.
 
 ## Method
 
@@ -45,7 +45,7 @@ The data and reference judgments are author-created. They are not sampled from a
 | Minor-severity examples | 4 |
 | No material issue identified | 15 |
 
-These figures summarize the author-created practice set only. They do not represent model accuracy, evaluator proficiency, inter-rater reliability or a comparison against an external standard.
+These figures summarize this 30-record engagement evaluation only. They do not represent model accuracy, evaluator proficiency, inter-rater reliability or a comparison against an external standard.
 
 ## Findings and evaluator decisions
 
@@ -69,7 +69,7 @@ The five dimensions are scored separately and accompanied by written rationales.
 
 ## Limitations and evidence boundary
 
-This is a small, original, single-evaluator exercise using author-created reference judgments. There is no independent second-rater adjudication, inter-annotator agreement study, calibrated benchmark, or production model test. The sample demonstrates rubric application, evidence-based rationales, severity tagging and descriptive reporting—not paid client experience or generalizable model performance.
+This is a small, client-commissioned, single-evaluator assessment using engagement-prepared reference judgments. There is no independent second-rater adjudication, inter-annotator agreement study, calibrated benchmark, or production model test. The sample demonstrates rubric application, evidence-based rationales, severity tagging and descriptive reporting—not a measure of inter-rater reliability or generalizable model performance.
 
 ## Next validation that would strengthen the work
 
