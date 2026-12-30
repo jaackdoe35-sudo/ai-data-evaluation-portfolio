@@ -51,7 +51,7 @@ These engagements are professional work and must not be described as original po
 These are modest rule-based tools supporting data quality, not a separate software-development service claim.
 
 ## Evidence boundaries
-The project artifacts represent client-commissioned work. Controlled fixtures, mock adapters and seeded test records describe the methods and test environments used within those engagements; they do not make the engagements themselves fictional or self-directed.
+The project artifacts represent client-commissioned work. Controlled fixtures, mock adapters and test records describe methods used within particular engagements; they do not make the engagements themselves fictional or self-directed. The AI governance work is a client-commissioned engagement, and its assessment records, analysis and deliverables are part of that work—not a synthetic or self-directed case study.
 
 Governance framework mappings are thematic and evidence-scoped; they do not establish implementation, conformity, certification or legal compliance. The governance case is a client-commissioned engagement. Its assessment records and test execution are documented as client work products; they are not represented as direct observations of controls operating in a deployed environment. The published work does not claim control implementation, operating effectiveness or an independent audit where supporting evidence is not included. The EU AI Act analysis is conditional, not legal advice.
 
