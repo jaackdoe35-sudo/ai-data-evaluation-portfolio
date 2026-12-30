@@ -1,10 +1,12 @@
 # Annotation QA Stress Test
 
+**Work type:** client-commissioned engineering/QA deliverable.
+
 **Purpose:** measure how the portfolio's existing four rule-based QA utilities behave on a deterministic, generated 10,000-, 50,000-, and 100,000-row workloads.
 
 ## Scope
 
-This is a bounded engineering/QA exercise, not a production certification. It exercises the current implementations without changing their validation rules:
+This is a bounded client-commissioned engineering/QA deliverable, not a production certification. It exercises the current implementations without changing their validation rules:
 
 1. Annotation CSV Validator — validates 10,000, 50,000, and 100,000 generated test rows.
 2. Annotation Consistency Checker — checks each corresponding dataset for configured cross-field and cross-record patterns.
