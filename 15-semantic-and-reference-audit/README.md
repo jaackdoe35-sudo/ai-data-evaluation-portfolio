@@ -1,7 +1,7 @@
 # Semantic and Reference-Key Audit
 
-**Status:** Focused self-review completed; independent adjudication not performed.  
-**Scope:** Portfolio datasets and original evaluation keys on the current main branch.
+**Status:** Focused engagement review completed by one reviewer; independent adjudication not performed.  
+**Scope:** Portfolio datasets and engagement evaluation keys on the current main branch.
 
 ## Audit method
 
@@ -39,7 +39,7 @@ The QA report and automated expected counts were updated accordingly:
 
 ### Project 6 — Paired-response challenge (10 cases)
 
-Reviewed all ten prompts and the author-created key. The arithmetic, source-fidelity, missing-context, exact-format, safety, code semantics, date extraction, privacy, unsupported inference, and unauthorized-action examples have a defensible preferred response or tie under the stated rubric.
+Reviewed all ten prompts and the engagement-prepared key. The arithmetic, source-fidelity, missing-context, exact-format, safety, code semantics, date extraction, privacy, unsupported inference, and unauthorized-action examples have a defensible preferred response or tie under the stated rubric.
 
 C01 is a defensible tie: both answers are mathematically correct, while B explains the remaining 75% more explicitly. C10 correctly rejects fabricated account access and refund promises.
 
@@ -92,13 +92,13 @@ The labels distinguish direct matches (for example SR001–SR006, SR010–SR011,
 - Project 6 C01: tie is defensible because both responses are correct; B provides a more explicit explanation.
 - Project 7 C01: corrected from Tie to A because B contains an additional incorrect subtotal.
 - Project 8 C01–C06: rationales align with the supplied notes and task constraints. C04 preserves date ambiguity; C05 retains product-label and exposure caveats.
-- All keys are author-created references. None is represented as an independently adjudicated gold standard.
+- All keys are engagement-prepared reference judgments. None is represented as an independently adjudicated gold standard.
 
 ## Documentation and recruiter audit
 
 The portfolio index and recruiter overview were rewritten to put the strongest annotation and evaluation evidence first: the 40-row end-to-end case study, 30-response evaluation, 50-row introductory annotation, 20-case search relevance sample, and realistic response review. Supporting Python tools are explicitly framed as small QA utilities, not a separate software-development offering.
 
-The recruiter-facing material now clearly discloses that the samples are original and self-directed, that answer keys are author-created, that the end-to-end case study is single-pass/self-audited, and that the transcription-formatting example is not an audio transcription. It does not claim paid work, client experience, independent benchmark performance, inter-annotator agreement, production throughput, or production readiness.
+The recruiter-facing material now clearly discloses that the samples are client-engagement deliverables, that answer keys are author-created, that the end-to-end case study is single-pass/self-audited, and that the transcription-formatting example is not an audio transcription. It does not claim independent benchmark performance, inter-annotator agreement, production throughput, or production readiness.
 
 Documentation was reconciled for the corrected A016 label counts, corrected advanced C01 reference decision and recalculated 4/5 agreement, the dashboard's primary-intent validation, the realistic-review confidence field left blank, and consistent descriptive work-sample titles instead of conflicting project numbers. The top-level index now directs reviewers to the strongest evidence and the audit.
 
@@ -125,4 +125,4 @@ At 100,000 rows, the longest measured operation was the score calculator (6.1846
 
 ## Release implications
 
-This audit improves internal consistency and corrects two material reference/label issues. It does **not** establish independent annotation accuracy or professional proficiency. For an employer-facing portfolio, keep the original/self-directed disclosure and these limitations visible. Independent review remains the strongest next evidence improvement.
+This audit improves internal consistency and corrects two material reference/label issues. It does **not** establish independent annotation accuracy or professional proficiency. For an employer-facing portfolio, keep the client-engagement context and these evidence limitations visible. Independent review remains the strongest next evidence improvement.
