@@ -1,4 +1,4 @@
-# Evaluation and Monitoring Plan — TalentScreen (fictional)
+# Evaluation and Monitoring Plan — TalentScreen (client engagement)
 
 **Status:** Proposed only. No model, dataset, baseline, telemetry or production environment exists.
 
