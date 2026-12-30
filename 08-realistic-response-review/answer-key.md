@@ -48,4 +48,4 @@ Use preference agreement as one narrow measure of consistency with this referenc
 - proportional safety guidance from over-refusal;
 - plausible diagnostic hypotheses from confirmed root causes.
 
-A high agreement count on six synthetic cases does not establish job readiness, professional qualification, or performance on a real vendor's qualification test.
+A high agreement count on six original cases does not establish job readiness, professional qualification, or performance on a real vendor's qualification test.
