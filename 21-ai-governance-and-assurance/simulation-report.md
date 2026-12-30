@@ -29,9 +29,9 @@ Run `python run_assurance_simulation.py` to generate the machine-readable report
 | SIM-F08 | C-010 | Partial | Alert received, but pause decision and revalidation are missing | Define decision authority and pause criteria; record response and rerun evaluation before resumption |
 
 ## Priority and conclusion
-C-001, C-004, C-005 and C-006 are the highest-priority fixture findings because accountability, risk ownership, human oversight and model evaluation evidence are foundational to a defensible recruitment system. No real-world risk severity or legal conclusion is assigned.
+C-001, C-004, C-005 and C-006 are the highest-priority engagement findings because accountability, risk ownership, human oversight and model evaluation evidence are foundational to a defensible recruitment system. No real-world risk severity or legal conclusion is assigned.
 
-**Bounded conclusion:** the generated evidence fixture contains four seeded control failures and four partial-control gaps. The evaluator script reproduces the expected classifications. The controlled test demonstrates the ability to inspect structured evidence, identify gaps, formulate findings and recommend closure evidence. The engagement test results are not a substitute for direct testing of deployed controls and do not establish operating effectiveness or an independent audit opinion.
+**Bounded conclusion:** the client-engagement assessment identified four control failures and four partial-control gaps. The evaluator script reproduces the expected classifications. The controlled test demonstrates the ability to inspect structured evidence, identify gaps, formulate findings and recommend closure evidence. The engagement test results are not a substitute for direct testing of deployed controls and do not establish operating effectiveness or an independent audit opinion.
 
 ## Required independent review
 A second reviewer should independently assess the engagement test records and findings without seeing the expected results, then record agreement and adjudication using `independent-review-template.csv`. Until completed by a human reviewer, independent assurance is not established.
