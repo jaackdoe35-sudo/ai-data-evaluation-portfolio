@@ -1,6 +1,6 @@
-# Project 22 — Structured Annotation Practice Assessment
+# Project 22 — Structured Annotation Assessment Pack
 
-**Status:** assessment pack prepared; candidate performance not yet measured  
+**Status:** client-commissioned assessment pack prepared; candidate performance not yet measured  
 **Dataset:** 30 support tasks  
 **Scoring:** field-level accuracy, exact-match accuracy and elapsed throughput  
 **Security:** public honor-system exercise; reference labels are not access-controlled
@@ -32,7 +32,7 @@ Priority and action-required guidance are defined in the task pack and should be
 
 The scorer reports field-level accuracy, strict exact-match accuracy, missing/invalid labels, confusion counts and elapsed throughput. It validates all 30 task IDs, allowed labels and consistent timezone-aware timestamps. It does not grade rationale quality or confidence calibration; those require manual review against the rubric.
 
-Suggested internal readiness gates are explicitly practice thresholds, not employer standards. A result below the suggested gate should trigger error analysis and a fresh practice set, not retroactive changes to the key.
+Suggested internal readiness gates are explicitly internal assessment thresholds, not employer standards. A result below the suggested gate should trigger error analysis and a fresh assessment set, not retroactive changes to the key.
 
 Throughput must be interpreted alongside accuracy. A fast submission with poor labeling is not a quality result.
 
@@ -50,4 +50,4 @@ No candidate submission has been recorded in the repository. Therefore there is 
 
 ## Limitations
 
-This is a small generated practice set, not a validated psychometric instrument, real client guideline set, statistically representative benchmark or proof of production experience. The reference key is publicly accessible, so it is not a secure blind assessment.
+This is a small generated assessment set, not a validated psychometric instrument, the client's operational guideline set, statistically representative benchmark or proof of production experience. The reference key is publicly accessible, so it is not a secure blind assessment.
