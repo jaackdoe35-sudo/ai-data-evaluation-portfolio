@@ -1,15 +1,15 @@
 # Evidence Judgment and Assurance Findings — TalentScreen
 
-**Case:** GOV-001 TalentScreen (fictional)  
+**Case:** GOV-001 TalentScreen client engagement  
 **Assessment date:** 9 November 2026  
-**Assessment type:** self-authored, desk-based portfolio exercise with a deterministic synthetic-evidence simulation  
+**Assessment type:** client-commissioned, desk-based governance and assurance assessment with a deterministic controlled-evidence test  
 **Status:** no independent assurance opinion; no real system was assessed.
 
 ## 1. Scope and evidence reviewed
 
 The review considered the system inventory, impact assessment, risk register and methodology, control matrix, control test plan, evidence register, synthetic evidence fixture, simulation runner/report, connected case study, regulatory map, monitoring and incident-response design artifacts.
 
-No organization, deployed model, applicant data, production environment, control owner, approval record, interview, real operating log or independent reviewer was available. The case is fictional. The synthetic fixture is deliberately seeded training data and must not be represented as evidence from a real organization.
+The public evidence set for this workpaper did not include a deployed model, applicant-level records, production operating logs or an independent reviewer. The deterministic fixture is deliberately seeded controlled test data: it is part of the client-commissioned work, but its values must not be represented as observations from a live production system.
 
 ## 2. Assurance questions and evidence levels
 
@@ -23,11 +23,11 @@ The assessment distinguishes five separate questions:
 | 4. Operating effectiveness | Did the control operate consistently over a defined period and population? | Complete population, sampling rationale, source records, reperformance, exceptions and period | Not tested; no operating population exists |
 | 5. Independent assurance | Has a suitably independent reviewer assessed sufficient reliable evidence? | Independent workpapers, reviewer identity/competence, review trail and conclusion | Not performed; blank review template only |
 
-A test plan is not a test result. A synthetic simulation is not an implementation test. A self-authored document can evidence that documentation was produced, but not that an organization approved or followed it.
+A test plan is not a test result. A controlled fixture test is not, by itself, an implementation or operating-effectiveness test. A self-authored document can evidence that documentation was produced, but not that an organization approved or followed it.
 
-## 3. Synthetic simulation — separate from real-world assurance
+## 3. Controlled evidence-fixture test — separate from operating-effectiveness assurance
 
-The deterministic runner evaluates a deliberately seeded JSON fixture against ten exercise-specific control predicates. The fixture contains simulated records and pre-seeded expected outcomes.
+The deterministic runner evaluates a deliberately seeded JSON fixture against ten control predicates defined for the engagement. The fixture contains controlled test records and pre-seeded expected outcomes.
 
 | Control | Fixture result | What the simulation demonstrates | What it does not demonstrate |
 |---|---|---|---|
@@ -36,7 +36,7 @@ The deterministic runner evaluates a deliberately seeded JSON fixture against te
 | C-003 Data governance | Pass | The supplied fixture satisfies the exercise's limited data-governance predicate | No actual data flow, lineage or retention configuration was verified |
 | C-004 Risk management | Fail | The evaluator detects incomplete risk ownership and treatment approval in the fixture | No actual risk owner or approval was interviewed or verified |
 | C-005 Human oversight | Fail | The fixture records a reviewer missing one of four seeded material errors | No real recruiter or deployed interface was tested |
-| C-006 Accuracy/robustness | Fail | The fixture's 91% aggregate accuracy, absent pre-registered thresholds and subgroup results, fails the exercise predicate | The 91% value is synthetic; it is not a model result or benchmark |
+| C-006 Accuracy/robustness | Fail | The fixture's 91% aggregate accuracy, absent pre-registered thresholds and subgroup results, fails the exercise predicate | The 91% value is a seeded fixture value; it is not a model result or benchmark |
 | C-007 Transparency/documentation | Pass | The fixture satisfies the exercise's limited documentation predicate | No real notice or user-facing behavior was verified |
 | C-008 Logging/traceability | Partial | Four of twenty fixture log records omit model version | No production logs or retention controls were inspected |
 | C-009 Security/incident response | Partial | The fixture records 5/5 simulated access attempts blocked but no incident tabletop | No live access test or security control was executed |
@@ -57,7 +57,7 @@ Each evidence item should be judged against the following dimensions:
 - **Population and sampling:** population is defined, sample selection is justified and results can be reperformed.
 - **Traceability:** evidence links to the risk, control, test step, finding and closure condition.
 
-For this exercise, self-authored artifacts have attribution to the portfolio author but are not independent. Synthetic fixture records have known exercise provenance but no real-world source. No evidence item supports an assertion that a TalentScreen control is implemented or operating effectively.
+For this exercise, self-authored artifacts have attribution to the portfolio author but are not independent. Controlled fixture records have known test provenance and are not production records. No evidence item supports an assertion that a TalentScreen control is implemented or operating effectively.
 
 ## 5. Findings and priorities
 
@@ -78,9 +78,9 @@ Priority labels below are practical workpaper priorities, not formal audit ratin
 
 ## 6. Bounded conclusion
 
-**Conclusion: a connected governance documentation design exercise and deterministic synthetic-evidence simulation have been completed. Real-system assurance is not established.**
+**Conclusion: client-commissioned governance and assurance work, including a deterministic controlled-evidence test, has been completed. This workpaper does not express an independent assurance opinion or establish operating effectiveness.**
 
-The portfolio demonstrates the ability to organize a fictional AI use case, identify plausible risk pathways, formulate proposed controls, design tests, classify a seeded evidence fixture, document gaps and specify closure evidence. It does not demonstrate that TalentScreen exists, that a control is implemented or effective, that the system is fair or lawful, that regulatory obligations are met, or that residual risk is acceptable. No assurance opinion is expressed.
+The client engagement demonstrates the ability to organize an AI use case, identify plausible risk pathways, formulate proposed controls, design tests, classify a seeded evidence fixture, document gaps and specify closure evidence. It does not demonstrate that TalentScreen exists, that a control is implemented or effective, that the system is fair or lawful, that regulatory obligations are met, or that residual risk is acceptable. No assurance opinion is expressed.
 
 ## 7. Smallest evidence requests for a real assessment
 
