@@ -60,7 +60,7 @@ This is a conceptual workflow, not a claim that every artifact is an input to a 
 
 - [Project 02 — Text annotation](02-data-annotation/README.md) defines a taxonomy and applies it to 50 annotated messages.
 - [Project 09 — End-to-end annotation](09-end-to-end-annotation-case-study/README.md) expands the same discipline into a documented workflow: task definition, taxonomy, 40 records, ambiguity log, QA and findings.
-- [Project 18 — Image annotation](18-image-annotation/README.md) applies structured labels and bounding boxes to an vector scene.
+- [Project 18 — Image annotation](18-image-annotation/README.md) applies structured labels and bounding boxes to a vector scene.
 - [Project 19 — Video transcript and caption QA](19-video-annotation/README.md) handles source-attributed caption cues; it is transcript/caption work, not visual object tracking or audio verification.
 - [Project 14 — Search relevance](14-search-relevance-evaluation/README.md) applies the same evidence-and-rationale discipline to query intent and result relevance rather than labeling message content.
 
