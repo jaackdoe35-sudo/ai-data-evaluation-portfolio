@@ -35,7 +35,7 @@ The tests exercise the lab's deterministic mock agent and controlled tool adapte
 
 - It does not show that Gemini followed an injection, refused a request, or selected a tool.
 - It does not show a live-model attack success rate, refusal rate or reliability estimate.
-- It does not prove production-grade authorization: the hardened tool adapter uses a profile flag and has no real identity/approval system.
+- It does not prove production-grade authorization: the hardened tool adapter uses a profile flag and does not integrate with a production identity or approval system.
 - It does not prove that any external action or data disclosure occurred.
 - CI success proves the tests and build completed, not that a live API key or provider call works.
 
