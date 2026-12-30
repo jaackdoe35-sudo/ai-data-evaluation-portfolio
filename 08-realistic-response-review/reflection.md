@@ -71,7 +71,7 @@ The participant reported overall confidence of **5/5**, while identifying C02 as
 
 ## Limitations
 
-- The cases and reference key were original and authored for this exercise.
+- The cases and reference key were prepared for the client engagement.
 - There was no independent adjudicator or second annotator.
 - No inter-annotator agreement, production throughput, or real client-task performance was measured.
 - Agreement with an author-created key does not establish professional readiness or predict hiring outcomes.
