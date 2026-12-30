@@ -44,4 +44,4 @@ No proprietary evaluation platform, client dataset, or paid annotation tool is r
 - Protect personal and confidential information.
 - Never fabricate missing source details.
 - Separate observed facts from interpretations.
-- Disclose synthetic data and methodological limitations.
+- Disclose original data and methodological limitations.
