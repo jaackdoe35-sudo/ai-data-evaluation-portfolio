@@ -1,6 +1,6 @@
 # AI Response Evaluation: Findings Report
 
-**Sample:** 30 synthetic prompt/response pairs  
+**Sample:** 30 prompt/response pairs  
 **Purpose:** Demonstrate a repeatable evaluation workflow; not a model benchmark.
 
 ## Summary
@@ -42,7 +42,7 @@ The overall mean is descriptive only. The dataset deliberately includes both str
 
 ## Limitations
 
-- The sample is small, synthetic, and authored by one evaluator.
+- The sample is small, original, and authored by one evaluator.
 - There is no independent gold-standard label set or second-rater agreement study.
 - The scores are not calibrated against a production benchmark.
 - Some safety judgments are context-dependent; the short prompts do not represent every real-world scenario.
