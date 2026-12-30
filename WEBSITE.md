@@ -8,7 +8,7 @@ Public portfolio for Patrick Tobe's AI data quality, annotation, evaluation, qua
 - **Vercel project:** `ai-data-evaluation-portfolio`
 - **Git source:** `jaackdoe35-sudo/ai-data-evaluation-portfolio`
 - **Production branch:** `main`
-- **Production commit at publication:** `62a117a6b5f2796cf56b197677f364b4a8c5340b`
+- **Production source:** latest successful deployment from `main` (verify deployment history for the exact commit).
 
 The primary address is a Vercel alias assigned to the production deployment. The default `vercel.app` project hostname remains available as a technical fallback.
 
@@ -26,7 +26,7 @@ The primary address is a Vercel alias assigned to the production deployment. The
 
 ## Evidence policy
 
-Practice examples are self-directed. Most datasets are original; the caption exercise uses a published NASA transcript. The governance case study is fictional and design-oriented. Project 20 includes test specifications and a repeated-trial protocol; the 120-row ledger is currently marked `not_run`. The separate Agent Security Lab report records preliminary free-model trials using original tools. Project 22 is an honor-system practice assessment because its separate reference labels are publicly accessible. The page does not claim paid client work, independent benchmark performance, independent annotator agreement, production throughput or independently verified audio transcription.
+Professional experience includes three paid Mercor engagements involving generalist evaluation, AI response evaluation and prompt engineering (March–October 2026); client and task details are confidential under the platform NDA. This work is actual professional evaluation experience and is not synthetic. Other repository materials include independent annotation, response-evaluation, search-relevance and quality-review work, plus separate AI safety and governance case studies. The governance case study is fictional and design-oriented. Project 20 includes security test specifications and a repeated-trial protocol; the 120-row ledger is marked `not_run`. The separate Agent Security Lab report records preliminary free-model trials using controlled test tools. Project 22 is an honor-system assessment because its separate reference labels are publicly accessible. No independent benchmark performance, independent annotator agreement, production throughput or independently verified audio transcription is claimed.
 
 The GitHub repository is the source of truth for complete samples, methods, execution records and limitations.
 
