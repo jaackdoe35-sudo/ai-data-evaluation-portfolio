@@ -19,7 +19,7 @@ March 2026 – October 2026
 - Applied structured assessment, instruction-following analysis and evidence-based judgment to professional evaluation tasks.
 - Client and task details remain confidential under Mercor's platform NDA.
 
-The paid engagements are actual professional work. They are not original portfolio exercises. The other repository projects are also client-commissioned deliverables. Client and task identifiers are withheld where required by confidentiality.
+The paid engagements are actual professional work, not original portfolio exercises. The AI evaluation and governance deliverables described here are client-commissioned work. The public-system review is separately identified as an evidence-bounded desk review, not a client engagement. Client and task identifiers are withheld where required by confidentiality.
 
 ## Client project evidence
 
