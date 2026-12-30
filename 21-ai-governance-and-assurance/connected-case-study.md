@@ -3,7 +3,7 @@
 **Engagement type:** client-commissioned AI governance and assurance engagement; approved for publication  
 **System:** GOV-001 TalentScreen, the AI-assisted recruitment-screening workflow covered by the engagement  
 **Status:** governance and assurance work products completed; client-engagement testing documented  
-**Evidence boundary:** the published work distinguishes client-engagement analysis from the engagement test records used to exercise the assessment logic. It does not claim independent assurance or operational effectiveness beyond evidence documented in the individual workpapers.
+**Evidence boundary:** the published work distinguishes client-engagement analysis from the engagement test records used to test the assessment logic. It does not claim independent assurance or operational effectiveness beyond evidence documented in the individual workpapers.
 
 ## Executive summary
 
