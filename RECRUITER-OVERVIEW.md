@@ -6,7 +6,7 @@
 
 **Professional AI Evaluation & Prompt Engineering | AI Data Quality | AI Governance and Risk Documentation**
 
-The candidate has completed three paid Mercor engagements involving generalist evaluation, AI response evaluation and prompt engineering (March–October 2026). Client and task details are confidential under Mercor's platform NDA. This is actual paid professional experience, not original or simulated work.
+The candidate has completed three paid Mercor engagements involving generalist evaluation, AI response evaluation and prompt engineering (March–October 2026). Client and task details are confidential under Mercor's platform NDA. These are paid professional engagements; client and task details remain confidential under Mercor's platform NDA.
 
 The GitHub repository contains paid, client-commissioned work across annotation, AI evaluation, security testing and governance. Client and task details are withheld where required by confidentiality; publication reflects client authorization.
 
