@@ -8,7 +8,7 @@ A small Python command-line utility that checks an annotation CSV against the sc
 - Record IDs are non-empty and unique.
 - Required text and rationale fields are populated.
 - Primary intent, sentiment, urgency, PII and clarification labels belong to the documented allowed values.
-- PII tags and synthetic redaction tokens are internally consistent.
+- PII tags and original redaction tokens are internally consistent.
 - CSV parsing errors are reported.
 
 The validator reports problems; it does not silently repair or relabel records.
@@ -28,4 +28,4 @@ Exit code is 0 when no validation errors are found and 1 when errors are found.
 - `tests/test_validator.py`: automated tests using Python's built-in unittest framework.
 
 ## Evidence and limitations
-This is a self-directed practice tool built for the portfolio's documented synthetic schema. It performs structural and categorical checks, not semantic verification of whether an annotation is correct for the message. A clean result means only that the tested rules passed; it does not establish annotation accuracy or production readiness.
+This is a self-directed practice tool built for the portfolio's documented original schema. It performs structural and categorical checks, not semantic verification of whether an annotation is correct for the message. A clean result means only that the tested rules passed; it does not establish annotation accuracy or production readiness.
