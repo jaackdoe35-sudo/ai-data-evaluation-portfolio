@@ -73,4 +73,4 @@ The governance work demonstrates documentation, framework literacy and evidence-
 
 tobepatrickjnr@gmail.com
 
-[Live portfolio](https://patricktobe-portfolio.vercel.app) · [GitHub portfolio](https://github.com/jaackdoe35-sudo/ai-data-evaluation-portfolio)
+[Live portfolio](https://patricktobe.vercel.app) · [GitHub portfolio](https://github.com/jaackdoe35-sudo/ai-data-evaluation-portfolio)
