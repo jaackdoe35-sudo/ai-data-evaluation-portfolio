@@ -27,4 +27,4 @@
 | Local | 3 |
 
 ## Interpretation
-The examples deliberately include constraint mismatches, incomplete answers, topical-but-not-task-relevant results, and direct matches. The labels are author-created practice judgments; this summary is a descriptive QA check, not an independently validated benchmark.
+The examples deliberately include constraint mismatches, incomplete answers, topical-but-not-task-relevant results, and direct matches. The labels are evaluator judgments prepared for the client engagement; this summary is a descriptive QA check, not an independently validated benchmark.
