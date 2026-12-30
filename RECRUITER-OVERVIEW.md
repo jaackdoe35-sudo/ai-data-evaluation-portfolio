@@ -8,7 +8,7 @@
 
 The candidate has completed three paid Mercor engagements involving generalist evaluation, AI response evaluation and prompt engineering (March–October 2026). Client and task details are confidential under Mercor's platform NDA. These are paid professional engagements; client and task details remain confidential under Mercor's platform NDA.
 
-The GitHub repository contains paid, client-commissioned work across annotation, AI evaluation, security testing and governance. Client and task details are withheld where required by confidentiality; publication reflects client authorization.
+The GitHub repository contains client-commissioned deliverables across annotation, AI evaluation, security testing and governance, alongside separately identified public-system research and supporting tools. Client and task details are withheld where required by confidentiality; publication of client work reflects authorization.
 
 ## Portfolio tracks
 
