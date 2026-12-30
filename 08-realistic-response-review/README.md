@@ -19,4 +19,4 @@ The participant also rated both responses across five dimensions: factuality and
 
 ## Scope and limitations
 
-All scenarios and data are synthetic. The reference key is an author-created discussion guide, not an independently adjudicated gold standard. The scores and preference agreement are self-directed practice evidence only; they are not a validated proficiency benchmark, production performance measure, or evidence of paid professional work.
+All scenarios and data are original. The reference key is an author-created discussion guide, not an independently adjudicated gold standard. The scores and preference agreement are self-directed practice evidence only; they are not a validated proficiency benchmark, production performance measure, or evidence of paid professional work.
