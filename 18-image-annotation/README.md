@@ -7,7 +7,7 @@
 The included `sample-scene.svg` is an original vector illustration created for the client engagement, not a third-party photograph or dataset asset.
 
 - Source type: original engagement-created vector artwork
-- Licence: CC0 1.0 dedication for this original portfolio asset
+- Licence: CC0 1.0 dedication for this engagement-created vector asset, approved for public release
 - Dimensions: 1440 × 900 pixels
 - Task: object categorisation and axis-aligned bounding-box annotation
 - Coordinate convention: absolute pixels, origin at top-left; boxes are [x_min, y_min, x_max, y_max]
@@ -36,4 +36,4 @@ Structured version: [annotations.json](annotations.json).
 
 ## Limitations
 
-This is a controlled original vector scene, not a natural-image benchmark. Coordinates were manually defined from the authored vector geometry and have not been independently adjudicated. The sample demonstrates basic object labelling, bounding-box conventions, structured output and a documented QA pass; it does not establish production speed or independent inter-annotator agreement.
+This is a controlled engagement-created vector scene, not a natural-image benchmark. Coordinates were manually defined from the authored vector geometry and have not been independently adjudicated. The sample demonstrates basic object labelling, bounding-box conventions, structured output and a documented QA pass; it does not establish production speed or independent inter-annotator agreement.
