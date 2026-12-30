@@ -1,6 +1,6 @@
 # Paired Response Evaluation — Reference Answer Key
 
-Read this only after completing the challenge. These are reference judgments authored for this practice exercise, not independently adjudicated gold labels.
+Read this only after completing the challenge. These are reference judgments prepared for this client-engagement evaluation, not independently adjudicated gold labels.
 
 | Case | Preferred | Decisive issue | Confidence |
 |---|---|---|---:|
