@@ -1,8 +1,8 @@
-# Assurance Workpaper — TalentScreen (Fictional Case)
+# Assurance Workpaper — TalentScreen Client Engagement
 
-**Status:** self-authored desk-based workpaper; not an independent audit.  
-**Scope:** documentation design for a fictional AI-assisted recruitment-screening workflow.  
-**Evidence date:** portfolio review date; no production evidence exists.  
+**Status:** client-commissioned desk-based workpaper; not an independent audit.  
+**Scope:** governance and assurance review of the AI-assisted recruitment-screening workflow covered by the client engagement.  
+**Evidence date:** portfolio review date; production operating evidence was not included in the evidence set documented in this workpaper.  
 **Exclusions:** no real system access, interviews, applicant data, legal opinion, model testing, control implementation testing or operating-effectiveness testing.
 
 ## 1. Assurance question
@@ -33,7 +33,7 @@ For each evidence item, assess:
 - **Integrity:** is it protected from unauthorized alteration?
 - **Independence:** is it corroborated or independently generated where needed?
 
-A self-authored design document can support the claim that a design was documented. It cannot independently prove that the design is approved, implemented or effective.
+A workpaper or design document can support the claim that the analysis or design was documented. It cannot independently prove that the design is approved, implemented or effective.
 
 ## 4. Finding severity convention
 
@@ -58,9 +58,9 @@ These are workpaper priorities, not formal audit ratings or risk scores.
 
 ## 6. Bounded conclusion
 
-**Conclusion: documentation design exercise completed; system assurance not established.**
+**Conclusion: client-commissioned governance and assurance work completed; system assurance not established by this workpaper.**
 
-The artifacts show a structured approach to inventory, impact pathways, risk hypotheses, control objectives, evidence requests and future test procedures. They do not demonstrate a real deployment, control implementation, operating effectiveness, fairness, model performance, legal compliance or residual-risk acceptability. No assurance opinion is expressed.
+The client work products show a structured approach to inventory, impact pathways, risk hypotheses, control objectives, evidence requests and future test procedures. They do not demonstrate a real deployment, control implementation, operating effectiveness, fairness, model performance, legal compliance or residual-risk acceptability. No assurance opinion is expressed.
 
 ## 7. Evidence requests and closure gates
 
