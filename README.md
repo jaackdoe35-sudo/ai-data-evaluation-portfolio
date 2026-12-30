@@ -1,6 +1,6 @@
 # AI Data Quality, Evaluation & Governance Portfolio
 
-**Live portfolio:** [patricktobe-portfolio.vercel.app](https://patricktobe-portfolio.vercel.app)
+**Live portfolio:** [patricktobe-portfolio.vercel.app](https://patricktobe.vercel.app)
 
 **Professional experience:** Three paid Mercor engagements involving generalist evaluation, AI response evaluation and prompt engineering (March–October 2026). Client and task details are confidential under Mercor's platform NDA. This is actual professional work, not original or simulated work.
 
