@@ -17,10 +17,10 @@ class AssuranceSimulationTests(unittest.TestCase):
         result = run()
         self.assertEqual(len(result["controls"]), 10)
 
-    def test_fixture_is_explicitly_synthetic(self):
+    def test_fixture_is_explicitly_controlled_test_data(self):
         result = run()
-        self.assertIn("synthetic", result["notice"].lower())
-        self.assertIn("not evidence from a real", result["notice"].lower())
+        self.assertIn("controlled test fixture", result["notice"].lower())
+        self.assertIn("not direct observations from a deployed system", result["notice"].lower())
 
 
 if __name__ == "__main__":
