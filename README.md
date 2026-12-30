@@ -6,7 +6,7 @@
 
 **Target roles:** AI Data Annotator · AI Response Evaluator · LLM Evaluator · Search Relevance Evaluator · Annotation Quality Reviewer · AI Quality Analyst · Junior AI Governance / Risk & Assurance Analyst.
 
-This repository presents client-commissioned work across AI data quality, annotation, evaluation, security testing, governance, risk and assurance. The materials include client deliverables, evaluation records, controlled test scenarios, harnesses and supporting QA tools. Client-identifying details are withheld where required; the published work reflects engagements authorized for disclosure.
+This repository presents paid, client-commissioned work across AI data quality, annotation, evaluation, security testing, governance, risk and assurance. The materials include client deliverables, evaluation records, controlled test scenarios, harnesses and supporting QA tools. Client-identifying details are withheld where required; the published work reflects engagements authorized for disclosure.
 
 ## Recruiter starting points
 - [Professional profile](PROFESSIONAL-PROFILE.md)
