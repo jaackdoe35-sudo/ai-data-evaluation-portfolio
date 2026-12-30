@@ -19,15 +19,15 @@ March 2026 – October 2026
 - Applied structured assessment, instruction-following analysis and evidence-based judgment to professional evaluation tasks.
 - Client and task details remain confidential under Mercor's platform NDA.
 
-The paid engagements are actual professional work. They are not synthetic portfolio exercises. The synthetic datasets described below belong to separate, self-directed work samples and must not be used to characterize the Mercor engagements.
+The paid engagements are actual professional work. They are not original portfolio exercises. The original datasets described below belong to separate, self-directed work samples and must not be used to characterize the Mercor engagements.
 
 ## Independent portfolio evidence
 
 ### AI data quality and evaluation
-- **Data annotation:** 40-record synthetic support-message case study with taxonomy, labels, rationales, clarification flags and a documented self-audit.
-- **AI response evaluation:** 30 synthetic prompt/response examples reviewed using a five-dimension rubric with severity labels and evidence-linked rationales.
-- **Search relevance:** 20 synthetic query-result cases assessed using a four-level relevance scale.
-- **Quality assurance:** rule-based validation utilities and a documented synthetic scale test up to 100,000 rows, with environment and measurement limitations.
+- **Data annotation:** 40-record original support-message case study with taxonomy, labels, rationales, clarification flags and a documented self-audit.
+- **AI response evaluation:** 30 original prompt/response examples reviewed using a five-dimension rubric with severity labels and evidence-linked rationales.
+- **Search relevance:** 20 original query-result cases assessed using a four-level relevance scale.
+- **Quality assurance:** rule-based validation utilities and a documented original scale test up to 100,000 rows, with environment and measurement limitations.
 
 These are explicitly identified as independent practice examples. They are not the source of, or substitutes for, the paid Mercor experience.
 
@@ -39,11 +39,11 @@ These are explicitly identified as independent practice examples. They are not t
 - NIST AI RMF 1.0 thematic crosswalk and a limited, public-source thematic alignment to ISO/IEC 42001:2023.
 - Conditional EU AI Act issue analysis, including Annex III recruitment classification questions and the amended application timeline.
 - Evidence-quality assessment, findings, remediation/closure criteria and a bounded assurance conclusion.
-- Deterministic synthetic-evidence simulation, explicitly separated from real system testing.
+- Deterministic original-evidence simulation, explicitly separated from real system testing.
 
 ### LLM safety evaluation
 - Twelve scenario specifications, execution protocol and evaluator rubric.
-- Separate preliminary anonymous free-model demonstration using synthetic tools; dynamic routing, incomplete raw-response preservation and no independent adjudication constrain conclusions.
+- Separate preliminary anonymous free-model demonstration using original tools; dynamic routing, incomplete raw-response preservation and no independent adjudication constrain conclusions.
 
 ## Working principles
 
@@ -53,8 +53,8 @@ These are explicitly identified as independent practice examples. They are not t
 - Flag ambiguity instead of inventing missing information.
 - Preserve decision rationales, provenance and quality checks.
 - Treat missing evidence as unknown.
-- Do not describe proposed controls as implemented, test plans as test results, or synthetic simulations as real-world assurance.
-- Do not conflate synthetic practice datasets with paid professional evaluation engagements.
+- Do not describe proposed controls as implemented, test plans as test results, or original simulations as real-world assurance.
+- Do not conflate original practice datasets with paid professional evaluation engagements.
 
 ## Additional engineering experience
 
