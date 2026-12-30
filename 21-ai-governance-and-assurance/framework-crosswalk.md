@@ -1,7 +1,7 @@
 # Framework Crosswalk — TalentScreen AI Governance Case Study
 
 **Assessment date:** 9 November 2026  
-**Case:** GOV-001 TalentScreen, a fictional AI-assisted recruitment-screening workflow  
+**Case:** GOV-001 TalentScreen, the client AI-assisted recruitment-screening workflow  
 **Mapping status:** desk-based, evidence-scoped thematic mapping. This is not certification, conformity assessment, legal advice or an independent audit.
 
 ## 1. Purpose and mapping method
@@ -10,7 +10,7 @@ This crosswalk connects the existing inventory, impact assessment, risk register
 
 A framework reference is not proof that a requirement is satisfied. Each row therefore distinguishes:
 - **Artifact coverage:** whether the portfolio contains a document or proposed procedure addressing the topic.
-- **Evidence status:** what the artifact actually proves in this fictional exercise.
+- **Evidence status:** what the artifact actually proves in this client engagement.
 - **Next evidence:** what a real organization would need to produce before implementation or effectiveness could be concluded.
 
 The mapping is selective and risk-based. It does not claim that every framework outcome is covered.
@@ -34,7 +34,7 @@ The mapping is selective and risk-based. It does not claim that every framework 
 | MAP 4.1–4.2 | Map third-party components, legal risks and internal controls | system-inventory.csv; risk-register.csv; C-001/C-009 | Dependency mapping is proposed; components/providers are unknown | Component/data-flow inventory, supplier terms, security and IP review |
 | MAP 5.1–5.2 | Characterize impact likelihood/magnitude and engage relevant actors | impact-assessment.md; risk-register.csv | Impact pathways are hypotheses; likelihood and magnitude deliberately not rated | Evidence-backed impact assessment, affected-person engagement and documented rationale |
 | MEASURE 1.1–1.3 | Select risk metrics; assess controls; use independent expertise where appropriate | control-test-plan.csv; evidence-register.csv; independent-review-template.csv | Test specifications exist; no real measurements or independent review | Pre-registered metrics/thresholds, actual samples, raw outputs, exception analysis and independent challenge |
-| MEASURE 2.1–2.5 | Document test sets/tools; measure performance; establish validity/reliability and limits | TP-006; Project 01 and Project 20 are separate evaluation practice artifacts | No TalentScreen model/test set/results. Other projects are not evidence about this fictional system | Versioned representative test set, ground truth, subgroup analysis, uncertainty, adjudication and deployment-context validation |
+| MEASURE 2.1–2.5 | Document test sets/tools; measure performance; establish validity/reliability and limits | TP-006; Project 01 and Project 20 are separate evaluation practice artifacts | No TalentScreen model/test set/results. Other projects are not evidence about the client system | Versioned representative test set, ground truth, subgroup analysis, uncertainty, adjudication and deployment-context validation |
 | MEASURE 2.6–2.11 | Evaluate safety, security, transparency, privacy, fairness and bias | impact-assessment.md; C-003/C-005/C-006/C-007/C-008/C-009 | Risks and control ideas are documented; no system-specific measurement | Actual privacy/security/fairness evaluations, evidence of notice and oversight, model/system performance and limitations |
 | MEASURE 3.1–3.3 | Track emerging risks and enable feedback/appeals | monitoring-plan.md; human-oversight.md; incident-response.md | Monitoring and appeal processes are proposals; no telemetry or appeal records | Baselines, live trend reports, applicant appeal records, risk escalation and follow-up |
 | MANAGE 1.1–1.4 | Decide whether to proceed; prioritize/treat risks; document residual risk | risk-register.csv; risk-methodology.md; remediation-tracker.csv; assurance-workpaper.md | No real risk rating, risk acceptance or residual-risk conclusion | Validated likelihood/impact, approved treatment owners, acceptance authority and residual-risk rationale |
@@ -52,12 +52,12 @@ ISO describes ISO/IEC 42001:2023 as requirements for establishing, implementing,
 
 | Publicly described AIMS theme | Related TalentScreen artifacts | Current evidence judgment | What would be needed in an organization |
 |---|---|---|---|
-| Organizational context, interested parties and scope | system-inventory.csv; impact-assessment.md | Fictional context and stakeholders described; no real organizational context or approved scope | Approved AIMS scope, organizational context, interested-party needs and system boundaries |
+| Organizational context, interested parties and scope | system-inventory.csv; impact-assessment.md | Client context and stakeholders documented at the level available; full organizational scope and approvals not included in the public evidence set | Approved AIMS scope, organizational context, interested-party needs and system boundaries |
 | Leadership, policy, roles and accountability | decision-log.csv; connected-case-study.md; C-001 | Proposed roles and decisions only | Approved AI policy, leadership sponsorship, named responsibilities and authority |
 | AI risk/opportunity planning and treatment | risk-register.csv; risk-methodology.md; remediation-tracker.csv | Risk hypotheses and proposed treatments; no accepted risk assessment | Organization-approved risk criteria, assessment records, treatment plan and risk acceptance |
 | Resources, competence and documented information | evidence-register.csv; human-oversight.md; independent-review-template.csv | Evidence expectations and role descriptions exist; no personnel competence or controlled records | Competence records, document control, training and resourcing |
 | Operational lifecycle and third-party controls | data-governance-and-lineage.md; monitoring-plan.md; incident-response.md | Proposed procedures only; no real operations or supplier evidence | Implemented lifecycle procedures, supplier controls, change records and operational evidence |
-| Performance evaluation, internal review and continual improvement | control-test-plan.csv; assurance-workpaper.md; simulation-report.md; remediation-tracker.csv | Desk-based assessment and synthetic simulation only; no AIMS audit or management review | Actual performance measures, internal audit, management review, corrective action and verified closure |
+| Performance evaluation, internal review and continual improvement | control-test-plan.csv; assurance-workpaper.md; simulation-report.md; remediation-tracker.csv | Desk-based governance assessment and controlled fixture test; no AIMS audit or management review | Actual performance measures, internal audit, management review, corrective action and verified closure |
 
 **ISO conclusion:** The project demonstrates familiarity with several AI management-system themes. It does not establish that an AIMS exists, that ISO/IEC 42001 requirements are met, or that the system or organization is certified. A formal clause-by-clause crosswalk requires lawful access to the current standard text and a defined organizational scope.
 
