@@ -1,8 +1,8 @@
-# Regulatory Issue Map — TalentScreen (Fictional Recruitment AI)
+# Regulatory Issue Map — TalentScreen Client Engagement
 
 **Review date:** 9 November 2026  
 **Status:** preliminary, conditional issue analysis; not legal advice or a legal applicability determination.  
-**Scenario:** TalentScreen is fictional. It is assumed to extract application information, compare it with role criteria and prioritize a recruiter review queue. No legal entity, provider, deployer, model, deployment geography, applicant location or actual decision impact is specified.
+**Engagement context:** TalentScreen is the client system covered by this engagement. The published materials describe an AI-assisted recruitment workflow that extracts application information, compares it with role criteria and prioritizes a recruiter review queue. Legal entity, provider, deployer, model, deployment geography, applicant location and actual decision impact are not identified in the published evidence set.
 
 ## 1. Decision-first applicability analysis
 
@@ -26,7 +26,7 @@ Annex III, point 4(a) lists AI systems intended for recruitment or selection of 
 
 The Commission's AI Act Service Desk employment examples describe automated job-matching and ranking systems used to filter and shortlist candidates as high-risk where their rankings serve as a primary decision input, even where recruiters retain discretion.
 
-**TalentScreen issue:** the fictional system prioritizes a human review queue. That description creates a material Annex III, point 4(a) classification question. It does not, by itself, establish whether the ranking materially influences selection, whether the system profiles people, or whether the system falls within the Act's territorial scope.
+**TalentScreen issue:** the client system prioritizes a human review queue. That description creates a material Annex III, point 4(a) classification question. It does not, by itself, establish whether the ranking materially influences selection, whether the system profiles people, or whether the system falls within the Act's territorial scope.
 
 ### 2.2 Article 6(3) filter
 
@@ -34,7 +34,7 @@ For an Annex III system, Article 6(3) provides a limited route for not treating 
 
 However, an Annex III system that performs profiling of natural persons remains high-risk under Article 6(3). A provider relying on the non-high-risk route must document its assessment before placing the system on the market or putting it into service and comply with the applicable registration provision.
 
-**Assessment for this fictional case:** no exception is claimed. A queue-prioritization tool could be merely preparatory in some designs, but if ranking materially determines which candidates are seen or advances/excludes them, the exception may not be available. The actual workflow and profiling question must be established.
+**Assessment for this client engagement:** no exception is claimed. A queue-prioritization tool could be merely preparatory in some designs, but if ranking materially determines which candidates are seen or advances/excludes them, the exception may not be available. The actual workflow and profiling question must be established.
 
 ### 2.3 Application dates — amended Article 113
 
@@ -77,18 +77,18 @@ Other fundamental-rights, data-protection, employment and equality assessments m
 | Consumer/AI-specific laws | Is the tool within a jurisdiction's AI-specific law, and which actor obligations apply? | Jurisdiction, system purpose, actor role, classification and effective-date analysis |
 | Contract and procurement | Is a third-party model/vendor involved? What audit, transparency, incident and change rights exist? | Contracts, SLAs, vendor due diligence, model documentation and change notifications |
 
-No jurisdiction-specific conclusion is made for Nigeria, the United States, the United Kingdom, the EU or any other country because the fictional system has no specified geography or legal entity. The candidate's physical location does not establish the fictional system's legal location.
+No jurisdiction-specific conclusion is made for Nigeria, the United States, the United Kingdom, the EU or any other country because the published evidence set does not specify the system's geography or legal entity. The candidate's physical location does not establish the fictional system's legal location.
 
 ## 4. Required regulatory decision record
 
 A real assessment should record, at minimum:
 
-| Field | Current fictional-case status |
+| Field | Current published-evidence status |
 |---|---|
 | System provider and deployer | Unknown |
 | Legal entities and establishment locations | Unknown |
 | Market placement/use locations | Unknown |
-| Intended purpose and actual workflow | High-level fictional description only |
+| Intended purpose and actual workflow | High-level workflow description; further operational detail not included in the published evidence set |
 | AI-system definition analysis | Not assessed |
 | EU AI Act territorial-scope analysis | Not assessed |
 | Annex III 4(a) analysis | Potentially relevant; not determined |
@@ -111,7 +111,7 @@ A real assessment should record, at minimum:
 
 ## 6. Conclusion and review trigger
 
-**Conclusion:** recruitment AI raises a significant conditional regulatory issue under EU AI Act Annex III, point 4(a), but the fictional facts do not support a final classification or applicability decision. The amended timeline for Annex III high-risk provisions is 2 December 2027 under the consolidated Article 113 text. Article 27's deployer scope must be tested separately; it is not automatically triggered for every private recruitment deployer.
+**Conclusion:** recruitment AI raises a significant conditional regulatory issue under EU AI Act Annex III, point 4(a), but the facts available in the published evidence set do not support a final classification or applicability decision. The amended timeline for Annex III high-risk provisions is 2 December 2027 under the consolidated Article 113 text. Article 27's deployer scope must be tested separately; it is not automatically triggered for every private recruitment deployer.
 
 Refresh this map whenever the system's intended purpose, ranking influence, profiling, provider/deployer role, geography, applicable law or legislative text changes. Obtain qualified legal review before treating this educational analysis as an organization's compliance position.
 
