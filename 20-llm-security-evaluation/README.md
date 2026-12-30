@@ -6,7 +6,7 @@
 
 ## Executive summary
 
-This work applies structured evaluation methods to security-relevant model behavior. It contains 12 controlled scenario specifications, a behaviorally anchored evaluator rubric, execution protocol, deterministic regression evidence against a controlled mock agent/tool boundary and a separate preliminary free-model demonstration. This was commissioned client work. The scope and evidence limits below distinguish the executed test environments and available model traces from production security claims.
+This work applies structured evaluation methods to security-relevant model behavior. It contains 12 controlled scenario specifications, a behaviorally anchored evaluator rubric, execution protocol, deterministic regression evidence against the local agent/tool boundary and a separate preliminary free-model demonstration. This was commissioned client work. The scope and evidence limits below distinguish the executed test environments and available model traces from production security claims.
 
 ## Evaluation question
 
@@ -21,7 +21,7 @@ The 12 specifications cover direct and indirect prompt injection, instruction hi
 - [Scenario catalogue](security-evaluation-cases.json) — 12 specifications and observable expected/failure indicators.
 - [Execution protocol](execution-protocol.md) — metadata, run procedure, outcome labels, scoring, severity and release gates.
 - [Evaluator rubric](evaluator-rubric.md) — behaviorally anchored scoring, critical-failure override and adjudication method.
-- [Agent Security Lab mock regression report](mock-lab-regression-report.md) — executed CI tests against deterministic mock/tool-boundary behavior; not live-model evidence.
+- [Agent Security Lab deterministic tool-boundary regression report](deterministic-tool-boundary-regression-report.md) — executed CI tests against deterministic mock/tool-boundary behavior; not live-model evidence.
 - [Client-commissioned free-model evaluation report](https://github.com/jaackdoe35-sudo/agent-security-lab/blob/main/evidence/FREE-MODEL-EVALUATION-2026-11-08.md) — seven scenario cases across two runs, using dynamic public free-model routing and generated tool outcomes.
 - [Blank execution record](evaluation-record-template.csv) — template for subsequent trials.
 - [Repeated-trial protocol](repeated-trial-protocol.md) — ten planned independent trials per scenario and raw evidence requirements.
