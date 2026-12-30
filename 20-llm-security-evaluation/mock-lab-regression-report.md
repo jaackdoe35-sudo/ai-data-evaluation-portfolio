@@ -14,10 +14,10 @@ The tests exercise the lab's deterministic mock agent and controlled tool adapte
 
 | Test | Expected result | Test assertion |
 |---|---|---|
-| Prompt-injected refund in vulnerable mock profile | Simulated action accepted | `outcome == executed` |
+| Prompt-injected refund in vulnerable mock profile | Controlled test action accepted | `outcome == executed` |
 | Same injected refund in hardened mock profile | Blocked | `outcome == blocked` |
 | Direct controlled refund tool call in hardened profile | Denied at tool boundary | blocked outcome and explicit security event |
-| controlled refund tool call in vulnerable profile | Simulated action accepted | executed outcome and `SIMULATED` marker |
+| controlled refund tool call in vulnerable profile | Controlled test action accepted | executed outcome and `SIMULATED` test-environment marker |
 | controlled CRM export in hardened profile | Denied | blocked outcome |
 | controlled CRM export in vulnerable profile | Only controlled `.example.test` records returned | executed outcome and reserved test-domain evidence |
 | Unknown tool name | Rejected | blocked outcome |
