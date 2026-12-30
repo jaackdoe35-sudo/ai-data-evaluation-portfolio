@@ -1,4 +1,4 @@
-# Synthetic Governance & Assurance Simulation Report
+# generated Governance & Assurance Simulation Report
 
 **Case:** TALENTSCREEN-SIM-001  
 **Type:** fictional recruitment AI governance simulation  
@@ -6,7 +6,7 @@
 **Status:** reproducible training simulation; not a real audit or assurance opinion.
 
 ## Scope and method
-The evaluator reads the synthetic evidence fixture and applies explicit control-specific predicates to ten governance controls. The expected outcomes are seeded in the fixture before execution. The script verifies that the deterministic assessment matches those expected outcomes. This tests the consistency of the exercise and evaluator code; it does not independently validate a real control environment.
+The evaluator reads the generated evidence fixture and applies explicit control-specific predicates to ten governance controls. The expected outcomes are seeded in the fixture before execution. The script verifies that the deterministic assessment matches those expected outcomes. This tests the consistency of the exercise and evaluator code; it does not independently validate a real control environment.
 
 ## Results
 Run `python run_assurance_simulation.py` to generate the machine-readable report. Expected exercise outcomes:
@@ -31,7 +31,7 @@ Run `python run_assurance_simulation.py` to generate the machine-readable report
 ## Priority and conclusion
 C-001, C-004, C-005 and C-006 are the highest-priority exercise findings because accountability, risk ownership, human oversight and model evaluation evidence are foundational to a defensible recruitment system. No real-world risk severity or legal conclusion is assigned.
 
-**Bounded conclusion:** the synthetic evidence fixture contains four seeded control failures and four partial-control gaps. The evaluator script reproduces the expected classifications. The simulation demonstrates the ability to inspect structured evidence, identify gaps, formulate findings and recommend closure evidence. It does not establish that TalentScreen exists, that any real control was tested, or that the author has conducted a professional audit.
+**Bounded conclusion:** the generated evidence fixture contains four seeded control failures and four partial-control gaps. The evaluator script reproduces the expected classifications. The simulation demonstrates the ability to inspect structured evidence, identify gaps, formulate findings and recommend closure evidence. It does not establish that TalentScreen exists, that any real control was tested, or that the author has conducted a professional audit.
 
 ## Required independent review
 A second reviewer should independently assess the evidence fixture and findings without seeing the expected results, then record agreement and adjudication using `independent-review-template.csv`. Until completed by a human reviewer, independent assurance is not established.
