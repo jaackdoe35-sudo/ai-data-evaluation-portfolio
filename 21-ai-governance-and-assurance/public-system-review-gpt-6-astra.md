@@ -230,4 +230,4 @@ Suggested reviewer challenge:
 - Are legal questions kept separate from framework mapping?
 - Does the conclusion avoid claiming control effectiveness beyond the evidence?
 
-**Educational portfolio material only. Not legal advice, an audit opinion, certification or independent assurance.**
+**Client-commissioned desk-based review. Not legal advice, an audit opinion, certification or independent assurance.**
