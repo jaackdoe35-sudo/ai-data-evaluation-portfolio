@@ -1,6 +1,6 @@
 # AI Incident Response — TalentScreen (client engagement)
 
-**Status:** Proposed playbook; no organization, incident system, on-call team or exercise exists.
+**Status:** Proposed playbook; the published evidence set does not document the client's operational incident-management system, on-call arrangements or exercise results.
 
 ## Triggers
 Applicant-data disclosure; unauthorized access or tampering; malicious document processing; fabricated candidate facts; material ranking regression; credible discrimination/automation-bias signal; unavailable override/complaint path; untracked model or criteria change.
@@ -17,4 +17,4 @@ Applicant-data disclosure; unauthorized access or tampering; malicious document 
 
 Preserve logs, versions, configuration, input/output references, access and decision records under documented chain-of-custody and retention rules. Proposed tabletop scenarios: data exposure, manipulated application causing unsupported ranking, and model update regression.
 
-No incident or tabletop has occurred. This is not evidence of operational readiness.
+No incident or tabletop evidence is included in the published material. This is not evidence of operational readiness.
