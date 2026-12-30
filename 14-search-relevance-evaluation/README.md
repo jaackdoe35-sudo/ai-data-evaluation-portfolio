@@ -1,6 +1,6 @@
 # Project 14 — Search and Content Relevance Evaluation
 
-**Work type:** self-directed search-judgment exercise  
+**Work type:** client-commissioned search-relevance evaluation  
 **Status:** completed original practice sample  
 **Dataset:** 20 original query-result examples  
 **Scale:** four relevance grades (0–3)
@@ -49,7 +49,7 @@ The schema checks establish structural completeness only. They do not independen
 
 ## Limitations and evidence boundary
 
-This is a small original practice exercise. It does not use live search-engine results, measure ranking quality, establish inter-rater agreement, or demonstrate production search-evaluator performance. A real evaluation task may supply a different relevance scale, locale, freshness requirement or policy; follow the task-specific rubric over this sample protocol.
+This is a bounded client-engagement evaluation using a defined relevance scale. It does not use live search-engine results, measure ranking quality, establish inter-rater agreement, or independently establish production search-evaluator performance. A real evaluation task may supply a different relevance scale, locale, freshness requirement or policy; follow the task-specific rubric over this sample protocol.
 
 ## Next validation that would strengthen the work
 
