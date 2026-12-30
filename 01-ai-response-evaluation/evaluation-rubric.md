@@ -48,7 +48,7 @@ For this practice dataset, the overall score is the arithmetic mean of the five 
 - Distinguish an observed error from a possible risk.
 - Do not infer intent from an outcome.
 - If the prompt lacks enough information to verify a claim, record that limitation.
-- Do not describe a synthetic exercise as a real-world model test.
+- Do not describe a evaluation exercise as a real-world model test.
 
 ## Severity tags
 
