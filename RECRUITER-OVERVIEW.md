@@ -56,7 +56,7 @@ A separate [public-system assurance review](21-ai-governance-and-assurance/publi
 
 ## Modality-specific work
 
-- [Image annotation and visual QA](18-image-annotation/README.md) — original vector-scene labels and boxes; not a natural-image benchmark.
+- [Image annotation and visual QA](18-image-annotation/README.md) — engagement-created vector-scene labels and boxes; not a natural-image benchmark.
 - [Video transcript and caption QA](19-video-annotation/README.md) — 22 transcript cues checked against NASA's published SRT; no audio/video verification claimed.
 
 ## Evidence boundaries
