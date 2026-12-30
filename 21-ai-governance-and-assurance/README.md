@@ -1,6 +1,6 @@
 # AI Governance & Assurance — Simulated Recruitment AI Case Study
 
-**Status:** connected design case study with deterministic synthetic-evidence simulation. TalentScreen is fictional. No real organization, model, applicant data, deployed workflow, owner or operating control was assessed.
+**Status:** connected design case study with deterministic generated-evidence simulation. TalentScreen is fictional. No real organization, model, applicant data, deployed workflow, owner or operating control was assessed.
 
 ## Scenario and objective
 
@@ -17,18 +17,18 @@ TalentScreen is an illustrative AI-assisted recruitment-screening workflow. It e
 - [Data governance and lineage](data-governance-and-lineage.md), [human oversight](human-oversight.md), [monitoring plan](monitoring-plan.md) and [incident response](incident-response.md).
 - [Framework crosswalk](framework-crosswalk.md) — NIST AI RMF 1.0 thematic mapping and limited public-source alignment to ISO/IEC 42001:2023, with evidence status and gaps.
 - [Regulatory issue map](regulatory-mapping.md) — conditional EU AI Act recruitment analysis and current consolidated application-date note; not a legal determination.
-- [Evidence judgment and findings](evidence-judgment-and-findings.md) — evidence hierarchy, synthetic simulation interpretation, prioritized findings and closure conditions.
+- [Evidence judgment and findings](evidence-judgment-and-findings.md) — evidence hierarchy, generated simulation interpretation, prioritized findings and closure conditions.
 - [Assurance report](assurance-report.md) and [assurance workpaper](assurance-workpaper.md) — bounded conclusions; no assurance opinion.
 - [Recruiter evidence matrix](recruiter-evidence-matrix.md) — role-to-artifact mapping and evidence limitations.
 - [Connected case study](connected-case-study.md) — lifecycle traceability from inventory through assurance.
 - [Public-system assurance review](public-system-review-gpt-6-astra.md) — evidence-bounded desk review of OpenAI GPT-6 Astra's public system card; includes primary-source register, NIST AI RMF application, control traceability, findings, conditional regulatory screening, evidence requests and closure tests. This is separate from the fictional TalentScreen simulation and does not claim internal access or independent assurance.
 - [Decision log](decision-log.csv), [remediation tracker](remediation-tracker.csv) and [independent review template](independent-review-template.csv).
-- [Synthetic evidence fixture](synthetic-control-evidence.json), [simulation runner](run_assurance_simulation.py) and [simulation report](simulation-report.md).
+- [generated evidence fixture](generated-control-evidence.json), [simulation runner](run_assurance_simulation.py) and [simulation report](simulation-report.md).
 - [Validator](validator.py) — structural CSV/reference checks only.
 
 ## Governance lifecycle
 
-The case connects intake and inventory, impact analysis, risk identification, control design, test planning, evidence collection, deterministic synthetic simulation, remediation and a bounded assurance conclusion. Risk-to-control traceability links R-001–R-008 to C-001–C-010, test procedures and evidence expectations.
+The case connects intake and inventory, impact analysis, risk identification, control design, test planning, evidence collection, deterministic generated simulation, remediation and a bounded assurance conclusion. Risk-to-control traceability links R-001–R-008 to C-001–C-010, test procedures and evidence expectations.
 
 ## Framework literacy
 
@@ -45,7 +45,7 @@ The work separates:
 4. operating-effectiveness evidence; and
 5. independent assurance.
 
-A document demonstrates that a design was written. A test plan is not an executed test. A synthetic fixture tests the evaluator's behavior against seeded records; it is not evidence from a deployed system. No proposed control receives implementation or risk-reduction credit without direct evidence.
+A document demonstrates that a design was written. A test plan is not an executed test. A generated fixture tests the evaluator's behavior against seeded records; it is not evidence from a deployed system. No proposed control receives implementation or risk-reduction credit without direct evidence.
 
 ## Current conclusion
 
