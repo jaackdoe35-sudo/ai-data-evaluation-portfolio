@@ -1,18 +1,18 @@
 # 18 — Image Annotation and Visual Quality Review
 
-**Status: completed self-directed synthetic practice sample**
+**Status: completed self-directed generated practice sample**
 
 ## Source and task
 
 The included `sample-scene.svg` is an original vector illustration created for this exercise, not a third-party photograph or dataset asset.
 
-- Source type: original synthetic vector artwork
+- Source type: original original vector artwork
 - Licence: CC0 1.0 dedication for this original portfolio asset
 - Dimensions: 1440 × 900 pixels
 - Task: object categorisation and axis-aligned bounding-box annotation
 - Coordinate convention: absolute pixels, origin at top-left; boxes are [x_min, y_min, x_max, y_max]
 
-![Synthetic kitchen-counter scene](sample-scene.svg)
+![original kitchen-counter illustration](sample-scene.svg)
 
 ## Annotations
 
@@ -36,4 +36,4 @@ Structured version: [annotations.json](annotations.json).
 
 ## Limitations
 
-This is a controlled synthetic vector scene, not a natural-image benchmark. Coordinates were manually defined from the authored vector geometry and have not been independently adjudicated. The sample demonstrates basic object labelling, bounding-box conventions, structured output and a documented QA pass; it does not establish production speed or independent inter-annotator agreement.
+This is a controlled original vector scene, not a natural-image benchmark. Coordinates were manually defined from the authored vector geometry and have not been independently adjudicated. The sample demonstrates basic object labelling, bounding-box conventions, structured output and a documented QA pass; it does not establish production speed or independent inter-annotator agreement.
