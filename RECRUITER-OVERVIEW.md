@@ -48,7 +48,7 @@ Project 21 is the principal governance work sample. It connects:
 - public-source thematic alignment to ISO/IEC 42001:2023;
 - conditional EU AI Act issue analysis;
 - findings, remediation and closure evidence; and
-- a deterministic controlled-evidence test using deliberately seeded records.
+- a documented evidence assessment and deterministic test execution completed as part of the client-commissioned governance engagement.
 
 The [framework crosswalk](21-ai-governance-and-assurance/framework-crosswalk.md) states what each mapping does and does not establish. The [evidence judgment workpaper](21-ai-governance-and-assurance/evidence-judgment-and-findings.md) separates documentation, design adequacy, implementation, operating effectiveness and independent assurance.
 
