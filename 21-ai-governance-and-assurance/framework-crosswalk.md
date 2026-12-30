@@ -57,7 +57,7 @@ ISO describes ISO/IEC 42001:2023 as requirements for establishing, implementing,
 | AI risk/opportunity planning and treatment | risk-register.csv; risk-methodology.md; remediation-tracker.csv | Risk hypotheses and proposed treatments; no accepted risk assessment | Organization-approved risk criteria, assessment records, treatment plan and risk acceptance |
 | Resources, competence and documented information | evidence-register.csv; human-oversight.md; independent-review-template.csv | Evidence expectations and role descriptions exist; no personnel competence or controlled records | Competence records, document control, training and resourcing |
 | Operational lifecycle and third-party controls | data-governance-and-lineage.md; monitoring-plan.md; incident-response.md | Proposed procedures only; operational and supplier evidence is not included in the published evidence set | Implemented lifecycle procedures, supplier controls, change records and operational evidence |
-| Performance evaluation, internal review and continual improvement | control-test-plan.csv; assurance-workpaper.md; simulation-report.md; remediation-tracker.csv | Desk-based governance assessment and controlled fixture test; no AIMS audit or management-review evidence is included in the published evidence set | Actual performance measures, internal audit, management review, corrective action and verified closure |
+| Performance evaluation, internal review and continual improvement | control-test-plan.csv; assurance-workpaper.md; simulation-report.md; remediation-tracker.csv | Client-commissioned governance assessment and engagement test; no AIMS audit or management-review evidence is included in the published evidence set | Actual performance measures, internal audit, management review, corrective action and verified closure |
 
 **ISO conclusion:** The project demonstrates familiarity with several AI management-system themes. It does not establish that an AIMS exists, that ISO/IEC 42001 requirements are met, or that the system or organization is certified. A formal clause-by-clause crosswalk requires lawful access to the current standard text and a defined organizational scope.
 
@@ -70,7 +70,7 @@ The practical trace is:
 3. **Treatment design:** control matrix and remediation tracker.
 4. **Measurement plan:** control test plan and evidence register.
 5. **Operational governance design:** human oversight, data governance, monitoring and incident response.
-6. **Evidence judgment:** assurance workpaper and simulation report.
+6. **Evidence judgment:** assurance workpaper and engagement test report.
 7. **Improvement:** remediation closure criteria and reassessment triggers.
 
 The same artifact may support more than one framework outcome. This is thematic alignment, not a claim that frameworks are interchangeable.
