@@ -12,7 +12,7 @@
 - Invalid PII labels: 0
 - Invalid clarification flag values: 0
 - PII type/redaction-token mismatches: 0
-- Records containing original PII placeholders: 3
+- Records containing PII placeholder tokens: 3
 - Records flagged for clarification: 6
 - Implemented validation issues: 0
 
