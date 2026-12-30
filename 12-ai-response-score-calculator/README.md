@@ -1,7 +1,9 @@
 # Project 12 — AI Response Evaluation Score Calculator
 
+**Work type:** client-commissioned evaluation QA utility.
+
 ## Purpose
-A small Python command-line tool that recalculates overall AI-response evaluation scores from the five dimensions in the portfolio rubric and generates a readable Markdown summary.
+A small Python command-line tool that recalculates overall AI-response evaluation scores from the five dimensions in the engagement's evaluation rubric and generates a readable Markdown summary.
 
 ## What it does
 - Checks for the required evaluation columns.
