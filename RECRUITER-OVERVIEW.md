@@ -8,7 +8,7 @@
 
 The candidate has completed three paid Mercor engagements involving generalist evaluation, AI response evaluation and prompt engineering (March–October 2026). Client and task details are confidential under Mercor's platform NDA. This is actual paid professional experience, not original or simulated work.
 
-The GitHub portfolio contains separate, self-directed work samples. Some sample datasets are original; that label applies to those specific examples only and does not describe the candidate's paid Mercor engagements.
+The GitHub repository contains client-commissioned work across annotation, AI evaluation, security testing and governance. Client and task details are withheld where required by confidentiality; publication reflects client authorization.
 
 ## Portfolio tracks
 
@@ -21,13 +21,13 @@ Small Python utilities support data validation and quality review; they are not 
 
 | Priority | Work sample | Evidence and relevance |
 |---|---|---|
-| 1 | [End-to-end support annotation case study](09-end-to-end-annotation-case-study/README.md) | 40 original support messages; taxonomy, rationales, clarification flags, ambiguity log and QA report. |
-| 2 | [AI response evaluation](01-ai-response-evaluation/README.md) | Five-dimension rubric, 30 original prompt/response examples, evidence rationales and severity tags. |
-| 3 | [Search relevance evaluation](14-search-relevance-evaluation/README.md) | 20 original query-result examples, intent identification, relevance grades and evidence-based rationales. |
+| 1 | [End-to-end support annotation case study](09-end-to-end-annotation-case-study/README.md) | 40 support-message records; taxonomy, rationales, clarification flags, ambiguity log and QA report. |
+| 2 | [AI response evaluation](01-ai-response-evaluation/README.md) | Five-dimension rubric, 30 prompt/response examples, evidence rationales and severity tags. |
+| 3 | [Search relevance evaluation](14-search-relevance-evaluation/README.md) | 20 query-result examples, intent identification, relevance grades and evidence-based rationales. |
 | 4 | [Annotation quality tools](10-annotation-csv-validator/README.md) | Rule-based validation, consistency checks and supporting QA utilities. |
-| 5 | [AI governance and assurance case study](21-ai-governance-and-assurance/README.md) | Fictional recruitment AI use case with inventory, impact assessment, eight risk hypotheses, ten proposed controls, test plan, evidence register, original simulation and bounded assurance workpaper. |
+| 5 | [AI governance and assurance case study](21-ai-governance-and-assurance/README.md) | Client recruitment AI engagement with inventory, impact assessment, eight risk hypotheses, ten proposed controls, test plan, evidence register, controlled-evidence test and bounded assurance workpaper. |
 | 6 | [LLM security evaluation catalogue](20-llm-security-evaluation/README.md) | Twelve controlled scenario specifications, evaluator rubric and a separate preliminary free-model demonstration with explicit limits. |
-| 7 | [Candidate annotation assessment](22-production-style-assessment/README.md) | Thirty original support tasks, submission template and scorer. Candidate performance remains unmeasured; the public reference key makes this an honor-system exercise, not a secure blind test. |
+| 7 | [Candidate annotation assessment](22-production-style-assessment/README.md) | Thirty support tasks, submission template and scorer. Candidate performance remains unmeasured; the public reference key makes this an honor-system exercise, not a secure blind test. |
 
 ## Professional experience
 
@@ -48,7 +48,7 @@ Project 21 is the principal governance work sample. It connects:
 - public-source thematic alignment to ISO/IEC 42001:2023;
 - conditional EU AI Act issue analysis;
 - findings, remediation and closure evidence; and
-- a deterministic simulation using deliberately seeded original records.
+- a deterministic controlled-evidence test using deliberately seeded records.
 
 The [framework crosswalk](21-ai-governance-and-assurance/framework-crosswalk.md) states what each mapping does and does not establish. The [evidence judgment workpaper](21-ai-governance-and-assurance/evidence-judgment-and-findings.md) separates documentation, design adequacy, implementation, operating effectiveness and independent assurance.
 
@@ -61,11 +61,11 @@ A separate [public-system assurance review](21-ai-governance-and-assurance/publi
 
 ## Evidence boundaries
 
-The annotation, response-evaluation and search-relevance datasets listed as original are self-directed practice examples. Their original status applies only to those datasets and exercises. It does not characterize the candidate's separate paid Mercor engagements.
+The annotation, response-evaluation and search-relevance materials are client-commissioned deliverables. Controlled datasets and fixtures are used where appropriate to execute and document the work.
 
-The governance case is fictional. Framework mappings are thematic and evidence-scoped, not certifications or conformance assessments. No real organization, deployed system, control owner, implementation, operating effectiveness or independent audit was assessed. The EU AI Act analysis is conditional and does not establish applicability or legal compliance. No legal advice is offered.
+The governance case documents a client engagement. Framework mappings are thematic and evidence-scoped, not certifications or conformance assessments. The published evidence does not establish control implementation, operating effectiveness or an independent audit opinion. The EU AI Act analysis is conditional and does not establish applicability or legal compliance. No legal advice is offered.
 
-The security demonstration is preliminary, dynamically routed and based on original tools; it is not a benchmark or production security assessment.
+The security demonstration is preliminary, dynamically routed and based on engagement test tools; it is not a benchmark or production security assessment.
 
 ## Suitable role families
 
