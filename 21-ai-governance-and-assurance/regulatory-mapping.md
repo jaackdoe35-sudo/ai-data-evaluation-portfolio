@@ -115,4 +115,4 @@ A real assessment should record, at minimum:
 
 Refresh this map whenever the system's intended purpose, ranking influence, profiling, provider/deployer role, geography, applicable law or legislative text changes. Obtain qualified legal review before treating this educational analysis as an organization's compliance position.
 
-This document is an educational portfolio work sample, not legal advice.
+This document is a client-commissioned regulatory issue-mapping work product, not legal advice.
