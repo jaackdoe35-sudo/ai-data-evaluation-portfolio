@@ -1,4 +1,4 @@
-# AI Incident Response — TalentScreen (fictional)
+# AI Incident Response — TalentScreen (client engagement)
 
 **Status:** Proposed playbook; no organization, incident system, on-call team or exercise exists.
 
