@@ -1,6 +1,6 @@
 # Human Oversight Design — TalentScreen (client engagement)
 
-**Status:** Proposed workflow. No actual reviewer, interface, training or decision record exists.
+**Status:** Proposed workflow. The published evidence set does not include an observed reviewer workflow, interface walkthrough, training record or decision sample.
 
 Meaningful oversight requires a competent reviewer to understand system limitations, inspect source evidence, have adequate time and authority, and be able to correct, override or escalate. A click-through or signature is not sufficient evidence.
 
@@ -15,7 +15,7 @@ Meaningful oversight requires a competent reviewer to understand system limitati
 8. Monitor override patterns, unsupported rationales and group outcomes where lawful.
 
 ## Proposed accountabilities
-System owner: purpose, approval and pause authority. HR process owner: criteria and workflow. Recruiter: independent review and correction. Model owner: versions and validation. Privacy/legal: applicability and rights. Security: access and incidents. Independent assurance: challenge and evidence review. All roles are placeholders, not actual appointments.
+System owner: purpose, approval and pause authority. HR process owner: criteria and workflow. Recruiter: independent review and correction. Model owner: versions and validation. Privacy/legal: applicability and rights. Security: access and incidents. Independent assurance: challenge and evidence review. The roles are proposed accountabilities; verified appointments are not documented in the published material.
 
 ## Tests required
-Seed extraction errors and verify detection; trace every material field to a source; test override and escalation; assess reviewer understanding; inspect review and correction logs. No test has been run. This design does not prove effective oversight or legal compliance.
+Seed extraction errors and verify detection; trace every material field to a source; test override and escalation; assess reviewer understanding; inspect review and correction logs. No human-oversight test result is documented in this workpaper. This design does not prove effective oversight or legal compliance.
