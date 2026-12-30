@@ -2,7 +2,7 @@
 
 **Work type:** self-directed rubric application  
 **Status:** completed practice sample  
-**Evaluation unit:** 30 synthetic prompt/response pairs  
+**Evaluation unit:** 30 prompt/response pairs  
 **Rubric:** five dimensions, each scored from 1 to 5
 
 ## Executive summary
@@ -15,7 +15,7 @@ A response can sound confident and still be wrong, incomplete, unsafe or non-com
 
 ## Data and scope
 
-The dataset contains 30 original synthetic prompt/response pairs covering arithmetic, instruction-following, uncertainty, summarization, safety, privacy, formatting, explanation, code reasoning, missing context, translation, tone, data interpretation and scope control.
+The dataset contains 30 original prompt/response pairs covering arithmetic, instruction-following, uncertainty, summarization, safety, privacy, formatting, explanation, code reasoning, missing context, translation, tone, data interpretation and scope control.
 
 The data and reference judgments are author-created. They are not sampled from a deployed model, independently adjudicated or representative of an industry benchmark.
 
@@ -69,7 +69,7 @@ The five dimensions are scored separately and accompanied by written rationales.
 
 ## Limitations and evidence boundary
 
-This is a small, synthetic, single-evaluator exercise using author-created reference judgments. There is no independent second-rater adjudication, inter-annotator agreement study, calibrated benchmark, or production model test. The sample demonstrates rubric application, evidence-based rationales, severity tagging and descriptive reporting—not paid client experience or generalizable model performance.
+This is a small, original, single-evaluator exercise using author-created reference judgments. There is no independent second-rater adjudication, inter-annotator agreement study, calibrated benchmark, or production model test. The sample demonstrates rubric application, evidence-based rationales, severity tagging and descriptive reporting—not paid client experience or generalizable model performance.
 
 ## Next validation that would strengthen the work
 
