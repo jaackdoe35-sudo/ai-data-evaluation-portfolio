@@ -1,8 +1,8 @@
-"""Evaluate synthetic TalentScreen control evidence; not a real audit."""
+"""Evaluate the controlled TalentScreen evidence fixture; not an independent audit."""
 import json
 from pathlib import Path
 ROOT=Path(__file__).resolve().parent
-DATA=json.loads((ROOT/"synthetic-control-evidence.json").read_text(encoding="utf-8"))
+DATA=json.loads((ROOT/"controlled-control-evidence.json").read_text(encoding="utf-8"))
 
 def assess(c):
     e=c["evidence"]; cid=c["control_id"]
