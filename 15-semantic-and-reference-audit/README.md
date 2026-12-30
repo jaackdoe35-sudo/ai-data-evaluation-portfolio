@@ -83,7 +83,7 @@ PII examples use original tokens only. The structural audit checks tag/span agre
 
 Reviewed each query, intent, result title/snippet, grade, and rationale against the four-grade relevance scale.
 
-The labels distinguish direct matches (for example SR001–SR006, SR010–SR011, SR016, SR019), partial/constraint-mismatched results (SR007–SR009, SR012–SR017), and results that fail the dominant intent (SR018, SR020). The grade choices are plausible under this practice scale; cases with missing requested attributes are not treated as full matches.
+The labels distinguish direct matches (for example SR001–SR006, SR010–SR011, SR016, SR019), partial/constraint-mismatched results (SR007–SR009, SR012–SR017), and results that fail the dominant intent (SR018, SR020). The grade choices are plausible under the defined four-grade relevance scale; cases with missing requested attributes are not treated as full matches.
 
 **Residual limitation:** Search relevance grading is inherently rubric- and locale-dependent. The dataset uses original snippets, not live results. A second rater could reasonably debate some grade-1 versus grade-2 boundaries, especially where a result is topically related but misses a key constraint. The four review-flagged cases remain useful examples of ambiguity.
 
