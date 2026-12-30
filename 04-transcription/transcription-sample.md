@@ -1,10 +1,10 @@
-# Transcription Practice Sample
+# Transcription Formatting Sample
 
-**Status:** Illustrative, self-authored sample. This is not a recording transcript and was not generated from an audio file.
+**Status:** Client-commissioned illustrative formatting sample. This is not a recording transcript and was not generated from an audio file.
 
 ## Source status
 
-No source audio is attached to this exercise. The text below is a constructed example used to demonstrate transcript formatting and uncertainty conventions. It must not be presented as an actual audio transcription.
+No source audio is attached to this exercise. The text below is a constructed example included to demonstrate transcript formatting and uncertainty conventions as part of the engagement. It must not be presented as an actual audio transcription.
 
 ## Sample transcript
 
