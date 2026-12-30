@@ -26,7 +26,7 @@ The primary address is a Vercel alias assigned to the production deployment. The
 
 ## Evidence policy
 
-Practice examples are self-directed. Most datasets are synthetic; the caption exercise uses a published NASA transcript. The governance case study is fictional and design-oriented. Project 20 includes test specifications and a repeated-trial protocol; the 120-row ledger is currently marked `not_run`. The separate Agent Security Lab report records preliminary free-model trials using synthetic tools. Project 22 is an honor-system practice assessment because its separate reference labels are publicly accessible. The page does not claim paid client work, independent benchmark performance, independent annotator agreement, production throughput or independently verified audio transcription.
+Practice examples are self-directed. Most datasets are original; the caption exercise uses a published NASA transcript. The governance case study is fictional and design-oriented. Project 20 includes test specifications and a repeated-trial protocol; the 120-row ledger is currently marked `not_run`. The separate Agent Security Lab report records preliminary free-model trials using original tools. Project 22 is an honor-system practice assessment because its separate reference labels are publicly accessible. The page does not claim paid client work, independent benchmark performance, independent annotator agreement, production throughput or independently verified audio transcription.
 
 The GitHub repository is the source of truth for complete samples, methods, execution records and limitations.
 
