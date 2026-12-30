@@ -12,7 +12,7 @@ This project used six original, realistic-response review cases. Each response w
 
 The participant also made a pairwise preference decision for each case.
 
-All scenarios and the reference key were author-created. The reference key is a discussion guide, not an independently adjudicated gold standard. These results are self-directed practice evidence, not a validated proficiency benchmark or evidence of paid professional work.
+The scenarios and reference key were prepared for the client engagement. The reference key is a discussion guide, not an independently adjudicated gold standard. These results are client-engagement evaluation evidence, not a validated proficiency benchmark.
 
 ## Final pairwise preferences
 
