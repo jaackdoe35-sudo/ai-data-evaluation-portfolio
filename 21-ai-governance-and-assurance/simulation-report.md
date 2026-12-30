@@ -1,6 +1,6 @@
 # Governance & Assurance Controlled-Evidence Test Report
 
-**Case:** TALENTSCREEN-SIM-001  
+**Case:** TALENTSCREEN-CTRL-001  
 **Type:** controlled evidence-fixture test within a client-commissioned governance and assurance engagement  
 **Evidence date:** 2026-11-08  
 **Status:** reproducible controlled test; not an independent audit or assurance opinion.
