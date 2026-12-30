@@ -47,7 +47,7 @@ For the assumed Annex III recruitment use case, 2 December 2027 is the relevant 
 
 ### 2.4 Potential obligations if the system is in scope and classified high-risk
 
-The following are issue areas to assess, not findings that the fictional system currently breaches or satisfies the Act:
+The following are issue areas to assess, not findings that the client system currently breaches or satisfies the Act:
 
 | Provision | Subject | Governance/control evidence to request | Related portfolio artifacts |
 |---|---|---|---|
@@ -77,7 +77,7 @@ Other fundamental-rights, data-protection, employment and equality assessments m
 | Consumer/AI-specific laws | Is the tool within a jurisdiction's AI-specific law, and which actor obligations apply? | Jurisdiction, system purpose, actor role, classification and effective-date analysis |
 | Contract and procurement | Is a third-party model/vendor involved? What audit, transparency, incident and change rights exist? | Contracts, SLAs, vendor due diligence, model documentation and change notifications |
 
-No jurisdiction-specific conclusion is made for Nigeria, the United States, the United Kingdom, the EU or any other country because the published evidence set does not specify the system's geography or legal entity. The candidate's physical location does not establish the fictional system's legal location.
+No jurisdiction-specific conclusion is made for Nigeria, the United States, the United Kingdom, the EU or any other country because the published evidence set does not specify the system's geography or legal entity. The candidate's physical location does not establish the client system's legal location.
 
 ## 4. Required regulatory decision record
 
