@@ -3,7 +3,7 @@ E-001,C-001,Approved inventory and accountable owner,System owner,not_available,
 E-002,C-002,Impact assessment and affected-person analysis,Governance lead,documented_draft,Trace impacts to mitigations,Client-engagement qualitative draft; independent review not documented
 E-003,C-003,Data lineage and field-level inventory,Data owner,proposed,Trace values source-to-output,Operational data-flow evidence not included in the published evidence set
 E-004,C-004,Approved risk treatments,Risk owner,not_available,Inspect treatment decisions,Verified accountable-owner evidence not included in the published evidence set
-E-005,C-005,Human oversight and reviewer test records,HR owner,proposed,Observe seeded-error and override tests,Observed workflow and reviewer evidence not included in the published evidence set
+E-005,C-005,Human oversight and reviewer test records,HR owner,proposed,Observe engagement test cases and reviewer override tests,Observed workflow and reviewer evidence not included in the published evidence set
 E-006,C-006,Evaluation protocol and model results,Model owner,not_available,Reperform evaluation,Model and dataset evidence not included in the published evidence set
 E-007,C-007,Approved documentation and notices,Legal and HR,not_available,Compare notices with actual use,Legal-review evidence not included in the published evidence set
 E-008,C-008,Access-controlled logs and retention evidence,Security owner,not_available,Sample logs and deletion evidence,Operational log and platform evidence not included in the published evidence set
