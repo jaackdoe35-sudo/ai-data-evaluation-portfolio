@@ -7,7 +7,7 @@
 
 ## Scope and environment
 
-Four existing rule-based utilities were exercised against deterministic synthetic datasets of 10,000, 50,000 and 100,000 rows:
+Four existing rule-based utilities were exercised against deterministic generated datasets of 10,000, 50,000 and 100,000 rows:
 
 - Annotation CSV Validator
 - Annotation Consistency Checker
@@ -44,5 +44,5 @@ These figures describe only this run and environment. `tracemalloc` does **not**
 
 ## Evidence boundary
 
-This is a reproducible synthetic scale test of the current implementations, not a production certification, client-data test, independent semantic-accuracy assessment or proof of production readiness. The consistency checker detects only its configured patterns. A clean result does not establish that the underlying annotations are semantically correct.
+This is a reproducible generated scale test of the current implementations, not a production certification, client-data test, independent semantic-accuracy assessment or proof of production readiness. The consistency checker detects only its configured patterns. A clean result does not establish that the underlying annotations are semantically correct.
 
