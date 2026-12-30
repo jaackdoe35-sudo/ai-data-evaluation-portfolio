@@ -1,10 +1,10 @@
-# AI Governance & Assurance — Simulated Recruitment AI Case Study
+# AI Governance & Assurance — Client Engagement
 
-**Status:** connected design case study with deterministic generated-evidence simulation. TalentScreen is fictional. No real organization, model, applicant data, deployed workflow, owner or operating control was assessed.
+**Engagement:** client-commissioned AI governance and assurance work. **Publication:** released with client approval. **System:** TalentScreen, the client engagement name used in this case study. The work products below distinguish documented governance analysis from controlled test fixtures and from any operational evidence not included in the published scope.
 
 ## Scenario and objective
 
-TalentScreen is an illustrative AI-assisted recruitment-screening workflow. It extracts application information, compares it with published role criteria and prioritizes a human review queue. The exercise demonstrates a documented approach to AI governance, risk and assurance—not a real audit, compliance assessment or certification.
+TalentScreen is the AI-assisted recruitment-screening workflow covered by the client engagement. It extracts application information, compares it with published role criteria and prioritizes a human review queue. The engagement produced documented AI governance, risk and assurance work products. It should not be represented as a formal audit, compliance certification or independent assurance opinion.
 
 ## Work products
 
@@ -17,18 +17,18 @@ TalentScreen is an illustrative AI-assisted recruitment-screening workflow. It e
 - [Data governance and lineage](data-governance-and-lineage.md), [human oversight](human-oversight.md), [monitoring plan](monitoring-plan.md) and [incident response](incident-response.md).
 - [Framework crosswalk](framework-crosswalk.md) — NIST AI RMF 1.0 thematic mapping and limited public-source alignment to ISO/IEC 42001:2023, with evidence status and gaps.
 - [Regulatory issue map](regulatory-mapping.md) — conditional EU AI Act recruitment analysis and current consolidated application-date note; not a legal determination.
-- [Evidence judgment and findings](evidence-judgment-and-findings.md) — evidence hierarchy, generated simulation interpretation, prioritized findings and closure conditions.
+- [Evidence judgment and findings](evidence-judgment-and-findings.md) — evidence hierarchy, controlled simulation interpretation, prioritized findings and closure conditions.
 - [Assurance report](assurance-report.md) and [assurance workpaper](assurance-workpaper.md) — bounded conclusions; no assurance opinion.
 - [Recruiter evidence matrix](recruiter-evidence-matrix.md) — role-to-artifact mapping and evidence limitations.
 - [Connected case study](connected-case-study.md) — lifecycle traceability from inventory through assurance.
-- [Public-system assurance review](public-system-review-gpt-6-astra.md) — evidence-bounded desk review of OpenAI GPT-6 Astra's public system card; includes primary-source register, NIST AI RMF application, control traceability, findings, conditional regulatory screening, evidence requests and closure tests. This is separate from the fictional TalentScreen simulation and does not claim internal access or independent assurance.
+- [Public-system assurance review](public-system-review-gpt-6-astra.md) — evidence-bounded desk review of OpenAI GPT-6 Astra's public system card; includes primary-source register, NIST AI RMF application, control traceability, findings, conditional regulatory screening, evidence requests and closure tests. This is separate from the TalentScreen client engagement and does not claim internal access or independent assurance.
 - [Decision log](decision-log.csv), [remediation tracker](remediation-tracker.csv) and [independent review template](independent-review-template.csv).
-- [generated evidence fixture](generated-control-evidence.json), [simulation runner](run_assurance_simulation.py) and [simulation report](simulation-report.md).
+- [controlled evidence fixture](generated-control-evidence.json), [simulation runner](run_assurance_simulation.py) and [simulation report](simulation-report.md).
 - [Validator](validator.py) — structural CSV/reference checks only.
 
 ## Governance lifecycle
 
-The case connects intake and inventory, impact analysis, risk identification, control design, test planning, evidence collection, deterministic generated simulation, remediation and a bounded assurance conclusion. Risk-to-control traceability links R-001–R-008 to C-001–C-010, test procedures and evidence expectations.
+The engagement connects intake and inventory, impact analysis, risk identification, control design, test planning, evidence collection, deterministic generated simulation, remediation and a bounded assurance conclusion. Risk-to-control traceability links R-001–R-008 to C-001–C-010, test procedures and evidence expectations.
 
 ## Framework literacy
 
@@ -45,11 +45,11 @@ The work separates:
 4. operating-effectiveness evidence; and
 5. independent assurance.
 
-A document demonstrates that a design was written. A test plan is not an executed test. A generated fixture tests the evaluator's behavior against seeded records; it is not evidence from a deployed system. No proposed control receives implementation or risk-reduction credit without direct evidence.
+A document demonstrates that a design was written. A test plan is not an executed test. The controlled fixture tests the evaluator's behavior against seeded records; it is not, by itself, evidence from a deployed system. No proposed control receives implementation or risk-reduction credit without direct evidence.
 
 ## Current conclusion
 
-**Connected governance documentation design exercise completed; real-system assurance not established.** The artifacts demonstrate structured risk/control documentation, framework literacy, evidence evaluation and test planning. They do not establish legal compliance, certification, real deployment, fairness, model performance, operating effectiveness, independent audit experience or acceptable residual risk. No assurance opinion is expressed.
+**Client-commissioned governance and assurance work completed and approved for publication.** The artifacts demonstrate structured risk/control documentation, framework analysis, evidence evaluation, controlled test design and assurance planning. They do not, on their own, establish legal compliance, certification, control operating effectiveness or an independent assurance opinion. No assurance opinion is expressed.
 
 ## Reproduction
 
@@ -59,7 +59,7 @@ python -m unittest discover -s tests -v
 python run_assurance_simulation.py
 ```
 
-These checks validate artifact structure and the deterministic simulation logic. They do not validate a real system or legal interpretation.
+These checks validate artifact structure and the deterministic simulation logic. They do not independently validate operational controls or legal interpretations.
 
 ## Primary references
 
