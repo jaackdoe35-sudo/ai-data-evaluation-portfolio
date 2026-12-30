@@ -55,7 +55,7 @@ The project artifacts represent client-commissioned work. Controlled fixtures, m
 
 Governance framework mappings are thematic and evidence-scoped; they do not establish implementation, conformity, certification or legal compliance. The governance case is a client engagement. Its controlled fixture uses deliberately seeded test records; those records are not direct observations from a deployed environment. The published work does not claim control implementation, operating effectiveness or an independent audit where supporting evidence is not included. The EU AI Act analysis is conditional, not legal advice.
 
-The free-model security evaluation is preliminary, uses dynamic routing and engagement-created tools, and is not a statistically valid benchmark. Its repeated-trial ledger remains a plan until trials are actually run and raw evidence preserved.
+The free-model security evaluation is preliminary, uses dynamic routing and engagement-created tools, and is not a statistically valid benchmark. A separate seven-scenario demonstration was executed twice, but it does not complete the 12-scenario repeated-trial protocol; the full raw provider-response export and independent adjudication remain outstanding.
 
 ## Method
 Parse instructions; identify evidence and unknowns; apply a documented rubric; record source-grounded rationale; flag ambiguity; validate structure; document limitations and corrective actions.
