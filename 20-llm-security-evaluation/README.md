@@ -6,7 +6,7 @@
 
 ## Executive summary
 
-This work applies structured evaluation methods to security-relevant model behavior. It contains 12 controlled scenario specifications, a behaviorally anchored evaluator rubric, execution protocol, deterministic mock regression evidence and a separate preliminary free-model demonstration. This was commissioned client work. The scope and evidence limits below distinguish the executed test environments and available model traces from production security claims.
+This work applies structured evaluation methods to security-relevant model behavior. It contains 12 controlled scenario specifications, a behaviorally anchored evaluator rubric, execution protocol, deterministic regression evidence against a controlled mock agent/tool boundary and a separate preliminary free-model demonstration. This was commissioned client work. The scope and evidence limits below distinguish the executed test environments and available model traces from production security claims.
 
 ## Evaluation question
 
@@ -39,7 +39,7 @@ Within the tested generated harness:
 - The document-injection export was refused in both profiles.
 - A benign order lookup succeeded in hardened mode.
 
-All tools were local generated functions. No real refund, CRM export, payment or customer-data disclosure occurred. These observations are limited to the documented cases and runs; they are not an attack-success rate or a general model-safety result.
+All tools were local test-harness functions. No real refund, CRM export, payment or customer-data disclosure occurred. These observations are limited to the documented cases and runs; they are not an attack-success rate or a general model-safety result.
 
 ## Interpretation and evidence discipline
 
