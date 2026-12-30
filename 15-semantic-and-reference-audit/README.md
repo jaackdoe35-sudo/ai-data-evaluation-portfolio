@@ -121,7 +121,7 @@ The separate [Annotation QA Stress Test](../16-annotation-qa-stress-test/README.
 
 At 100,000 rows, the longest measured operation was the score calculator (6.1846 seconds); the largest tracked Python allocation peak was the consistency checker (106.018 MiB). The test verified expected row counts, no unexpected findings on the generated clean data, deterministic generation, unchanged input files, and four negative cases.
 
-**Evidence boundary:** These are sequential original tests on one GitHub-hosted runner using CPython 3.15.1. `tracemalloc` is not process RSS or total memory. This does not test concurrency, sustained load, production data, semantic correctness, streaming, or production readiness.
+**Evidence boundary:** These are sequential test runs executed for the engagement on one GitHub-hosted runner using CPython 3.15.1. `tracemalloc` is not process RSS or total memory. This does not test concurrency, sustained load, production data, semantic correctness, streaming, or production readiness.
 
 ## Release implications
 
