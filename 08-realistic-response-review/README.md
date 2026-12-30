@@ -19,4 +19,4 @@ The participant also rated both responses across five dimensions: factuality and
 
 ## Scope and limitations
 
-All scenarios and data were prepared for the client engagement. The reference key is an author-created discussion guide, not an independently adjudicated gold standard. The scores and preference agreement are evidence from this client-engagement assessment; they are not a validated proficiency benchmark, production performance measure, .
+All scenarios and data were prepared for the client engagement. The reference key is an author-created discussion guide, not an independently adjudicated gold standard. The scores and preference agreement are evidence from this client-engagement assessment; they are not a validated proficiency benchmark or production performance measure.
