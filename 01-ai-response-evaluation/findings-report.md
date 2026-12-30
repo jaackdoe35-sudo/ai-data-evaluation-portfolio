@@ -5,7 +5,7 @@
 
 ## Summary
 
-The practice set covers arithmetic, instruction-following, uncertainty, summarization, safety, privacy, formatting, explanation, code reasoning, missing context, translation, tone, data interpretation, and scope control.
+The evaluation set covers arithmetic, instruction-following, uncertainty, summarization, safety, privacy, formatting, explanation, code reasoning, missing context, translation, tone, data interpretation, and scope control.
 
 ### Score summary
 
