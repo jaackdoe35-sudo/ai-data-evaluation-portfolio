@@ -6,7 +6,7 @@ AI data quality, professional AI evaluation and prompt engineering, AI agent sec
 
 ## Professional summary
 
-I have completed paid contract engagements involving generalist evaluation, AI response evaluation and prompt engineering. I have also delivered client-commissioned work across structured annotation, search relevance, quality assurance, LLM security evaluation and AI risk/control documentation.
+I have completed paid contract engagements involving generalist evaluation, AI response evaluation and prompt engineering. I have also delivered paid, client-commissioned work across structured annotation, search relevance, quality assurance, LLM security evaluation and AI risk/control documentation.
 
 My approach emphasizes instruction fidelity, evidence-based judgment, source traceability, explicit uncertainty, proportionate conclusions and a clear distinction between client deliverables, controlled test materials and evidence from live operational systems.
 
