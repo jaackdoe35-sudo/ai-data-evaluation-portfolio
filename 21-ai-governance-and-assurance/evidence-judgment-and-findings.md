@@ -23,7 +23,7 @@ The assessment distinguishes five separate questions:
 | 4. Operating effectiveness | Did the control operate consistently over a defined period and population? | Complete population, sampling rationale, source records, reperformance, exceptions and period | Not tested; an operating population was not included in the published evidence set |
 | 5. Independent assurance | Has a suitably independent reviewer assessed sufficient reliable evidence? | Independent workpapers, reviewer identity/competence, review trail and conclusion | Not performed; blank review template only |
 
-A test plan is not a test result. A controlled fixture test is not, by itself, an implementation or operating-effectiveness test. A self-authored document can evidence that documentation was produced, but not that an organization approved or followed it.
+A test plan is not a test result. A controlled fixture test is not, by itself, an implementation or operating-effectiveness test. A client-engagement document can evidence that documentation was produced, but not that an organization approved or followed it.
 
 ## 3. Controlled evidence-fixture test — separate from operating-effectiveness assurance
 
@@ -37,12 +37,12 @@ The deterministic runner evaluates a deliberately seeded JSON fixture against te
 | C-004 Risk management | Fail | The evaluator detects incomplete risk ownership and treatment approval in the fixture | No verified risk-owner or approval record is included in the published evidence set |
 | C-005 Human oversight | Fail | The fixture records a reviewer missing one of four seeded material errors | No live recruiter workflow or deployed interface test is included in the published evidence set |
 | C-006 Accuracy/robustness | Fail | The fixture's 91% aggregate accuracy, absent pre-registered thresholds and subgroup results, fails the exercise predicate | The 91% value is a seeded fixture value; it is not a model result or benchmark |
-| C-007 Transparency/documentation | Pass | The fixture satisfies the exercise's limited documentation predicate | No real notice or user-facing behavior was verified |
+| C-007 Transparency/documentation | Pass | The fixture satisfies the exercise's limited documentation predicate | Approved notice and user-facing behavior evidence is not included in the published evidence set |
 | C-008 Logging/traceability | Partial | Four of twenty fixture log records omit model version | No production-log or retention-control evidence is included in the published evidence set |
 | C-009 Security/incident response | Partial | The fixture records 5/5 simulated access attempts blocked but no incident tabletop | The fixture does not establish that a live access test or production security control was executed |
 | C-010 Monitoring/change | Partial | The fixture records an alert but no pause decision or revalidation | Live telemetry, incident and change-process evidence is not included in the published evidence set |
 
-**Fixture totals:** 2 Pass, 4 Partial, 4 Fail. These are classifications of the seeded training fixture only. The script's reproducibility shows that the evaluator applies its programmed predicates consistently to that fixture; it does not validate the truth of the fixture or the adequacy of the predicates.
+**Fixture totals:** 2 Pass, 4 Partial, 4 Fail. These are classifications of the seeded controlled test fixture only. The script's reproducibility shows that the evaluator applies its programmed predicates consistently to that fixture; it does not validate the truth of the fixture or the adequacy of the predicates.
 
 ## 4. Evidence-quality assessment
 
@@ -69,18 +69,18 @@ Priority labels below are practical workpaper priorities, not formal audit ratin
 | F-02 | Regulatory applicability | The EU AI Act issue map is conditional; territorial scope, provider/deployer roles and material influence are not established | regulatory-mapping.md; system-inventory.csv | High | Fact-specific legal applicability/classification determination and dated obligations register |
 | F-03 | Risk assessment | Eight risk hypotheses are documented, but likelihood, impact magnitude and residual risk are not rated | risk-register.csv; risk-methodology.md | High | System-specific evidence, approved risk criteria, scoring rationale and risk-owner decisions |
 | F-04 | Control design | Ten proposed control objectives and test specifications exist; design adequacy has not been independently challenged against an actual workflow | control-matrix.csv; control-test-plan.csv | High | Documented design walkthrough, workflow trace and independent challenge |
-| F-05 | Implementation | No real implementation evidence exists; all control statuses remain proposed or unavailable | evidence-register.csv | High | Actual configurations, approvals, contracts, access records and direct observation |
-| F-06 | Operating effectiveness | No real population, period, sample or reperformance exists | control-test-plan.csv; evidence-register.csv | High | Defined period/population, sampling rationale, source records, reperformance and exception analysis |
-| F-07 | Fairness and validity | No TalentScreen model, dataset, ground truth, subgroup result or measured outcome exists | impact-assessment.md; TP-006 | High | Representative and lawful evaluation design, subgroup analysis, uncertainty, adjudication and documented limitations |
-| F-08 | Human oversight | Oversight is a design proposal; no actual recruiter workflow, training, override or escalation evidence exists | human-oversight.md; TP-005 | High | Observed workflow, competence/training records, seeded-error tests and sampled override/escalation records |
-| F-09 | Monitoring and incident response | Plans exist but there is no real telemetry, incident tabletop, pause decision or recovery record | monitoring-plan.md; incident-response.md | Moderate/High | Approved metrics and thresholds, actual monitoring records, tabletop results, decision authority and closure |
+| F-05 | Implementation | The published evidence set does not demonstrate implementation; control statuses remain proposed or unavailable | evidence-register.csv | High | Actual configurations, approvals, contracts, access records and direct observation |
+| F-06 | Operating effectiveness | A defined operating population, period, sample or reperformance evidence is not included in the published workpapers | control-test-plan.csv; evidence-register.csv | High | Defined period/population, sampling rationale, source records, reperformance and exception analysis |
+| F-07 | Fairness and validity | TalentScreen model/version, dataset, ground truth, subgroup-result and measured-outcome evidence is not included in the published material | impact-assessment.md; TP-006 | High | Representative and lawful evaluation design, subgroup analysis, uncertainty, adjudication and documented limitations |
+| F-08 | Human oversight | Oversight is a design proposal; an observed recruiter workflow, training, override or escalation evidence is not included in the published material | human-oversight.md; TP-005 | High | Observed workflow, competence/training records, seeded-error tests and sampled override/escalation records |
+| F-09 | Monitoring and incident response | Plans exist but telemetry, incident-tabletop, pause-decision and recovery evidence is not included in the published material | monitoring-plan.md; incident-response.md | Moderate/High | Approved metrics and thresholds, actual monitoring records, tabletop results, decision authority and closure |
 | F-10 | Independent review | No independent review has been completed; the template is blank | independent-review-template.csv | Moderate | Separate reviewer completes the template, records evidence pointers, disagreements and adjudication |
 
 ## 6. Bounded conclusion
 
 **Conclusion: client-commissioned governance and assurance work, including a deterministic controlled-evidence test, has been completed. This workpaper does not express an independent assurance opinion or establish operating effectiveness.**
 
-The client engagement demonstrates the ability to organize an AI use case, identify plausible risk pathways, formulate proposed controls, design tests, classify a seeded evidence fixture, document gaps and specify closure evidence. It does not demonstrate that TalentScreen exists, that a control is implemented or effective, that the system is fair or lawful, that regulatory obligations are met, or that residual risk is acceptable. No assurance opinion is expressed.
+The client engagement demonstrates the ability to organize an AI use case, identify plausible risk pathways, formulate proposed controls, design tests, classify a seeded evidence fixture, document gaps and specify closure evidence. It does not establish that a control is implemented or effective, that the system is fair or lawful, that regulatory obligations are met, or that residual risk is acceptable. No assurance opinion is expressed.
 
 ## 7. Smallest evidence requests for a real assessment
 
