@@ -4,7 +4,7 @@ Public portfolio for Patrick Tobe's AI data quality, annotation, evaluation, qua
 
 ## Live deployment
 
-- **Primary address:** https://patricktobe-portfolio.vercel.app
+- **Primary address:** https://patricktobe.vercel.app
 - **Vercel project:** `ai-data-evaluation-portfolio`
 - **Git source:** `jaackdoe35-sudo/ai-data-evaluation-portfolio`
 - **Production branch:** `main`
