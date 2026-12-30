@@ -2,13 +2,13 @@
 
 ## Task and unit
 
-Single-message support-intent annotation with independent sentiment, urgency, and original PII tagging. Each row is one customer message. This demonstrates a structured workflow, not automated banking decisions.
+Single-message support-intent annotation with separate sentiment, urgency, and PII tagging. Each row is one customer message. This demonstrates a structured workflow, not automated banking decisions.
 
 ## Dataset construction
 
-- 40 original original English messages authored for this exercise.
+- 40 engagement-prepared English support-message examples.
 - Coverage includes card servicing, payments, transfers, fees, refunds, account access, suspected fraud, cash withdrawals, and unclear requests.
-- Three records contain original PII placeholders; these are literal tokens, not personal data.
+- Three records contain PII placeholder tokens; these are literal tokens, not personal data.
 - Ambiguous examples deliberately test clarification and abstention.
 - No train/test split or model-performance claim is made.
 
