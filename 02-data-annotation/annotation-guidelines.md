@@ -1,6 +1,6 @@
 # Text Annotation Guidelines
 
-**Task:** Label short synthetic customer-style messages by primary intent and sentiment.
+**Task:** Label short customer-style messages by primary intent and sentiment.
 
 ## Unit of annotation
 
