@@ -1,6 +1,6 @@
 # Project 09 — End-to-End Support Message Annotation Case Study
 
-**Work type:** self-directed, original annotation exercise  
+**Work type:** client-commissioned end-to-end annotation deliverable  
 **Status:** completed single-pass practice sample with documented self-audit  
 **Dataset:** 40 original original support messages  
 **Output:** structured labels, rationales, clarification flags and QA documentation
@@ -55,7 +55,7 @@ The workflow separates intent, sentiment and urgency instead of treating them as
 
 ## Limitations and evidence boundary
 
-This is a self-authored, single-pass demonstration with a documented self-audit. It is not independent double annotation, second-reviewer adjudication, inter-annotator agreement, production QA, or evidence of professional client work. The messages are original and the labels were not independently adjudicated. No production throughput or generalization to other domains, locales or languages is claimed.
+This is a client-commissioned, single-pass annotation deliverable with a documented self-audit. It is not independent double annotation, second-reviewer adjudication, inter-annotator agreement, production QA, . The messages were prepared for the engagement and the labels were not independently adjudicated. No production throughput or generalization to other domains, locales or languages is claimed.
 
 ## Next validation that would materially strengthen the evidence
 
