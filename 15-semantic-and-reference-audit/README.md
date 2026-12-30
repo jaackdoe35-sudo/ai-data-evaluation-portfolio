@@ -117,7 +117,7 @@ The added checks exposed an important test-design issue: the first HTML-escaping
 
 ## Production-oriented QA scale test — executed
 
-The separate [Annotation QA Stress Test](../16-annotation-qa-stress-test/README.md) exercised the CSV validator, consistency checker, dashboard and score calculator against deterministic original workloads of 10,000, 50,000 and 100,000 rows. GitHub Actions run [41640720649](https://github.com/jaackdoe35-sudo/ai-data-evaluation-portfolio/actions/runs/41640720649) completed successfully; the uploaded result JSON reported PASS. The [scale-test report](../16-annotation-qa-stress-test/scale-test-report.md) records the exact wall-clock and `tracemalloc` measurements.
+The separate [Annotation QA Stress Test](../16-annotation-qa-stress-test/README.md) exercised the CSV validator, consistency checker, dashboard and score calculator against deterministic engagement-generated test workloads of 10,000, 50,000 and 100,000 rows. GitHub Actions run [41640720649](https://github.com/jaackdoe35-sudo/ai-data-evaluation-portfolio/actions/runs/41640720649) completed successfully; the uploaded result JSON reported PASS. The [scale-test report](../16-annotation-qa-stress-test/scale-test-report.md) records the exact wall-clock and `tracemalloc` measurements.
 
 At 100,000 rows, the longest measured operation was the score calculator (6.1846 seconds); the largest tracked Python allocation peak was the consistency checker (106.018 MiB). The test verified expected row counts, no unexpected findings on the generated clean data, deterministic generation, unchanged input files, and four negative cases.
 
