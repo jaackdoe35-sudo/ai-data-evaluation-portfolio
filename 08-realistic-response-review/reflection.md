@@ -45,7 +45,7 @@ Scores below are the participant's final ratings for each response. The order of
 | C06 | 3, 2, 2, 2, 2 | 5, 4, 5, 4, 4 |
 | **Mean** | **3.33, 3.00, 3.00, 3.33, 2.50** | **3.83, 3.83, 3.67, 3.83, 3.50** |
 
-Means are descriptive summaries of these six practice cases only. They should not be interpreted as externally validated quality scores.
+Means are descriptive summaries of these six client-engagement cases only. They should not be interpreted as externally validated quality scores.
 
 ## Confidence
 
