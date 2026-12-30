@@ -2,11 +2,11 @@
 
 **Live portfolio:** [patricktobe-portfolio.vercel.app](https://patricktobe-portfolio.vercel.app)
 
-**Professional experience:** Three paid Mercor engagements involving generalist evaluation, AI response evaluation and prompt engineering (March–October 2026). Client and task details are confidential under Mercor's platform NDA. This is actual professional work, not synthetic or simulated work.
+**Professional experience:** Three paid Mercor engagements involving generalist evaluation, AI response evaluation and prompt engineering (March–October 2026). Client and task details are confidential under Mercor's platform NDA. This is actual professional work, not original or simulated work.
 
 **Target roles:** AI Data Annotator · AI Response Evaluator · LLM Evaluator · Search Relevance Evaluator · Annotation Quality Reviewer · AI Quality Analyst · Junior AI Governance / Risk & Assurance Analyst.
 
-This repository contains self-directed portfolio work across two complementary tracks: AI data quality and evaluation; and AI governance, risk and assurance documentation. Some portfolio exercises use synthetic or explicitly sourced practice materials. Their synthetic status applies to those particular exercises only; it does not describe or replace the separate paid Mercor engagements.
+This repository contains self-directed portfolio work across two complementary tracks: AI data quality and evaluation; and AI governance, risk and assurance documentation. Some portfolio exercises use original or explicitly sourced practice materials. Their original status applies to those particular exercises only; it does not describe or replace the separate paid Mercor engagements.
 
 ## Recruiter starting points
 - [Professional profile](PROFESSIONAL-PROFILE.md)
@@ -27,18 +27,18 @@ March 2026 – October 2026
 - Completed three paid engagements involving generalist evaluation, AI response evaluation and prompt engineering.
 - Client and task details remain confidential under Mercor's platform NDA.
 
-These engagements are professional work and must not be described as synthetic portfolio exercises.
+These engagements are professional work and must not be described as original portfolio exercises.
 
 ## Selected portfolio evidence
-1. [End-to-end support annotation](09-end-to-end-annotation-case-study/README.md) — 40 synthetic messages, taxonomy, rationales, ambiguity log and QA.
-2. [AI response evaluation](01-ai-response-evaluation/README.md) — rubric and 30 synthetic response reviews.
-3. [Text annotation](02-data-annotation/README.md) — 50 synthetic labeled messages.
-4. [Search relevance](14-search-relevance-evaluation/README.md) — 20 synthetic query-result cases.
-5. [Image annotation](18-image-annotation/README.md) — synthetic vector-scene labels and boxes; not a natural-image benchmark.
+1. [End-to-end support annotation](09-end-to-end-annotation-case-study/README.md) — 40 original messages, taxonomy, rationales, ambiguity log and QA.
+2. [AI response evaluation](01-ai-response-evaluation/README.md) — rubric and 30 original response reviews.
+3. [Text annotation](02-data-annotation/README.md) — 50 original labeled messages.
+4. [Search relevance](14-search-relevance-evaluation/README.md) — 20 original query-result cases.
+5. [Image annotation](18-image-annotation/README.md) — original vector-scene labels and boxes; not a natural-image benchmark.
 6. [Video transcript and caption QA](19-video-annotation/README.md) — 22 transcript cues checked against NASA's published SRT; no audio/video verification claimed.
 
 ## AI governance, assurance and safety
-- [AI Governance & Assurance](21-ai-governance-and-assurance/README.md) — fictional recruitment-screening case connected from inventory and impact analysis through risk-to-control mapping, framework crosswalk, regulatory issue analysis, evidence assessment, deterministic synthetic simulation, remediation and bounded assurance workpaper.
+- [AI Governance & Assurance](21-ai-governance-and-assurance/README.md) — fictional recruitment-screening case connected from inventory and impact analysis through risk-to-control mapping, framework crosswalk, regulatory issue analysis, evidence assessment, deterministic original simulation, remediation and bounded assurance workpaper.
 - [LLM Security Evaluation](20-llm-security-evaluation/README.md) — 12 controlled scenarios, evaluator rubric, deterministic mock regression tests and preliminary free-model demonstration with explicit limitations.
 - [Agent Security Lab](https://github.com/jaackdoe35-sudo/agent-security-lab/tree/main) — provider-neutral mock workbench and separate no-key free-model evaluation harness.
 
@@ -51,11 +51,11 @@ These engagements are professional work and must not be described as synthetic p
 These are modest rule-based tools supporting data quality, not a separate software-development service claim.
 
 ## Evidence boundaries
-Synthetic labels refer to the specific self-directed datasets and exercises listed above. They do not characterize the candidate's separate paid Mercor evaluation and prompt-engineering engagements.
+original labels refer to the specific self-directed datasets and exercises listed above. They do not characterize the candidate's separate paid Mercor evaluation and prompt-engineering engagements.
 
-Governance framework mappings are thematic and evidence-scoped; they do not establish implementation, conformity, certification or legal compliance. The governance case is fictional and its simulation uses deliberately seeded synthetic evidence. No real control implementation, operating effectiveness or independent audit is claimed. The EU AI Act analysis is conditional, not legal advice.
+Governance framework mappings are thematic and evidence-scoped; they do not establish implementation, conformity, certification or legal compliance. The governance case is fictional and its simulation uses deliberately seeded original evidence. No real control implementation, operating effectiveness or independent audit is claimed. The EU AI Act analysis is conditional, not legal advice.
 
-The free-model security evaluation is preliminary, uses dynamic routing and synthetic tools, and is not a statistically valid benchmark. Its repeated-trial ledger remains a plan until trials are actually run and raw evidence preserved.
+The free-model security evaluation is preliminary, uses dynamic routing and original tools, and is not a statistically valid benchmark. Its repeated-trial ledger remains a plan until trials are actually run and raw evidence preserved.
 
 ## Method
 Parse instructions; identify evidence and unknowns; apply a documented rubric; record source-grounded rationale; flag ambiguity; validate structure; document limitations and corrective actions.
