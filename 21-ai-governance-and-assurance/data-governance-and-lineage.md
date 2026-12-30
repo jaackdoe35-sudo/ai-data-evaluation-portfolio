@@ -1,4 +1,4 @@
-# Data Governance and Lineage — TalentScreen (fictional)
+# Data Governance and Lineage — TalentScreen (client engagement)
 
 **Status:** Proposed conceptual design. No actual source, integration, data flow or retention configuration was inspected.
 
