@@ -7,7 +7,7 @@
 
 ## 1. Scope and evidence reviewed
 
-The review considered the system inventory, impact assessment, risk register and methodology, control matrix, control test plan, evidence register, synthetic evidence fixture, simulation runner/report, connected case study, regulatory map, monitoring and incident-response design artifacts.
+The review considered the system inventory, impact assessment, risk register and methodology, control matrix, control test plan, evidence register, controlled evidence fixture, simulation runner/report, connected case study, regulatory map, monitoring and incident-response design artifacts.
 
 The public evidence set for this workpaper did not include a deployed model, applicant-level records, production operating logs or an independent reviewer. The deterministic fixture is deliberately seeded controlled test data: it is part of the client-commissioned work, but its values must not be represented as observations from a live production system.
 
@@ -19,7 +19,7 @@ The assessment distinguishes five separate questions:
 |---|---|---|---|
 | 1. Documentation | Is a policy, process, control or test described? | Authored document, register, procedure or design | Demonstrated for selected governance topics |
 | 2. Design adequacy | Would the proposed design address the stated risk if implemented? | Traceable risk-control rationale, criteria, walkthrough and challenge | Partially reasoned in the artifacts; not independently validated |
-| 3. Implementation | Does the control exist in the actual system and organization? | Approved configuration, contract, workflow, access record, named owner, direct observation | Not evidenced; fictional system |
+| 3. Implementation | Does the control exist in the actual system and organization? | Approved configuration, contract, workflow, access record, named owner, direct observation | Not evidenced in the published client evidence set |
 | 4. Operating effectiveness | Did the control operate consistently over a defined period and population? | Complete population, sampling rationale, source records, reperformance, exceptions and period | Not tested; no operating population exists |
 | 5. Independent assurance | Has a suitably independent reviewer assessed sufficient reliable evidence? | Independent workpapers, reviewer identity/competence, review trail and conclusion | Not performed; blank review template only |
 
@@ -93,4 +93,4 @@ The client engagement demonstrates the ability to organize an AI use case, ident
 
 ## 8. Closure discipline
 
-A finding closes only when the specified evidence is received, its provenance and completeness are checked, the relevant test is performed, exceptions are resolved or formally accepted by an authorized owner, and the closure decision is recorded. A planned action, policy draft or successful synthetic test is not closure evidence.
+A finding closes only when the specified evidence is received, its provenance and completeness are checked, the relevant test is performed, exceptions are resolved or formally accepted by an authorized owner, and the closure decision is recorded. A planned action, policy draft or successful controlled fixture test is not closure evidence.
