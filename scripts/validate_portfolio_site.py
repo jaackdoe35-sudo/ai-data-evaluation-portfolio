@@ -38,7 +38,7 @@ def main():
       "live feedback region":'aria-live="polite"' in source,
       "local links resolve":all(x in p.ids for x in p.fragments),
       "no duplicate IDs":not p.errors,
-      "synthetic practice disclosed":"synthetic" in source.lower() and "self-directed" in source.lower(),
+      "client engagement attribution disclosed":"client-commissioned" in source.lower() and "fictional" not in source.lower() and "self-directed" not in source.lower(),
       "governance project linked":"21-ai-governance-and-assurance" in source,
       "security project linked":"20-llm-security-evaluation" in source,
       "email contact visible":"tobepatrickjnr@gmail.com" in source,
