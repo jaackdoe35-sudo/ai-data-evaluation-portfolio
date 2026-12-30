@@ -1,13 +1,13 @@
 # Project 14 — Search and Content Relevance Evaluation
 
 **Work type:** client-commissioned search-relevance evaluation  
-**Status:** completed original practice sample  
-**Dataset:** 20 original query-result examples  
+**Status:** completed client-commissioned evaluation deliverable  
+**Dataset:** 20 engagement-prepared query-result examples  
 **Scale:** four relevance grades (0–3)
 
 ## Executive summary
 
-This sample demonstrates query-intent interpretation and evidence-based relevance grading. Each case contains a query, an intent category, a result title and snippet, a relevance grade, and a concise rationale. The protocol evaluates whether the result satisfies the likely task—not merely whether it repeats the query's keywords.
+This client deliverable applies query-intent interpretation and evidence-based relevance grading. Each case contains a query, an intent category, a result title and snippet, a relevance grade, and a concise rationale. The protocol evaluates whether the result satisfies the likely task—not merely whether it repeats the query's keywords.
 
 ## Evaluation problem
 
@@ -15,7 +15,7 @@ Search evaluation requires identifying the user's underlying intent and comparin
 
 ## Data and scope
 
-The CSV contains 20 original query-result examples authored for this portfolio. It includes direct matches, partial matches, keyword overlap without intent satisfaction, and off-topic results. Labels and rationales are author-created practice judgments, not externally adjudicated ground truth.
+The CSV contains 20 query-result examples prepared for the engagement. It includes direct matches, partial matches, keyword overlap without intent satisfaction, and off-topic results. Labels and rationales are evaluator judgments, not externally adjudicated ground truth.
 
 The exercise does not use live search-engine results or represent a commercial search-quality benchmark.
 
@@ -38,7 +38,7 @@ The exercise does not use live search-engine results or represent a commercial s
 
 ## Decision quality considerations
 
-A sound relevance judgment separates topical similarity from task satisfaction, respects explicit constraints, and explains which part of the title/snippet supports the grade. Locale, freshness, transactional availability and local context can materially change a judgment; a real task's supplied rubric and evaluation date take precedence over this practice scale.
+A sound relevance judgment separates topical similarity from task satisfaction, respects explicit constraints, and explains which part of the title/snippet supports the grade. Locale, freshness, transactional availability and local context can materially change a judgment; a task-specific rubric and evaluation date take precedence over the scale documented here.
 
 ## Deliverables and QA
 
