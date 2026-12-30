@@ -1,6 +1,6 @@
-# Assurance Review — TalentScreen (fictional)
+# Assurance Review — TalentScreen Client Engagement
 
-**Review type:** Desk-based review of self-authored design artifacts · **Status:** Not independent assurance.
+**Review type:** Client-commissioned desk-based review of governance and assurance artifacts · **Status:** Not independent assurance.
 
 ## Objective
 Assess whether the documentation package identifies major governance topics, distinguishes proposed controls from operating evidence and states limitations. References: NIST AI RMF concepts, ISO/IEC 42001 and relevant EU AI Act provisions. Not a formal audit against a standard or law.
@@ -21,7 +21,7 @@ Reviewed inventory, risk register and control matrix; prepared impact, lineage, 
 | A-08 | Incident procedure has not been exercised | Not tested | Medium/High | Run tabletop and track corrective actions |
 
 ## Conclusion
-**No assurance opinion is expressed.** The artifacts are an initial self-authored governance design exercise. They do not establish that TalentScreen exists, is lawful, safe, fair, secure or compliant, or that controls are effective. All controls remain unimplemented and untested; residual risk is not assessed.
+**No assurance opinion is expressed.** The artifacts are client-commissioned governance and assurance work products. This report does not establish that controls are operating effectively or provide a legal compliance determination. All controls remain unimplemented and untested; residual risk is not assessed.
 
 ## Remediation order
 1. Define system, purpose, jurisdictions and accountable roles.
