@@ -1,6 +1,6 @@
 # AI Governance & Assurance — Client Engagement
 
-**Engagement:** client-commissioned AI governance and assurance work. **Publication:** released with client approval. **System:** TalentScreen, the client engagement name used in this case study. The work products below distinguish documented governance analysis from controlled test fixtures and from any operational evidence not included in the published scope.
+**Engagement:** client-commissioned AI governance and assurance work. **Publication:** released with client approval. **System label:** TalentScreen, as presented in the client-approved publication; the client's legal identity is not disclosed here. The work products below distinguish documented governance analysis from controlled test fixtures and from any operational evidence not included in the published scope.
 
 ## Scenario and objective
 
