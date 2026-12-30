@@ -1,10 +1,10 @@
 # Risk Assessment Methodology — TalentScreen Case Study
 
-**Status: proposed method for a fictional case.** No likelihood, residual-risk score or risk acceptance decision is asserted for a real system.
+**Status: proposed method prepared for the client engagement.** No likelihood, residual-risk score or risk acceptance decision is asserted where supporting evidence and authorized decisions are not documented.
 
 ## 1. Scope and unit of analysis
 
-Assess a specific risk scenario for a defined system boundary, use, population, geography, lifecycle stage and decision pathway. The current TalentScreen scenario is fictional and lacks a selected model, dataset, provider, jurisdiction and deployment context. Those unknowns prevent defensible numeric risk ratings.
+Assess a specific risk scenario for a defined system boundary, use, population, geography, lifecycle stage and decision pathway. The published TalentScreen materials do not identify a selected model, dataset, provider, jurisdiction or deployment context. Those unknowns prevent defensible numeric risk ratings.
 
 ## 2. Risk statement format
 
@@ -89,7 +89,7 @@ Each material risk needs:
 - review trigger; and
 - evidence of approval.
 
-In this fictional exercise, roles are placeholders. No person or organization has accepted risk.
+In this workpaper, roles are proposed pending confirmation of the client's accountable role assignments. No person or organization has accepted risk.
 
 ## 8. Review triggers
 
