@@ -1,4 +1,4 @@
-finding_id,related_control,synthetic_or_design_finding,priority,proposed_action,accountable_role,closure_evidence,closure_test,status
+finding_id,related_control,finding_type,priority,proposed_action,accountable_role,closure_evidence,closure_test,status
 F-001,C-001,Accountable owner and approved inventory are absent from seeded case,High,Assign accountable owner and approve complete inventory,Business sponsor,Approved inventory and owner assignment,Reconcile inventory to approved system documentation and verify owner,open_exercise_finding
 F-002,C-002,Applicant challenge/correction route is incomplete,High,Define accessible applicant challenge and correction workflow,HR process owner,Approved process and tested examples,Trace each material impact to mitigation and demonstrate challenge route,open_exercise_finding
 F-003,C-003,Data lineage retention approval and deletion test are incomplete,Critical,Define lineage and retention controls and execute deletion test,Data owner,Lineage map retention approval and deletion test record,Sample data fields end-to-end and inspect deletion evidence,open_exercise_finding
