@@ -1,6 +1,6 @@
 # AI Impact Assessment — TalentScreen (client engagement)
 
-**Status:** Draft qualitative assessment; not independently reviewed. No real system, data or affected person is involved.
+**Status:** Draft qualitative assessment; not independently reviewed. This desk-based assessment did not include direct system inspection, applicant-level data or interviews with affected people.
 
 ## Context
 TalentScreen extracts candidate information and prioritizes applications for recruiter review. Although it is not intended to make final hiring decisions, rankings can influence attention and access to employment.
@@ -15,7 +15,7 @@ TalentScreen extracts candidate information and prioritizes applications for rec
 | Vendors | Clear service requirements | Unclear processing, subprocessors, model changes and data reuse |
 
 ## Risk pathways
-- **Fairness:** historical patterns, proxies, missingness and feature choices may disadvantage groups. No cohort or outcome data exists.
+- **Fairness:** historical patterns, proxies, missingness and feature choices may disadvantage groups. Cohort and outcome data were not included in the published evidence set.
 - **Validity:** parsing errors, CV format variation and unsupported inference may distort candidate profiles.
 - **Privacy:** purpose, lawful basis, minimization, access, retention and deletion require jurisdiction-specific assessment.
 - **Oversight:** formal human sign-off may mask over-reliance. Review must be informed and capable of changing outcomes.
