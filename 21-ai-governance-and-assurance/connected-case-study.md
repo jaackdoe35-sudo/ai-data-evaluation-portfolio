@@ -29,8 +29,8 @@ The documented workflow extracts information from applications, compares it with
 | 4. Control design | What should prevent, detect or correct each risk? | [Control matrix](control-matrix.csv) | C-001–C-010 proposed objectives; no implementation credit |
 | 5. Assurance planning | How would each control be tested? | [Control test plan](control-test-plan.csv) | TP-001–TP-010 with procedures, samples and acceptance criteria |
 | 6. Evidence collection | What evidence exists, who should own it, and what is missing? | [Evidence register](evidence-register.csv) | E-001–E-010 with evidence status and review procedure |
-| 7. Engagement test | How does the evaluator classify the engagement test evidence? | [Engagement test records](controlled-control-evidence.json), [test runner](run_assurance_simulation.py) | Recorded classifications from the engagement test records, distinct from observations of live operations |
-| 8. Findings and remediation | What gaps require action, ownership and closure evidence? | [Test report](simulation-report.md), [remediation tracker](remediation-tracker.csv) | Exercise findings with proposed corrective actions and closure tests |
+| 7. Engagement test | How does the evaluator classify the engagement test evidence? | [Engagement test records](controlled-control-evidence.json), [test runner](run_engagement_evidence_test.py) | Recorded classifications from the engagement test records, distinct from observations of live operations |
+| 8. Findings and remediation | What gaps require action, ownership and closure evidence? | [Test report](engagement-evidence-test-report.md), [remediation tracker](remediation-tracker.csv) | Engagement-test findings with proposed corrective actions and closure tests |
 | 9. Assurance conclusion | What can be stated without overstating the evidence? | [Assurance workpaper](assurance-workpaper.md) and [report](assurance-report.md) | Client governance and assurance work completed; independent system assurance not established |
 
 ## Risk-to-control traceability
@@ -56,7 +56,7 @@ The proposed gate sequence is: define purpose and accountable ownership; assess 
 
 The client-engagement test evaluates the assessment records against ten control rules defined for the engagement. It records how the runner classifies the evidence supplied for the assessment. These results must not be confused with live operational evidence or independent testing of deployed controls.
 
-The test illustrates evidence-to-control reasoning: missing ownership remains a finding; incomplete lineage, retention or deletion evidence does not become a pass; a missed material error recorded in the engagement test is treated as a control failure in the exercise; an access test does not substitute for an incident tabletop; and an alert does not prove a pause decision or revalidation occurred.
+The test illustrates evidence-to-control reasoning: missing ownership remains a finding; incomplete lineage, retention or deletion evidence does not become a pass; a missed material error recorded in the engagement test is treated as a control failure in the engagement test; an access test does not substitute for an incident tabletop; and an alert does not prove a pause decision or revalidation occurred.
 
 ## Assurance conclusion
 
