@@ -9,7 +9,7 @@
 
 This case study asks how an organization should govern an AI-assisted workflow that extracts candidate information and prioritizes a recruiter review queue without allowing a ranking to become an unreviewed employment decision. It connects system inventory, impact assessment, risk analysis, control design, test planning, evidence tracking, controlled simulation, remediation and an evidence-bounded assurance conclusion.
 
-The work demonstrates governance documentation and traceability. It does not establish implementation, compliance or operating effectiveness.
+The client work demonstrates governance documentation and traceability. It does not, by itself, establish implementation, compliance or operating effectiveness.
 
 ## Problem and decision context
 
@@ -17,7 +17,7 @@ The client engagement considered how the organization should decide whether the 
 
 ## Scope and assumptions
 
-The documented workflow extracts information from applications, compares it with published role criteria and prioritizes a human review queue. Actual system architecture, provider, model, data, jurisdiction, owners and deployment status are deliberately unknown. Unknowns remain explicit; they are not filled with invented organizational facts.
+The documented workflow extracts information from applications, compares it with published role criteria and prioritizes a human review queue. System architecture, provider, model, data, jurisdiction, accountable owners and deployment status are not disclosed in the published evidence set. Unknowns remain explicit; they are not filled with invented organizational facts.
 
 ## Governance lifecycle and artifact traceability
 
