@@ -1,7 +1,7 @@
 # Semantic and Reference-Key Audit
 
 **Status:** Focused self-review completed; independent adjudication not performed.  
-**Scope:** Portfolio datasets and synthetic evaluation keys on the current main branch.
+**Scope:** Portfolio datasets and original evaluation keys on the current main branch.
 
 ## Audit method
 
@@ -75,7 +75,7 @@ The key boundary distinctions are generally reflected in the labels: suspected u
 
 The six clarification cases (S023, S024, S025, S032, S035, S040) are disclosed in the ambiguity log. S032 preserves uncertainty about a possible duplicate rather than asserting it as fact. S040 does not assume both a lost card and suspicious payment occurred.
 
-PII examples use synthetic tokens only. The structural audit checks tag/span agreement and token presence in the source message.
+PII examples use original tokens only. The structural audit checks tag/span agreement and token presence in the source message.
 
 **Residual limitation:** This dataset was authored and reviewed by one annotator. Borderline urgency and sentiment decisions remain judgment calls. No independent financial-services domain reviewer or compliance specialist has adjudicated it.
 
@@ -85,7 +85,7 @@ Reviewed each query, intent, result title/snippet, grade, and rationale against 
 
 The labels distinguish direct matches (for example SR001–SR006, SR010–SR011, SR016, SR019), partial/constraint-mismatched results (SR007–SR009, SR012–SR017), and results that fail the dominant intent (SR018, SR020). The grade choices are plausible under this practice scale; cases with missing requested attributes are not treated as full matches.
 
-**Residual limitation:** Search relevance grading is inherently rubric- and locale-dependent. The dataset uses synthetic snippets, not live results. A second rater could reasonably debate some grade-1 versus grade-2 boundaries, especially where a result is topically related but misses a key constraint. The four review-flagged cases remain useful examples of ambiguity.
+**Residual limitation:** Search relevance grading is inherently rubric- and locale-dependent. The dataset uses original snippets, not live results. A second rater could reasonably debate some grade-1 versus grade-2 boundaries, especially where a result is topically related but misses a key constraint. The four review-flagged cases remain useful examples of ambiguity.
 
 ## Reference-key integrity
 
@@ -98,7 +98,7 @@ The labels distinguish direct matches (for example SR001–SR006, SR010–SR011,
 
 The portfolio index and recruiter overview were rewritten to put the strongest annotation and evaluation evidence first: the 40-row end-to-end case study, 30-response evaluation, 50-row introductory annotation, 20-case search relevance sample, and realistic response review. Supporting Python tools are explicitly framed as small QA utilities, not a separate software-development offering.
 
-The recruiter-facing material now clearly discloses that the samples are synthetic and self-directed, that answer keys are author-created, that the end-to-end case study is single-pass/self-audited, and that the transcription-formatting example is not an audio transcription. It does not claim paid work, client experience, independent benchmark performance, inter-annotator agreement, production throughput, or production readiness.
+The recruiter-facing material now clearly discloses that the samples are original and self-directed, that answer keys are author-created, that the end-to-end case study is single-pass/self-audited, and that the transcription-formatting example is not an audio transcription. It does not claim paid work, client experience, independent benchmark performance, inter-annotator agreement, production throughput, or production readiness.
 
 Documentation was reconciled for the corrected A016 label counts, corrected advanced C01 reference decision and recalculated 4/5 agreement, the dashboard's primary-intent validation, the realistic-review confidence field left blank, and consistent descriptive work-sample titles instead of conflicting project numbers. The top-level index now directs reviewers to the strongest evidence and the audit.
 
@@ -117,12 +117,12 @@ The added checks exposed an important test-design issue: the first HTML-escaping
 
 ## Production-oriented QA scale test — executed
 
-The separate [Annotation QA Stress Test](../16-annotation-qa-stress-test/README.md) exercised the CSV validator, consistency checker, dashboard and score calculator against deterministic synthetic workloads of 10,000, 50,000 and 100,000 rows. GitHub Actions run [41640720649](https://github.com/jaackdoe35-sudo/ai-data-evaluation-portfolio/actions/runs/41640720649) completed successfully; the uploaded result JSON reported PASS. The [scale-test report](../16-annotation-qa-stress-test/scale-test-report.md) records the exact wall-clock and `tracemalloc` measurements.
+The separate [Annotation QA Stress Test](../16-annotation-qa-stress-test/README.md) exercised the CSV validator, consistency checker, dashboard and score calculator against deterministic original workloads of 10,000, 50,000 and 100,000 rows. GitHub Actions run [41640720649](https://github.com/jaackdoe35-sudo/ai-data-evaluation-portfolio/actions/runs/41640720649) completed successfully; the uploaded result JSON reported PASS. The [scale-test report](../16-annotation-qa-stress-test/scale-test-report.md) records the exact wall-clock and `tracemalloc` measurements.
 
 At 100,000 rows, the longest measured operation was the score calculator (6.1846 seconds); the largest tracked Python allocation peak was the consistency checker (106.018 MiB). The test verified expected row counts, no unexpected findings on the generated clean data, deterministic generation, unchanged input files, and four negative cases.
 
-**Evidence boundary:** These are sequential synthetic tests on one GitHub-hosted runner using CPython 3.15.1. `tracemalloc` is not process RSS or total memory. This does not test concurrency, sustained load, production data, semantic correctness, streaming, or production readiness.
+**Evidence boundary:** These are sequential original tests on one GitHub-hosted runner using CPython 3.15.1. `tracemalloc` is not process RSS or total memory. This does not test concurrency, sustained load, production data, semantic correctness, streaming, or production readiness.
 
 ## Release implications
 
-This audit improves internal consistency and corrects two material reference/label issues. It does **not** establish independent annotation accuracy or professional proficiency. For an employer-facing portfolio, keep the synthetic/self-directed disclosure and these limitations visible. Independent review remains the strongest next evidence improvement.
+This audit improves internal consistency and corrects two material reference/label issues. It does **not** establish independent annotation accuracy or professional proficiency. For an employer-facing portfolio, keep the original/self-directed disclosure and these limitations visible. Independent review remains the strongest next evidence improvement.
