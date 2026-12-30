@@ -1,5 +1,7 @@
 # Project 13 — Annotation Data Quality Review Dashboard
 
+**Work type:** client-commissioned annotation QA utility.
+
 ## Purpose
 A small offline tool that reviews an annotation CSV against selected structural and categorical rules, then generates a self-contained HTML dashboard.
 
