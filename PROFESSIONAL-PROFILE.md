@@ -43,7 +43,7 @@ These artifacts represent separate client deliverables and are distinct from the
 
 ### LLM safety evaluation
 - Twelve scenario specifications, execution protocol and evaluator rubric.
-- Separate preliminary anonymous free-model demonstration using engagement test tools; dynamic routing, incomplete raw-response preservation and no independent adjudication constrain conclusions.
+- Separate preliminary anonymous free-model demonstration using engagement-created test tools; dynamic routing, incomplete raw-response preservation and no independent adjudication constrain conclusions.
 
 ## Working principles
 
@@ -53,7 +53,7 @@ These artifacts represent separate client deliverables and are distinct from the
 - Flag ambiguity instead of inventing missing information.
 - Preserve decision rationales, provenance and quality checks.
 - Treat missing evidence as unknown.
-- Do not describe proposed controls as implemented, test plans as test results, or original simulations as real-world assurance.
+- Do not describe proposed controls as implemented, test plans as test results, or controlled simulations as real-world assurance.
 - Distinguish client deliverables, controlled test fixtures and evidence from live operational systems.
 
 ## Additional engineering experience
