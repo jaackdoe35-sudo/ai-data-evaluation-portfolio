@@ -8,7 +8,7 @@ A small offline tool that reviews an annotation CSV against selected structural 
 - Counts by primary intent, sentiment, urgency, PII type and clarification flag.
 - Missing required values and duplicate record IDs.
 - Invalid primary-intent, sentiment, urgency and clarification labels.
-- Mismatches between PII types and their expected synthetic redaction tokens.
+- Mismatches between PII types and their expected original redaction tokens.
 
 ## Run
 Requires Python 3 and uses only the standard library.
