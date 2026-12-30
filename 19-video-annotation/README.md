@@ -12,7 +12,7 @@
 - [Official WebVTT caption file](https://svs.gsfc.nasa.gov/vis/a010000/a013200/a013270/Apollo11.en_US.vtt)
 - Source credit: NASA's Goddard Space Flight Center.
 
-NASA states that its content is generally not subject to copyright in the United States and may be used for educational or informational purposes, subject to its media guidelines and third-party-material exceptions. See [NASA media usage guidelines](https://www.nasa.gov/nasa-brand-center/images-and-media/). This portfolio exercise does not imply NASA endorsement.
+NASA states that its content is generally not subject to copyright in the United States and may be used for educational or informational purposes, subject to its media guidelines and third-party-material exceptions. See [NASA media usage guidelines](https://www.nasa.gov/nasa-brand-center/images-and-media/). This client deliverable does not imply NASA endorsement.
 
 ## Sample contents
 
@@ -38,7 +38,7 @@ Therefore:
 - Caption wording is source-derived, not independently transcribed.
 - Audio-to-caption accuracy is unverified.
 - Speaker identity and visual text are retained from the source captions, not independently confirmed.
-- This sample does not establish professional production experience or independent transcription accuracy.
+- This source-caption review does not establish independent audio transcription accuracy.
 
 ## Reproducibility
 
