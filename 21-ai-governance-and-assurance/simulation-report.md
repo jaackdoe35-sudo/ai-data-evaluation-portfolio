@@ -6,10 +6,10 @@
 **Status:** reproducible controlled test; not an independent audit or assurance opinion.
 
 ## Scope and method
-The evaluator reads the generated evidence fixture and applies explicit control-specific predicates to ten governance controls. The expected outcomes are seeded in the fixture before execution. The script verifies that the deterministic assessment matches those expected outcomes. This tests the consistency of the exercise and evaluator code; it does not independently validate a real control environment.
+The evaluator reads the controlled evidence fixture and applies explicit control-specific predicates to ten governance controls. The expected outcomes are seeded in the fixture before execution. The script verifies that the deterministic assessment matches those expected outcomes. This tests the consistency of the exercise and evaluator code; it does not independently validate a real control environment.
 
 ## Results
-Run `python run_assurance_simulation.py` to generate the machine-readable report. Expected exercise outcomes:
+Run `python run_assurance_simulation.py` to generate the machine-readable report. Expected controlled-test classifications:
 - Pass: C-003, C-007
 - Partial: C-002, C-008, C-009, C-010
 - Fail: C-001, C-004, C-005, C-006
@@ -29,7 +29,7 @@ Run `python run_assurance_simulation.py` to generate the machine-readable report
 | SIM-F08 | C-010 | Partial | Alert received, but pause decision and revalidation are missing | Define decision authority and pause criteria; record response and rerun evaluation before resumption |
 
 ## Priority and conclusion
-C-001, C-004, C-005 and C-006 are the highest-priority exercise findings because accountability, risk ownership, human oversight and model evaluation evidence are foundational to a defensible recruitment system. No real-world risk severity or legal conclusion is assigned.
+C-001, C-004, C-005 and C-006 are the highest-priority fixture findings because accountability, risk ownership, human oversight and model evaluation evidence are foundational to a defensible recruitment system. No real-world risk severity or legal conclusion is assigned.
 
 **Bounded conclusion:** the generated evidence fixture contains four seeded control failures and four partial-control gaps. The evaluator script reproduces the expected classifications. The controlled test demonstrates the ability to inspect structured evidence, identify gaps, formulate findings and recommend closure evidence. The seeded fixture results are not a substitute for direct testing of deployed controls and do not establish operating effectiveness or an independent audit opinion.
 
