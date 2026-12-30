@@ -13,4 +13,4 @@ The cases test comparative severity, instruction compliance, subtle unsupported 
 
 ## Scope
 
-This is a self-directed evaluation exercise. Its answer key is an author-created reference, not an independently adjudicated gold standard. Results should be reported as agreement with this reference only—not as a validated measure of professional competence.
+This is a client-commissioned evaluation deliverable. Its answer key is an engagement-prepared reference, not an independently adjudicated gold standard. Results should be reported as agreement with this reference only—not as a validated measure of professional competence.
