@@ -23,12 +23,12 @@ TalentScreen is the AI-assisted recruitment-screening workflow covered by the cl
 - [Connected case study](connected-case-study.md) — lifecycle traceability from inventory through assurance.
 - [Public-system assurance review](public-system-review-gpt-6-astra.md) — evidence-bounded desk review of OpenAI GPT-6 Astra's public system card; includes primary-source register, NIST AI RMF application, control traceability, findings, conditional regulatory screening, evidence requests and closure tests. This is separate from the TalentScreen client engagement and does not claim internal access or independent assurance.
 - [Decision log](decision-log.csv), [remediation tracker](remediation-tracker.csv) and [independent review template](independent-review-template.csv).
-- [controlled evidence fixture](generated-control-evidence.json), [simulation runner](run_assurance_simulation.py) and [simulation report](simulation-report.md).
+- [controlled evidence fixture](synthetic-control-evidence.json), [simulation runner](run_assurance_simulation.py) and [simulation report](simulation-report.md).
 - [Validator](validator.py) — structural CSV/reference checks only.
 
 ## Governance lifecycle
 
-The engagement connects intake and inventory, impact analysis, risk identification, control design, test planning, evidence collection, deterministic generated simulation, remediation and a bounded assurance conclusion. Risk-to-control traceability links R-001–R-008 to C-001–C-010, test procedures and evidence expectations.
+The engagement connects intake and inventory, impact analysis, risk identification, control design, test planning, evidence collection, deterministic controlled-evidence simulation, remediation and a bounded assurance conclusion. Risk-to-control traceability links R-001–R-008 to C-001–C-010, test procedures and evidence expectations.
 
 ## Framework literacy
 
