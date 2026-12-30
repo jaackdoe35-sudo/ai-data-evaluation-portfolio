@@ -7,7 +7,7 @@
 
 ## Executive summary
 
-This client engagement examined how the organization should govern an AI-assisted workflow that extracts candidate information and prioritizes a recruiter review queue without allowing a ranking to become an unreviewed employment decision. It connects system inventory, impact assessment, risk analysis, control design, test planning, evidence tracking, controlled simulation, remediation and an evidence-bounded assurance conclusion.
+This client engagement examined how the organization should govern an AI-assisted workflow that extracts candidate information and prioritizes a recruiter review queue without allowing a ranking to become an unreviewed employment decision. It connects system inventory, impact assessment, risk analysis, control design, test planning, evidence tracking, controlled fixture testing, remediation and an evidence-bounded assurance conclusion.
 
 The client work demonstrates governance documentation and traceability. It does not, by itself, establish implementation, compliance or operating effectiveness.
 
@@ -29,7 +29,7 @@ The documented workflow extracts information from applications, compares it with
 | 4. Control design | What should prevent, detect or correct each risk? | [Control matrix](control-matrix.csv) | C-001–C-010 proposed objectives; no implementation credit |
 | 5. Assurance planning | How would each control be tested? | [Control test plan](control-test-plan.csv) | TP-001–TP-010 with procedures, samples and acceptance criteria |
 | 6. Evidence collection | What evidence exists, who should own it, and what is missing? | [Evidence register](evidence-register.csv) | E-001–E-010 with evidence status and review procedure |
-| 7. Simulated test | What would a test conclude if seeded evidence were supplied? | [Controlled fixture](controlled-control-evidence.json), [runner](run_assurance_simulation.py) | Deterministic classifications of seeded controlled test data, not observations from live operations |
+| 7. Controlled fixture test | How does the evaluator classify the seeded test evidence? | [Controlled fixture](controlled-control-evidence.json), [runner](run_assurance_simulation.py) | Deterministic classifications of seeded controlled test data, not observations from live operations |
 | 8. Findings and remediation | What gaps require action, ownership and closure evidence? | [Simulation report](simulation-report.md), [remediation tracker](remediation-tracker.csv) | Exercise findings with proposed corrective actions and closure tests |
 | 9. Assurance conclusion | What can be stated without overstating the evidence? | [Assurance workpaper](assurance-workpaper.md) and [report](assurance-report.md) | Client governance and assurance work completed; independent system assurance not established |
 
@@ -52,7 +52,7 @@ The proposed roles—business sponsor, AI governance lead, HR process owner, pri
 
 The proposed gate sequence is: define purpose and accountable ownership; assess impact and risk; map controls to risks and tests; inspect implementation evidence before assigning operating credit; block positive readiness conclusions while critical questions remain unresolved; reassess material changes; and obtain independent review before making assurance claims.
 
-## Controlled simulation and observed outcome
+## Controlled fixture test and observed outcome
 
 The deterministic simulation evaluates a deliberately seeded evidence fixture against ten control rules defined for the engagement. It tests whether the runner classifies the supplied fixture as designed. The fixture is a controlled test input; its results must not be confused with live operational evidence or independent testing of deployed controls.
 
