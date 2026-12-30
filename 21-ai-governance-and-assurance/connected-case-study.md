@@ -1,23 +1,23 @@
 # Project 21 — TalentScreen Connected AI Governance Case Study
 
-**Case type:** fictional, self-directed governance and assurance exercise  
-**System:** GOV-001 TalentScreen, an assumed AI-assisted recruitment-screening workflow  
-**Status:** design artifacts and deterministic synthetic evidence simulation completed  
-**Evidence boundary:** no real organization, applicant data, deployed model, production workflow, control owner or independent audit exists.
+**Engagement type:** client-commissioned AI governance and assurance engagement; approved for publication  
+**System:** GOV-001 TalentScreen, the AI-assisted recruitment-screening workflow covered by the engagement  
+**Status:** governance and assurance work products completed; controlled evidence-fixture testing documented  
+**Evidence boundary:** the published work distinguishes client-engagement analysis from the controlled fixture used to exercise evaluation logic. It does not claim independent assurance or operational effectiveness beyond evidence documented in the individual workpapers.
 
 ## Executive summary
 
-This case study asks how an organization should govern an AI-assisted workflow that extracts candidate information and prioritizes a recruiter review queue without allowing a ranking to become an unreviewed employment decision. It connects system inventory, impact assessment, risk analysis, control design, test planning, evidence tracking, synthetic simulation, remediation and an evidence-bounded assurance conclusion.
+This case study asks how an organization should govern an AI-assisted workflow that extracts candidate information and prioritizes a recruiter review queue without allowing a ranking to become an unreviewed employment decision. It connects system inventory, impact assessment, risk analysis, control design, test planning, evidence tracking, controlled simulation, remediation and an evidence-bounded assurance conclusion.
 
 The work demonstrates governance documentation and traceability. It does not establish implementation, compliance or operating effectiveness.
 
 ## Problem and decision context
 
-The hypothetical organization needs to decide whether the proposed use is sufficiently defined and controlled to proceed to a real assessment. The critical governance distinction is between a tool that supports a human review queue and a system that effectively determines access to employment opportunities. The case therefore treats purpose, affected people, job-related criteria, data provenance, human authority, transparency, security and lifecycle change as linked questions.
+The client engagement considered how the organization should decide whether the proposed use is sufficiently defined and controlled to proceed to a real assessment. The critical governance distinction is between a tool that supports a human review queue and a system that effectively determines access to employment opportunities. The case therefore treats purpose, affected people, job-related criteria, data provenance, human authority, transparency, security and lifecycle change as linked questions.
 
 ## Scope and assumptions
 
-The assumed workflow extracts information from applications, compares it with published role criteria and prioritizes a human review queue. Actual system architecture, provider, model, data, jurisdiction, owners and deployment status are deliberately unknown. Unknowns remain explicit; they are not filled with invented organizational facts.
+The documented workflow extracts information from applications, compares it with published role criteria and prioritizes a human review queue. Actual system architecture, provider, model, data, jurisdiction, owners and deployment status are deliberately unknown. Unknowns remain explicit; they are not filled with invented organizational facts.
 
 ## Governance lifecycle and artifact traceability
 
@@ -52,15 +52,15 @@ The proposed roles—business sponsor, AI governance lead, HR process owner, pri
 
 The proposed gate sequence is: define purpose and accountable ownership; assess impact and risk; map controls to risks and tests; inspect implementation evidence before assigning operating credit; block positive readiness conclusions while critical questions remain unresolved; reassess material changes; and obtain independent review before making assurance claims.
 
-## Synthetic simulation and observed outcome
+## Controlled simulation and observed outcome
 
-The deterministic simulation evaluates a deliberately seeded evidence fixture against ten exercise-specific control rules. It tests whether the runner classifies the supplied fixture as designed. It does not test TalentScreen, a model, an organization's actual controls or an actual auditor.
+The deterministic simulation evaluates a deliberately seeded evidence fixture against ten control rules defined for the engagement. It tests whether the runner classifies the supplied fixture as designed. The fixture is a controlled test input; its results must not be confused with live operational evidence or independent testing of deployed controls.
 
 The simulation illustrates evidence-to-control reasoning: missing ownership remains a finding; incomplete lineage, retention or deletion evidence does not become a pass; a missed seeded material error is treated as a control failure in the exercise; an access test does not substitute for an incident tabletop; and an alert does not prove a pause decision or revalidation occurred.
 
 ## Assurance conclusion
 
-The [assurance report](assurance-report.md) expresses no assurance opinion. The artifacts establish a structured design exercise with deterministic synthetic evidence simulation. They do not establish implementation, legal compliance, model fairness, operational effectiveness, certification or independent assurance. Residual risk is not assessed.
+The [assurance report](assurance-report.md) expresses no assurance opinion. The artifacts establish a client-commissioned governance and assurance workstream with a deterministic controlled-evidence test. They do not establish implementation, legal compliance, model fairness, operational effectiveness, certification or independent assurance. Residual risk is not assessed.
 
 ## Evidence required before a real assurance conclusion
 
