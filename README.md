@@ -6,7 +6,7 @@
 
 **Target roles:** AI Data Annotator · AI Response Evaluator · LLM Evaluator · Search Relevance Evaluator · Annotation Quality Reviewer · AI Quality Analyst · Junior AI Governance / Risk & Assurance Analyst.
 
-This repository presents paid, client-commissioned work across AI data quality, annotation, evaluation, security testing, governance, risk and assurance. The materials include client deliverables, evaluation records, controlled test scenarios, harnesses and supporting QA tools. Client-identifying details are withheld where required; the published work reflects engagements authorized for disclosure.
+This repository presents client-commissioned work across AI data quality, annotation, evaluation, security testing, governance, risk and assurance. The materials include client deliverables, evaluation records, controlled test scenarios, harnesses and supporting QA tools. Separately identified public-system reviews are independent desk reviews, not part of the TalentScreen client engagement. Client-identifying details are withheld where required; the published client work reflects engagements authorized for disclosure.
 
 ## Recruiter starting points
 - [Professional profile](PROFESSIONAL-PROFILE.md)
@@ -51,7 +51,7 @@ These engagements are professional work and must not be described as original po
 These are modest rule-based tools supporting data quality, not a separate software-development service claim.
 
 ## Evidence boundaries
-The project artifacts represent client-commissioned work. Controlled fixtures, mock adapters and test records describe methods used within particular engagements. The AI governance work is a client-commissioned engagement, and its assessment records, analysis and deliverables are part of that work.
+The AI evaluation and governance engagement artifacts represent client-commissioned work. Controlled fixtures, mock adapters and test records describe methods used within those engagements, not the authenticity of the work. The public-system review is separately identified and is not part of the TalentScreen client engagement.
 
 Governance framework mappings are thematic and evidence-scoped; they do not establish implementation, conformity, certification or legal compliance. The governance case is a client-commissioned engagement. Its assessment records and test execution are documented as client work products; they are not represented as direct observations of controls operating in a deployed environment. The published work does not claim control implementation, operating effectiveness or an independent audit where supporting evidence is not included. The EU AI Act analysis is conditional, not legal advice.
 
