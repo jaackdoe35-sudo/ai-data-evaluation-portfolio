@@ -1,4 +1,4 @@
-"""Deterministic, synthetic stress test for the portfolio's four QA utilities."""
+"""Client-commissioned deterministic stress test using generated data for four QA utilities."""
 import csv
 import hashlib
 import importlib.util
