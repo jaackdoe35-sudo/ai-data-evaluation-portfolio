@@ -1,11 +1,11 @@
 # Findings Report — End-to-End Support Message Annotation
 ## Executive summary
-A 40-record original support-message dataset was annotated using a predefined taxonomy. Each row contains a primary intent, sentiment, urgency, original PII tag, clarification flag, and evidence-based rationale. Implemented schema checks returned zero issues.
+A 40-record engagement-prepared support-message dataset was annotated using a predefined taxonomy. Each row contains a primary intent, sentiment, urgency, PII tag, clarification flag, and evidence-based rationale. Implemented schema checks returned zero issues.
 ## Key observations
 1. The schema separates intent from sentiment and urgency, avoiding the assumption that negative sentiment automatically means urgent.
 2. The taxonomy distinguishes adjacent routes such as suspected fraud vs merchant dispute, transfer cancellation vs transfer reversal, and withdrawal-limit inquiry vs limit-change request.
 3. Six records were flagged for clarification rather than forcing a narrow label unsupported by the text.
-4. original PII placeholders were identified without using real personal information.
+4. PII placeholder tokens were identified without using real personal information.
 5. Each annotation includes a concise rationale to make decisions inspectable.
 ## What this demonstrates
 - Translating a task into a structured schema.
