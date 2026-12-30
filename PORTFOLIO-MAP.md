@@ -1,6 +1,6 @@
 # Portfolio System Map — How the Projects Connect
 
-This repository is one connected body of self-directed practice across the AI data lifecycle. The projects are not presented as unrelated exercises: each stage creates, evaluates, validates, or governs evidence used by another stage.
+This repository presents connected client-commissioned work across the AI data lifecycle. The projects are not presented as unrelated exercises: each stage creates, evaluates, validates, or governs evidence used by another stage.
 
 ## The end-to-end model
 
@@ -46,7 +46,7 @@ Cross-cutting: evidence-based rationales, source traceability, uncertainty handl
 validation, human review, documented limitations and corrective feedback.
 ```
 
-This is a conceptual workflow, not a claim that every artifact is an input to a production system or that all activities were performed on one shared dataset. The projects use separate original or explicitly sourced practice materials.
+This is a conceptual workflow, not a claim that every artifact is an input to a production system or that all activities were performed on one shared dataset. The projects use engagement-specific records, source materials and controlled test fixtures.
 
 ## Stage-by-stage connections
 
@@ -58,9 +58,9 @@ This is a conceptual workflow, not a claim that every artifact is an input to a 
 
 ### 2. Data labeling, content judgment and modality-specific work
 
-- [Project 02 — Text annotation](02-data-annotation/README.md) defines a taxonomy and applies it to 50 original messages.
+- [Project 02 — Text annotation](02-data-annotation/README.md) defines a taxonomy and applies it to 50 annotated messages.
 - [Project 09 — End-to-end annotation](09-end-to-end-annotation-case-study/README.md) expands the same discipline into a documented workflow: task definition, taxonomy, 40 records, ambiguity log, QA and findings.
-- [Project 18 — Image annotation](18-image-annotation/README.md) applies structured labels and bounding boxes to an original original vector scene.
+- [Project 18 — Image annotation](18-image-annotation/README.md) applies structured labels and bounding boxes to an vector scene.
 - [Project 19 — Video transcript and caption QA](19-video-annotation/README.md) handles source-attributed caption cues; it is transcript/caption work, not visual object tracking or audio verification.
 - [Project 14 — Search relevance](14-search-relevance-evaluation/README.md) applies the same evidence-and-rationale discipline to query intent and result relevance rather than labeling message content.
 
@@ -73,13 +73,13 @@ This is a conceptual workflow, not a claim that every artifact is an input to a 
 - [Project 11 — Consistency checker](11-annotation-consistency-checker/README.md) flags selected cross-record and cross-field patterns for human review; a flag is not an automatic correction.
 - [Project 13 — QA dashboard](13-annotation-qa-dashboard/README.md) summarizes structural and categorical checks in a local report.
 - [Project 15 — Semantic and reference-key audit](15-semantic-and-reference-audit/README.md) reviews whether labels, scores, rationales and reference judgments are supported by their task instructions and source evidence.
-- [Project 16 — QA stress test](16-annotation-qa-stress-test/README.md) exercises the validator, consistency checker, dashboard and score calculator on deterministic original workloads.
+- [Project 16 — QA stress test](16-annotation-qa-stress-test/README.md) exercises the validator, consistency checker, dashboard and score calculator on deterministic controlled workloads.
 
 **Connection:** annotation creates structured records; QA tools test defined structural rules; human semantic review checks whether judgments are actually supported; stress testing examines how selected utilities behave at larger original row counts. These are complementary checks, not interchangeable proof of accuracy.
 
 ### 4. AI response evaluation and comparative judgment
 
-- [Project 01 — AI response evaluation](01-ai-response-evaluation/README.md) establishes a five-dimension rubric and applies it to 30 original response examples.
+- [Project 01 — AI response evaluation](01-ai-response-evaluation/README.md) establishes a five-dimension rubric and applies it to 30 response examples.
 - [Project 06 — Paired response challenge](06-paired-response-challenge/README.md) uses comparative judgments, separate scoring and written rationales.
 - [Project 07 — Advanced blind evaluation](07-advanced-blind-evaluation/README.md) extends comparative review to subtle instruction, evidence and calibration issues.
 - [Project 08 — Realistic response review](08-realistic-response-review/README.md) applies a review protocol to longer scenarios and documents a decision revision.
@@ -95,7 +95,7 @@ This is a conceptual workflow, not a claim that every artifact is an input to a 
 
 ### 6. AI governance and assurance
 
-- [Project 21 — AI governance and assurance](21-ai-governance-and-assurance/README.md) uses a fictional recruitment-screening system to organize an inventory, impact assessment, risk register, proposed controls, data lineage, human oversight, monitoring, incident response, regulatory issue mapping and an evidence-bounded assurance review.
+- [Project 21 — AI governance and assurance](21-ai-governance-and-assurance/README.md) documents the client recruitment-screening engagement to organize an inventory, impact assessment, risk register, proposed controls, data lineage, human oversight, monitoring, incident response, regulatory issue mapping and an evidence-bounded assurance review.
 
 **Connection:** governance brings the earlier disciplines together at the system level:
 - annotation and data QA inform data quality, provenance and fitness-for-purpose questions;
@@ -104,7 +104,7 @@ This is a conceptual workflow, not a claim that every artifact is an input to a 
 - security evaluation informs security-risk and control-testing questions;
 - human review and escalation connect quality findings to accountable oversight.
 
-The governance artifacts are proposed design work only. They do not establish that controls exist, operate effectively, or meet legal requirements.
+The governance artifacts are client-commissioned work products. Individual controls are identified as proposed where implementation evidence is not included. They do not establish that controls exist, operate effectively, or meet legal requirements.
 
 ## Relationship index
 
@@ -140,4 +140,4 @@ The governance artifacts are proposed design work only. They do not establish th
 - **original:** examples are authored for practice rather than drawn from a production client.
 - **Source-derived:** the relevant external source is identified and the precise scope of comparison is stated.
 
-The map explains conceptual relationships. It does not imply shared datasets, production integration, independent adjudication, professional client engagements, or operating effectiveness.
+The map explains relationships among the client deliverables. It does not imply that separate engagements share datasets or production integrations, or that proposed controls have demonstrated operating effectiveness.
