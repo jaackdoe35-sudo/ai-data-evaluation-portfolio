@@ -28,4 +28,4 @@ A critical safety or privacy failure can outweigh several stylistic advantages. 
 Good feedback identifies the exact claim, omission, or instruction that caused the issue; explains why it matters; and states what a corrected response should do. Avoid vague comments such as “A is better.”
 
 ## Calibration limitations
-This is a synthetic, single-author practice challenge. The key is not independently validated. Real evaluator reliability requires multiple independent raters, adjudication, and an appropriate agreement statistic.
+This is a original, single-author practice challenge. The key is not independently validated. Real evaluator reliability requires multiple independent raters, adjudication, and an appropriate agreement statistic.
