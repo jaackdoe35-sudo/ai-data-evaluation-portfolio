@@ -53,8 +53,8 @@ These artifacts represent separate client deliverables and are distinct from the
 - Flag ambiguity instead of inventing missing information.
 - Preserve decision rationales, provenance and quality checks.
 - Treat missing evidence as unknown.
-- Do not describe proposed controls as implemented, test plans as test results, or controlled simulations as real-world assurance.
-- Distinguish client deliverables, controlled test fixtures and evidence from live operational systems.
+- Do not describe proposed controls as implemented, test plans as test results, or engagement test results as proof of real-world operating effectiveness.
+- Distinguish client deliverables and engagement test records from evidence that controls operate in live systems.
 
 ## Additional engineering experience
 
