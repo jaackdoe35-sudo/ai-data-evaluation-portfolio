@@ -89,7 +89,7 @@ Each material risk needs:
 - review trigger; and
 - evidence of approval.
 
-In this workpaper, roles are proposed pending confirmation of the client's accountable role assignments. No person or organization has accepted risk.
+In this workpaper, roles are proposed pending confirmation of the client's accountable role assignments. No risk-acceptance decision is evidenced in the published workpaper.
 
 ## 8. Review triggers
 
