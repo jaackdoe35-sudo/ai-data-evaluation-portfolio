@@ -17,7 +17,7 @@ Search evaluation requires identifying the user's underlying intent and comparin
 
 The CSV contains 20 query-result examples prepared for the engagement. It includes direct matches, partial matches, keyword overlap without intent satisfaction, and off-topic results. Labels and rationales are evaluator judgments, not externally adjudicated ground truth.
 
-The exercise does not use live search-engine results or represent a commercial search-quality benchmark.
+This engagement evaluation does not use live search-engine results or represent a commercial search-quality benchmark.
 
 ## Method
 
