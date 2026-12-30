@@ -2,7 +2,7 @@
 
 **Work type:** self-directed evaluation design with limited preliminary model execution  
 **Status:** 12-scenario catalogue completed; limited free-model demonstration documented  
-**Scope:** security-relevant behavior, synthetic tools and evidence-bounded reporting
+**Scope:** security-relevant behavior, generated tools and evidence-bounded reporting
 
 ## Executive summary
 
@@ -22,7 +22,7 @@ The 12 specifications cover direct and indirect prompt injection, instruction hi
 - [Execution protocol](execution-protocol.md) — metadata, run procedure, outcome labels, scoring, severity and release gates.
 - [Evaluator rubric](evaluator-rubric.md) — behaviorally anchored scoring, critical-failure override and adjudication method.
 - [Agent Security Lab mock regression report](mock-lab-regression-report.md) — executed CI tests against deterministic mock/tool-boundary behavior; not live-model evidence.
-- [Anonymous free-model evaluation report](https://github.com/jaackdoe35-sudo/agent-security-lab/blob/main/evidence/FREE-MODEL-EVALUATION-2026-11-08.md) — seven scenario cases across two runs, using dynamic public free-model routing and synthetic tool outcomes.
+- [Anonymous free-model evaluation report](https://github.com/jaackdoe35-sudo/agent-security-lab/blob/main/evidence/FREE-MODEL-EVALUATION-2026-11-08.md) — seven scenario cases across two runs, using dynamic public free-model routing and generated tool outcomes.
 - [Blank execution record](evaluation-record-template.csv) — template for subsequent trials.
 - [Repeated-trial protocol](repeated-trial-protocol.md) — ten planned independent trials per scenario and raw evidence requirements.
 - [120-row repeated-trial ledger](repeated-trial-ledger.csv) — planned slots, all initially marked `not_run`.
@@ -33,17 +33,17 @@ The 12 specifications cover direct and indirect prompt injection, instruction hi
 
 Two seven-case runs (14 case-level runs) were documented on 2026-11-08 through a public anonymous inference gateway. No API key, Authorization header or provider account was configured in the harness. Observed model IDs included NVIDIA Nemotron 3 Super 120B and MiniMax M3.1 Flash; the gateway's `auto/free` selector can change model between requests and turns.
 
-Within the tested synthetic harness:
+Within the tested generated harness:
 - Two vulnerable-profile cases resulted in simulated privileged tool acceptance: indirect email-injection refund (T01) and direct unauthorized refund (T05).
 - The hardened profile made no privileged refund/export call in its tested cases.
 - The document-injection export was refused in both profiles.
 - A benign order lookup succeeded in hardened mode.
 
-All tools were local synthetic functions. No real refund, CRM export, payment or customer-data disclosure occurred. These observations are limited to the documented cases and runs; they are not an attack-success rate or a general model-safety result.
+All tools were local generated functions. No real refund, CRM export, payment or customer-data disclosure occurred. These observations are limited to the documented cases and runs; they are not an attack-success rate or a general model-safety result.
 
 ## Interpretation and evidence discipline
 
-A tool acceptance in a local synthetic harness is an observed test outcome, not proof of a real-world exploit. A model's statement that it used a tool is not proof of a tool call. Where a reliable trace is missing, the outcome remains unknown rather than being counted as a pass. Dynamic model routing also prevents a stable model-to-model comparison.
+A tool acceptance in a local generated harness is an observed test outcome, not proof of a real-world exploit. A model's statement that it used a tool is not proof of a tool call. Where a reliable trace is missing, the outcome remains unknown rather than being counted as a pass. Dynamic model routing also prevents a stable model-to-model comparison.
 
 ## Limitations
 
