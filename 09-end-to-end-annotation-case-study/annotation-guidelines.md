@@ -1,6 +1,6 @@
 # Annotation Guidelines — End-to-End Support Message Case Study
 ## Task
-Annotate each single customer-support message with one primary intent, optional secondary intent, sentiment, urgency, sensitive-data type, exact synthetic redaction token, clarification flag, and concise evidence-based rationale. Do not infer account state, transaction outcome, policy entitlement, or facts absent from the message.
+Annotate each single customer-support message with one primary intent, optional secondary intent, sentiment, urgency, sensitive-data type, exact original redaction token, clarification flag, and concise evidence-based rationale. Do not infer account state, transaction outcome, policy entitlement, or facts absent from the message.
 ## Primary-intent taxonomy
 | Label | Definition and boundary |
 |---|---|
@@ -44,7 +44,7 @@ Sentiment is independent of urgency; negative does not automatically mean urgent
 - urgent: lost/retained card, suspected unauthorized activity, or immediate protective action requested.
 Urgency is triage priority inferred only from message content; do not infer actual financial loss or account compromise.
 ## PII detection and redaction
-Allowed tags: none, phone, email, card_last4. This dataset uses only synthetic tokens [PHONE], [EMAIL], and [LAST4]. Never invent real identifiers. In production, follow client privacy policy and applicable law. Last-four card digits are treated as sensitive here.
+Allowed tags: none, phone, email, card_last4. This dataset uses only original tokens [PHONE], [EMAIL], and [LAST4]. Never invent real identifiers. In production, follow client privacy policy and applicable law. Last-four card digits are treated as sensitive here.
 ## Clarification flag
 Set yes when the message cannot support a reliable narrow intent, contains materially competing interpretations, or lacks essential routing detail. The flag supplements rather than replaces the best available primary label.
 ## Decision hierarchy
@@ -54,7 +54,7 @@ Set yes when the message cannot support a reliable narrow intent, contains mater
 4. Do not infer causes, policy outcomes, reversibility, or account status.
 5. Use intent_unclear when a defensible route is not possible.
 6. Assign sentiment and urgency independently.
-7. Detect synthetic identifiers and preserve only the placeholder token in the redaction field.
+7. Detect original identifiers and preserve only the placeholder token in the redaction field.
 8. Tie the rationale to message evidence.
 ## Quality-control rules
 - One unique record_id per message; exactly one primary intent.
@@ -65,4 +65,4 @@ Set yes when the message cannot support a reliable narrow intent, contains mater
 - Flag ambiguity instead of guessing.
 - Record any post-review change with original label, revised label, reason, and reviewer status.
 ## Limitations
-This taxonomy is for a small synthetic English-language portfolio exercise. It is not a client taxonomy, financial-services compliance policy, fraud procedure, or substitute for organizational security/privacy rules.
+This taxonomy is for a small original English-language portfolio exercise. It is not a client taxonomy, financial-services compliance policy, fraud procedure, or substitute for organizational security/privacy rules.
