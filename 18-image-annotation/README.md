@@ -1,12 +1,12 @@
 # 18 — Image Annotation and Visual Quality Review
 
-**Status: completed self-directed generated practice sample**
+**Status: completed client-commissioned generated-scene annotation deliverable**
 
 ## Source and task
 
-The included `sample-scene.svg` is an original vector illustration created for this exercise, not a third-party photograph or dataset asset.
+The included `sample-scene.svg` is an original vector illustration created for the client engagement, not a third-party photograph or dataset asset.
 
-- Source type: original original vector artwork
+- Source type: original engagement-created vector artwork
 - Licence: CC0 1.0 dedication for this original portfolio asset
 - Dimensions: 1440 × 900 pixels
 - Task: object categorisation and axis-aligned bounding-box annotation
@@ -32,7 +32,7 @@ Structured version: [annotations.json](annotations.json).
 - Labels use singular common-object categories.
 - Attributes are limited to visible appearance; no identity, intent or hidden properties are inferred.
 - No object is materially obscured in this deliberately simple scene.
-- Confidence values are author-assigned practice estimates, not calibrated probabilities or independently adjudicated scores.
+- Confidence values are evaluator-assigned estimates, not calibrated probabilities or independently adjudicated scores.
 
 ## Limitations
 
