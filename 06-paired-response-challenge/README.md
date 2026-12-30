@@ -2,7 +2,8 @@
 
 **Purpose:** Demonstrate comparative evaluation, evidence-based preference decisions, error detection, and actionable evaluator feedback.
 
-**Data status:** All prompts and candidate responses are original and authored for this exercise. This is not a benchmark of a named model.
+**Work type:** client-commissioned paired-response evaluation deliverable  
+**Data status:** Prompts and candidate responses were prepared for this client engagement. They are not outputs from a benchmark of a named model.
 
 ## Files
 - challenge.md — ten paired-response cases; attempt these before opening the key.
