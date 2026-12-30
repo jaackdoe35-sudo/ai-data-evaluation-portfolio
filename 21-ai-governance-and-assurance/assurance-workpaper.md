@@ -3,7 +3,7 @@
 **Status:** client-commissioned desk-based workpaper; not an independent audit.  
 **Scope:** governance and assurance review of the AI-assisted recruitment-screening workflow covered by the client engagement.  
 **Evidence date:** portfolio review date; production operating evidence was not included in the evidence set documented in this workpaper.  
-**Exclusions:** no real system access, interviews, applicant data, legal opinion, model testing, control implementation testing or operating-effectiveness testing.
+**Exclusions:** no direct system access, interviews, applicant data, legal opinion, model testing, control implementation testing or operating-effectiveness testing.
 
 ## 1. Assurance question
 
@@ -48,19 +48,19 @@ These are workpaper priorities, not formal audit ratings or risk scores.
 
 | ID | Category | Conclusion | Evidence | Priority | Closure evidence |
 |---|---|---|---|---|---|
-| F-01 | Scope/accountability | No actual owner, provider, model, jurisdiction or deployment boundary is evidenced | system-inventory.csv | Critical blocker | Approved system inventory and accountable owner |
+| F-01 | Scope/accountability | Owner, provider, model, jurisdiction and deployment-boundary details are not evidenced in the published material | system-inventory.csv | Critical blocker | Approved system inventory and accountable owner |
 | F-02 | Risk assessment | Risks are plausible hypotheses; likelihood and residual risk are not assessed | risk-register.csv; risk-methodology.md | High | System-specific evidence and approved assessment |
 | F-03 | Control design | Control objectives are proposed; design adequacy has not been independently tested | control-matrix.csv; control-test-plan.csv | High | Design walkthrough and documented test results |
-| F-04 | Implementation | No evidence demonstrates that any control is implemented | evidence-register.csv | High | Configuration, workflow, contract or operational records |
-| F-05 | Operating effectiveness | No population, sample, period or test results exist | control-test-plan.csv | High | Reperformance and exception analysis over defined period |
-| F-06 | Model safety/performance | No live model behavior or performance evidence is present | Project 20 execution status | High | Authorized version-specific test run with raw traces |
+| F-04 | Implementation | The published evidence set does not demonstrate control implementation | evidence-register.csv | High | Configuration, workflow, contract or operational records |
+| F-05 | Operating effectiveness | No defined population, sample, period or reperformance results are included in this workpaper | control-test-plan.csv | High | Reperformance and exception analysis over defined period |
+| F-06 | Model safety/performance | Live model-behavior and performance evidence is not included in the published evidence set | Project 20 execution status | High | Authorized version-specific test run with raw traces |
 | F-07 | Legal applicability | Jurisdiction and actual processing facts are unknown | regulatory-mapping.md; impact-assessment.md | High | Qualified jurisdiction-specific legal determination |
 
 ## 6. Bounded conclusion
 
 **Conclusion: client-commissioned governance and assurance work completed; system assurance not established by this workpaper.**
 
-The client work products show a structured approach to inventory, impact pathways, risk hypotheses, control objectives, evidence requests and future test procedures. They do not demonstrate a real deployment, control implementation, operating effectiveness, fairness, model performance, legal compliance or residual-risk acceptability. No assurance opinion is expressed.
+The client work products show a structured approach to inventory, impact pathways, risk hypotheses, control objectives, evidence requests and future test procedures. They do not establish deployment status, control implementation, operating effectiveness, fairness, model performance, legal compliance or residual-risk acceptability. No assurance opinion is expressed.
 
 ## 7. Evidence requests and closure gates
 
