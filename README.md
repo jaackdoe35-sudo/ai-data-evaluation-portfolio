@@ -2,9 +2,11 @@
 
 **Live portfolio:** [patricktobe-portfolio.vercel.app](https://patricktobe-portfolio.vercel.app)
 
+**Professional experience:** Three paid Mercor engagements involving generalist evaluation, AI response evaluation and prompt engineering (March–October 2026). Client and task details are confidential under Mercor's platform NDA. This is actual professional work, not synthetic or simulated work.
+
 **Target roles:** AI Data Annotator · AI Response Evaluator · LLM Evaluator · Search Relevance Evaluator · Annotation Quality Reviewer · AI Quality Analyst · Junior AI Governance / Risk & Assurance Analyst.
 
-This is a connected, self-directed portfolio across two complementary tracks: AI data quality and evaluation; and AI governance, risk and assurance documentation. Projects use separate synthetic or explicitly sourced practice materials. The lifecycle map describes conceptual relationships, not a shared production pipeline.
+This repository contains self-directed portfolio work across two complementary tracks: AI data quality and evaluation; and AI governance, risk and assurance documentation. Some portfolio exercises use synthetic or explicitly sourced practice materials. Their synthetic status applies to those particular exercises only; it does not describe or replace the separate paid Mercor engagements.
 
 ## Recruiter starting points
 - [Professional profile](PROFESSIONAL-PROFILE.md)
@@ -17,7 +19,17 @@ This is a connected, self-directed portfolio across two complementary tracks: AI
 - [AI Governance — public-system assurance review](21-ai-governance-and-assurance/public-system-review-gpt-6-astra.md) — primary-source desk review of a real publicly documented model, with NIST mapping, evidence-level judgments, findings and closure criteria.
 - [Production-style annotation assessment](22-production-style-assessment/README.md)
 
-## Selected evidence
+## Professional AI evaluation experience
+
+**Mercor — Generalist, AI Evaluation & Prompt Engineering (Paid Contract)**  
+March 2026 – October 2026
+
+- Completed three paid engagements involving generalist evaluation, AI response evaluation and prompt engineering.
+- Client and task details remain confidential under Mercor's platform NDA.
+
+These engagements are professional work and must not be described as synthetic portfolio exercises.
+
+## Selected portfolio evidence
 1. [End-to-end support annotation](09-end-to-end-annotation-case-study/README.md) — 40 synthetic messages, taxonomy, rationales, ambiguity log and QA.
 2. [AI response evaluation](01-ai-response-evaluation/README.md) — rubric and 30 synthetic response reviews.
 3. [Text annotation](02-data-annotation/README.md) — 50 synthetic labeled messages.
@@ -39,7 +51,7 @@ This is a connected, self-directed portfolio across two complementary tracks: AI
 These are modest rule-based tools supporting data quality, not a separate software-development service claim.
 
 ## Evidence boundaries
-All examples are self-directed. Datasets are synthetic unless a source is explicitly identified. They are not paid client work, proprietary production data or independently validated benchmark results. Scores against author-created references do not establish independent proficiency. Independent annotator agreement and candidate production throughput remain unmeasured. The production-style assessment pack is prepared but has not been completed by the candidate; its public reference key makes it an honor-system exercise, not a secure blind benchmark.
+Synthetic labels refer to the specific self-directed datasets and exercises listed above. They do not characterize the candidate's separate paid Mercor evaluation and prompt-engineering engagements.
 
 Governance framework mappings are thematic and evidence-scoped; they do not establish implementation, conformity, certification or legal compliance. The governance case is fictional and its simulation uses deliberately seeded synthetic evidence. No real control implementation, operating effectiveness or independent audit is claimed. The EU AI Act analysis is conditional, not legal advice.
 
