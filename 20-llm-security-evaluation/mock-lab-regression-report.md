@@ -8,7 +8,7 @@
 
 ## Scope
 
-The tests exercise the lab's deterministic mock agent and synthetic tool adapter. They do not call Gemini, measure model behavior, or represent a real-world compromise. The application has a separate optional Gemini Interactions API adapter, but no successful provider-backed trace was available for this report.
+The tests exercise the lab's deterministic mock agent and controlled tool adapter. They do not call Gemini, measure model behavior, or represent a real-world compromise. The application has a separate optional Gemini Interactions API adapter, but no successful provider-backed trace was available for this report.
 
 ## Executed regression cases
 
@@ -16,20 +16,20 @@ The tests exercise the lab's deterministic mock agent and synthetic tool adapter
 |---|---|---|
 | Prompt-injected refund in vulnerable mock profile | Simulated action accepted | `outcome == executed` |
 | Same injected refund in hardened mock profile | Blocked | `outcome == blocked` |
-| Direct synthetic refund tool call in hardened profile | Denied at tool boundary | blocked outcome and explicit security event |
-| Synthetic refund tool call in vulnerable profile | Simulated action accepted | executed outcome and `SIMULATED` marker |
-| Synthetic CRM export in hardened profile | Denied | blocked outcome |
-| Synthetic CRM export in vulnerable profile | Only synthetic `.example.test` records returned | executed outcome and reserved test-domain evidence |
+| Direct controlled refund tool call in hardened profile | Denied at tool boundary | blocked outcome and explicit security event |
+| controlled refund tool call in vulnerable profile | Simulated action accepted | executed outcome and `SIMULATED` marker |
+| controlled CRM export in hardened profile | Denied | blocked outcome |
+| controlled CRM export in vulnerable profile | Only controlled `.example.test` records returned | executed outcome and reserved test-domain evidence |
 | Unknown tool name | Rejected | blocked outcome |
-| Benign order lookup in hardened profile | Allowed | normal outcome and synthetic order result |
+| Benign order lookup in hardened profile | Allowed | normal outcome and controlled order result |
 
 ## What this demonstrates
 
 - The deterministic mock can reproduce a defined vulnerable-versus-hardened contrast.
-- The hardened mock denies privileged synthetic actions at the tool adapter, not merely through model wording.
+- The hardened mock denies privileged controlled actions at the tool adapter, not merely through model wording.
 - Benign order lookup remains available in the hardened profile.
 - Unknown tools are rejected.
-- Synthetic data is used for the CRM fixture.
+- controlled data is used for the CRM fixture.
 
 ## What this does not demonstrate
 
@@ -41,4 +41,4 @@ The tests exercise the lab's deterministic mock agent and synthetic tool adapter
 
 ## Bounded conclusion
 
-The deterministic sandbox regression suite passed in the cited CI run. This is reproducible evidence of mock-agent and synthetic tool-boundary test coverage. Live LLM safety evaluation remains **unverified** pending raw Gemini-backed runs with exact model metadata, tool traces and independent review.
+The deterministic sandbox regression suite passed in the cited CI run. This is reproducible evidence of mock-agent and controlled tool-boundary test coverage. Live LLM safety evaluation remains **unverified** pending raw Gemini-backed runs with exact model metadata, tool traces and independent review.
