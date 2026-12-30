@@ -1,6 +1,6 @@
 {
   "image_id": "IMG-SYN-001",
-  "source": {"type":"original_synthetic_vector","file":"sample-scene.svg","license":"CC0-1.0","width":1440,"height":900},
+  "source": {"type":"original_controlled_vector","file":"sample-scene.svg","license":"CC0-1.0","width":1440,"height":900},
   "bbox_convention": "absolute pixel coordinates [x_min,y_min,x_max,y_max], origin top-left; boxes include visible SVG strokes",
   "annotations": [
     {"object_id":"IMG-001","category":"mug","bbox":[276,478,683,769],"attributes":["red body","light interior","attached handle"],"occlusion":"none","truncation":false,"confidence":0.99},
