@@ -1,8 +1,8 @@
 # Project 14 — Search and Content Relevance Evaluation
 
 **Work type:** self-directed search-judgment exercise  
-**Status:** completed synthetic practice sample  
-**Dataset:** 20 synthetic query-result examples  
+**Status:** completed original practice sample  
+**Dataset:** 20 original query-result examples  
 **Scale:** four relevance grades (0–3)
 
 ## Executive summary
@@ -15,7 +15,7 @@ Search evaluation requires identifying the user's underlying intent and comparin
 
 ## Data and scope
 
-The CSV contains 20 synthetic query-result examples authored for this portfolio. It includes direct matches, partial matches, keyword overlap without intent satisfaction, and off-topic results. Labels and rationales are author-created practice judgments, not externally adjudicated ground truth.
+The CSV contains 20 original query-result examples authored for this portfolio. It includes direct matches, partial matches, keyword overlap without intent satisfaction, and off-topic results. Labels and rationales are author-created practice judgments, not externally adjudicated ground truth.
 
 The exercise does not use live search-engine results or represent a commercial search-quality benchmark.
 
@@ -49,7 +49,7 @@ The schema checks establish structural completeness only. They do not independen
 
 ## Limitations and evidence boundary
 
-This is a small synthetic practice exercise. It does not use live search-engine results, measure ranking quality, establish inter-rater agreement, or demonstrate production search-evaluator performance. A real evaluation task may supply a different relevance scale, locale, freshness requirement or policy; follow the task-specific rubric over this sample protocol.
+This is a small original practice exercise. It does not use live search-engine results, measure ranking quality, establish inter-rater agreement, or demonstrate production search-evaluator performance. A real evaluation task may supply a different relevance scale, locale, freshness requirement or policy; follow the task-specific rubric over this sample protocol.
 
 ## Next validation that would strengthen the work
 
