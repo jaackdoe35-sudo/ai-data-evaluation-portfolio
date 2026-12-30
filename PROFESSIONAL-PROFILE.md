@@ -8,7 +8,7 @@ AI data quality, professional AI evaluation and prompt engineering, AI agent sec
 
 I have completed paid contract engagements involving generalist evaluation, AI response evaluation and prompt engineering. I have also delivered client-commissioned work across structured annotation, search relevance, quality assurance, LLM security evaluation and AI risk/control documentation.
 
-My approach emphasizes instruction fidelity, evidence-based judgment, source traceability, explicit uncertainty, proportionate conclusions and a clear distinction between professional client work, independent research, and author-created practice materials.
+My approach emphasizes instruction fidelity, evidence-based judgment, source traceability, explicit uncertainty, proportionate conclusions and a clear distinction between client deliverables, controlled test materials and evidence from live operational systems.
 
 ## Professional AI evaluation experience
 
@@ -27,7 +27,7 @@ The paid engagements are actual professional work. They are not original portfol
 - **Data annotation:** 40-record support-message annotation case study with taxonomy, labels, rationales, clarification flags and a documented self-audit.
 - **AI response evaluation:** 30 prompt/response examples reviewed using a five-dimension rubric with severity labels and evidence-linked rationales.
 - **Search relevance:** 20 query-result cases assessed using a four-level relevance scale.
-- **Quality assurance:** rule-based validation utilities and a documented original scale test up to 100,000 rows, with environment and measurement limitations.
+- **Quality assurance:** rule-based validation utilities and a documented controlled scale test up to 100,000 rows, with environment and measurement limitations.
 
 These artifacts represent separate client deliverables and are distinct from the three Mercor engagements listed above.
 
