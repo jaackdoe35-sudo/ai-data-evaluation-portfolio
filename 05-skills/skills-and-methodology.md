@@ -1,6 +1,6 @@
 # Skills and Working Methodology
 
-This document describes the methods demonstrated in this practice portfolio. It does not claim formal certification or paid work experience.
+This document describes methods applied across the client-commissioned annotation, evaluation and QA deliverables in this repository. It does not claim formal certification.
 
 ## Demonstrated skills
 
@@ -35,7 +35,7 @@ This document describes the methods demonstrated in this practice portfolio. It 
 - CSV-compatible spreadsheet tools for inspecting tabular annotations.
 - Markdown for guidelines, reports, and documentation.
 
-No proprietary evaluation platform, client dataset, or paid annotation tool is represented as having been used.
+The documented work does not claim use of a proprietary evaluation platform or paid annotation tool. Dataset provenance and tool use are stated at the individual engagement level.
 
 ## Professional principles
 
@@ -44,4 +44,4 @@ No proprietary evaluation platform, client dataset, or paid annotation tool is r
 - Protect personal and confidential information.
 - Never fabricate missing source details.
 - Separate observed facts from interpretations.
-- Disclose original data and methodological limitations.
+- Disclose data provenance and methodological limitations.
