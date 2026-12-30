@@ -1,6 +1,6 @@
 # Portfolio System Map — How the Projects Connect
 
-This repository presents connected client-commissioned work across the AI data lifecycle. The projects are not presented as unrelated exercises: each stage creates, evaluates, validates, or governs evidence used by another stage.
+This repository presents connected paid, client-commissioned work across the AI data lifecycle. The projects are not presented as unrelated exercises: each stage creates, evaluates, validates, or governs evidence used by another stage.
 
 ## The end-to-end model
 
