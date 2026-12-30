@@ -1,4 +1,4 @@
-decision_id,stage,decision_question,proposed_exercise_position,decision_owner_role,required_evidence,status,dependency_or_trigger
+decision_id,stage,decision_question,proposed_engagement_position,decision_owner_role,required_evidence,status,dependency_or_trigger
 D-001,Intake,Is the system boundary sufficiently defined?,Keep GOV-001 limited to extraction and recruiter queue prioritization; autonomous rejection is out of scope,Business sponsor and AI governance lead,Approved purpose and system boundary,proposed_not_approved,Before risk assessment
 D-002,Accountability,Can the case proceed with no named owner?,No; retain owner as unknown and treat accountability evidence as a blocking gap,Business sponsor,Named accountable owner and approval record,proposed_not_approved,Before design gate
 D-003,Impact,Can ranking be treated as low impact because a human makes the final decision?,No; assess practical influence on employment opportunity and reviewer behavior,AI governance lead and HR process owner,Workflow evidence and affected-person analysis,proposed_not_approved,Before impact gate
