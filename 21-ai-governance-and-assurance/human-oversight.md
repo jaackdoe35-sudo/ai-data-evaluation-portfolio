@@ -1,4 +1,4 @@
-# Human Oversight Design — TalentScreen (fictional)
+# Human Oversight Design — TalentScreen (client engagement)
 
 **Status:** Proposed workflow. No actual reviewer, interface, training or decision record exists.
 
