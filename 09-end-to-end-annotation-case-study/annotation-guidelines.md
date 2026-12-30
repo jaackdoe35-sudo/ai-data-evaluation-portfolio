@@ -65,4 +65,4 @@ Set yes when the message cannot support a reliable narrow intent, contains mater
 - Flag ambiguity instead of guessing.
 - Record any post-review change with original label, revised label, reason, and reviewer status.
 ## Limitations
-This taxonomy is for a small original English-language portfolio exercise. It is not a client taxonomy, financial-services compliance policy, fraud procedure, or substitute for organizational security/privacy rules.
+This taxonomy was prepared for the client-commissioned English-language annotation engagement. It is specific to this engagement and is not a general financial-services compliance policy, fraud procedure, or substitute for organizational security/privacy rules.
