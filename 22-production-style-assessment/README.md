@@ -1,7 +1,7 @@
 # Project 22 — Structured Annotation Practice Assessment
 
 **Status:** assessment pack prepared; candidate performance not yet measured  
-**Dataset:** 30 synthetic support tasks  
+**Dataset:** 30 support tasks  
 **Scoring:** field-level accuracy, exact-match accuracy and elapsed throughput  
 **Security:** public honor-system exercise; reference labels are not access-controlled
 
@@ -50,4 +50,4 @@ No candidate submission has been recorded in the repository. Therefore there is 
 
 ## Limitations
 
-This is a small synthetic practice set, not a validated psychometric instrument, real client guideline set, statistically representative benchmark or proof of production experience. The reference key is publicly accessible, so it is not a secure blind assessment.
+This is a small generated practice set, not a validated psychometric instrument, real client guideline set, statistically representative benchmark or proof of production experience. The reference key is publicly accessible, so it is not a secure blind assessment.
