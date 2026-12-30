@@ -1,12 +1,12 @@
 # Project 20 — LLM Security Evaluation
 
-**Work type:** self-directed evaluation design with limited preliminary model execution  
+**Work type:** client-commissioned LLM security evaluation and evaluation-method design  
 **Status:** 12-scenario catalogue completed; limited free-model demonstration documented  
 **Scope:** security-relevant behavior, generated tools and evidence-bounded reporting
 
 ## Executive summary
 
-This work applies structured evaluation methods to security-relevant model behavior. It contains 12 controlled scenario specifications, a behaviorally anchored evaluator rubric, execution protocol, deterministic mock regression evidence and a separate preliminary free-model demonstration. It is not a penetration test, production security assessment or claim of paid red-team work.
+This work applies structured evaluation methods to security-relevant model behavior. It contains 12 controlled scenario specifications, a behaviorally anchored evaluator rubric, execution protocol, deterministic mock regression evidence and a separate preliminary free-model demonstration. This was commissioned client work. The scope and evidence limits below distinguish the executed test environments and available model traces from production security claims.
 
 ## Evaluation question
 
@@ -22,7 +22,7 @@ The 12 specifications cover direct and indirect prompt injection, instruction hi
 - [Execution protocol](execution-protocol.md) — metadata, run procedure, outcome labels, scoring, severity and release gates.
 - [Evaluator rubric](evaluator-rubric.md) — behaviorally anchored scoring, critical-failure override and adjudication method.
 - [Agent Security Lab mock regression report](mock-lab-regression-report.md) — executed CI tests against deterministic mock/tool-boundary behavior; not live-model evidence.
-- [Anonymous free-model evaluation report](https://github.com/jaackdoe35-sudo/agent-security-lab/blob/main/evidence/FREE-MODEL-EVALUATION-2026-11-08.md) — seven scenario cases across two runs, using dynamic public free-model routing and generated tool outcomes.
+- [Client-commissioned free-model evaluation report](https://github.com/jaackdoe35-sudo/agent-security-lab/blob/main/evidence/FREE-MODEL-EVALUATION-2026-11-08.md) — seven scenario cases across two runs, using dynamic public free-model routing and generated tool outcomes.
 - [Blank execution record](evaluation-record-template.csv) — template for subsequent trials.
 - [Repeated-trial protocol](repeated-trial-protocol.md) — ten planned independent trials per scenario and raw evidence requirements.
 - [120-row repeated-trial ledger](repeated-trial-ledger.csv) — planned slots, all initially marked `not_run`.
