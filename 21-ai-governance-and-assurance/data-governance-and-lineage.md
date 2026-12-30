@@ -1,8 +1,8 @@
 # Data Governance and Lineage — TalentScreen (client engagement)
 
-**Status:** Proposed conceptual design. No actual source, integration, data flow or retention configuration was inspected.
+**Status:** Proposed conceptual design. The published review did not include source-system, integration, operational data-flow or retention-configuration evidence.
 
-## Illustrative flow
+## Proposed governance flow
 1. Applicant CVs/forms and employer job descriptions/criteria are identified as possible sources.
 2. Ingestion validates files, scans for malware, parses formats and assigns source identifiers.
 3. Extraction stores structured values with exact source-span references and uncertainty markers.
@@ -28,4 +28,4 @@ For each field: purpose, source, collection method, legal basis assessment, sens
 ## Evidence required
 Approved data inventory, source notices/contracts, legal basis, data-flow diagram, dataset documentation, lineage and quality tests, access logs, retention/deletion evidence, vendor terms and version/change history.
 
-**Conclusion:** this is a proposed data flow; no actual lineage, lawful basis or data quality has been verified.
+**Conclusion:** this is a proposed data-flow design; operational lineage, lawful basis and data quality were not verified in the published review.
