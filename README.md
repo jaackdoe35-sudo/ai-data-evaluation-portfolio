@@ -2,7 +2,7 @@
 
 **Live portfolio:** [patricktobe.vercel.app](https://patricktobe.vercel.app)
 
-**Professional experience:** Three paid Mercor engagements involving generalist evaluation, AI response evaluation and prompt engineering (March–October 2026). Client and task details are confidential under Mercor's platform NDA. This is actual professional work, not original or simulated work.
+**Professional experience:** Three paid Mercor engagements involving generalist evaluation, AI response evaluation and prompt engineering (March–October 2026). Client and task details are confidential under Mercor's platform NDA. These are paid professional engagements; client and task details remain confidential under Mercor's platform NDA.
 
 **Target roles:** AI Data Annotator · AI Response Evaluator · LLM Evaluator · Search Relevance Evaluator · Annotation Quality Reviewer · AI Quality Analyst · Junior AI Governance / Risk & Assurance Analyst.
 
