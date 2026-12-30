@@ -1,6 +1,6 @@
 # Evaluation and Monitoring Plan — TalentScreen (client engagement)
 
-**Status:** Proposed only. No model, dataset, baseline, telemetry or production environment exists.
+**Status:** Proposed only. Model/version, dataset, baseline, telemetry and production-environment details are not included in the published evidence set.
 
 | Dimension | Candidate measures | Evidence required |
 |---|---|---|
@@ -20,4 +20,4 @@ Each release: regression suite. Weekly: ingestion failures, access anomalies and
 ## Pause triggers
 Define numeric thresholds from baseline evidence and approved impact tolerances. Until then, pause/restrict use for unexplained error increase, credible disparate-impact signal, unsupported candidate attributes, broken source traceability, failed access/deletion control, security incident, missing version provenance or loss of human override. Do not invent thresholds.
 
-**Evidence status:** no measured results, baselines, thresholds or drift data exist. This is a plan, not performance evidence.
+**Evidence status:** measured results, baselines, thresholds and drift data are not included in the published evidence set.. This is a plan, not performance evidence.
