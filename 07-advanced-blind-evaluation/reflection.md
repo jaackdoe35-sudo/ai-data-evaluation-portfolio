@@ -26,7 +26,7 @@ Completed the five-case Advanced Blind Evaluation in `07-advanced-blind-evaluati
 
 ## Scope and limitations
 
-This was a self-directed practice exercise using synthetic cases and an answer key written by the portfolio author. The 4/5 figure measures preference agreement with the corrected author-created reference key only. It is not an independently adjudicated benchmark, a statistically reliable proficiency measure, proof of professional qualification, or evidence of paid work.
+This was a self-directed practice exercise using original cases and an answer key written by the portfolio author. The 4/5 figure measures preference agreement with the corrected author-created reference key only. It is not an independently adjudicated benchmark, a statistically reliable proficiency measure, proof of professional qualification, or evidence of paid work.
 
 The written-rationale review was qualitative. C01's recorded preference and explanation did not identify A as materially better; C05 required a follow-up before the mathematical issue was fully articulated. No independent reviewer validated the judgments.
 
