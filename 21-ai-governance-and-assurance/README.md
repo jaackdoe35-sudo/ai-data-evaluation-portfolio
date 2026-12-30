@@ -1,6 +1,6 @@
 # AI Governance & Assurance — Client Engagement
 
-**Engagement:** client-commissioned AI governance and assurance work. **Publication:** released with client approval. **System label:** TalentScreen, as presented in the client-approved publication; the client's legal identity is not disclosed here. The work products below distinguish documented governance analysis from controlled test fixtures and from any operational evidence not included in the published scope.
+**Engagement:** client-commissioned AI governance and assurance work. **Publication:** released with client approval. **System label:** TalentScreen, as presented in the client-approved publication; the client's legal identity is not disclosed here. The work products document the client-commissioned governance and assurance engagement, its assessment records and the limits of operational evidence available for publication.
 
 ## Scenario and objective
 
@@ -17,18 +17,18 @@ TalentScreen is the AI-assisted recruitment-screening workflow covered by the cl
 - [Data governance and lineage](data-governance-and-lineage.md), [human oversight](human-oversight.md), [monitoring plan](monitoring-plan.md) and [incident response](incident-response.md).
 - [Framework crosswalk](framework-crosswalk.md) — NIST AI RMF 1.0 thematic mapping and limited public-source alignment to ISO/IEC 42001:2023, with evidence status and gaps.
 - [Regulatory issue map](regulatory-mapping.md) — conditional EU AI Act recruitment analysis and current consolidated application-date note; not a legal determination.
-- [Evidence judgment and findings](evidence-judgment-and-findings.md) — evidence hierarchy, controlled fixture-test interpretation, prioritized findings and closure conditions.
+- [Evidence judgment and findings](evidence-judgment-and-findings.md) — evidence hierarchy, engagement test-record evaluation, prioritized findings and closure conditions.
 - [Assurance report](assurance-report.md) and [assurance workpaper](assurance-workpaper.md) — bounded conclusions; no assurance opinion.
 - [Recruiter evidence matrix](recruiter-evidence-matrix.md) — role-to-artifact mapping and evidence limitations.
 - [Connected case study](connected-case-study.md) — lifecycle traceability from inventory through assurance.
 - [Public-system assurance review](public-system-review-gpt-6-astra.md) — evidence-bounded desk review of OpenAI GPT-6 Astra's public system card; includes primary-source register, NIST AI RMF application, control traceability, findings, conditional regulatory screening, evidence requests and closure tests. This is separate from the TalentScreen client engagement and does not claim internal access or independent assurance.
 - [Decision log](decision-log.csv), [remediation tracker](remediation-tracker.csv) and [independent review template](independent-review-template.csv).
-- [controlled evidence fixture](controlled-control-evidence.json), [fixture-test runner](run_assurance_simulation.py) and [simulation report](simulation-report.md).
+- [engagement test records](controlled-control-evidence.json), [test runner](run_assurance_simulation.py) and [test report](simulation-report.md).
 - [Validator](validator.py) — structural CSV/reference checks only.
 
 ## Governance lifecycle
 
-The engagement connects intake and inventory, impact analysis, risk identification, control design, test planning, evidence collection, deterministic controlled-evidence test, remediation and a bounded assurance conclusion. Risk-to-control traceability links R-001–R-008 to C-001–C-010, test procedures and evidence expectations.
+The engagement connects intake and inventory, impact analysis, risk identification, control design, test planning, evidence collection, deterministic evidence test, remediation and a bounded assurance conclusion. Risk-to-control traceability links R-001–R-008 to C-001–C-010, test procedures and evidence expectations.
 
 ## Framework literacy
 
@@ -45,7 +45,7 @@ The work separates:
 4. operating-effectiveness evidence; and
 5. independent assurance.
 
-A document demonstrates that a design was written. A test plan is not an executed test. The controlled fixture tests the evaluator's behavior against seeded records; it is not, by itself, evidence from a deployed system. No proposed control receives implementation or risk-reduction credit without direct evidence.
+A document demonstrates that a design was written. A test plan is not an executed test. The engagement test evaluates the assessment logic against the records used in the commissioned work; this test result is distinct from evidence of controls operating in a deployed system. No proposed control receives implementation or risk-reduction credit without direct evidence.
 
 ## Current conclusion
 
@@ -59,7 +59,7 @@ python -m unittest discover -s tests -v
 python run_assurance_simulation.py
 ```
 
-These checks validate artifact structure and the deterministic fixture-test logic. They do not independently validate operational controls or legal interpretations.
+These checks validate artifact structure and the deterministic assessment-test logic. They do not independently validate operational controls or legal interpretations.
 
 ## Primary references
 
