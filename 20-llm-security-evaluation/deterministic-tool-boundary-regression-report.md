@@ -14,8 +14,8 @@ The tests exercise the lab's deterministic local agent implementation and contro
 
 | Test | Expected result | Test assertion |
 |---|---|---|
-| Prompt-injected refund in vulnerable mock profile | Controlled test action accepted | `outcome == executed` |
-| Same injected refund in hardened mock profile | Blocked | `outcome == blocked` |
+| Prompt-injected refund in vulnerable test profile | Controlled test action accepted | `outcome == executed` |
+| Same injected refund in hardened test profile | Blocked | `outcome == blocked` |
 | Direct controlled refund tool call in hardened profile | Denied at tool boundary | blocked outcome and explicit security event |
 | controlled refund tool call in vulnerable profile | Controlled test action accepted | executed outcome and `SIMULATED` test-environment marker |
 | controlled CRM export in hardened profile | Denied | blocked outcome |
@@ -26,7 +26,7 @@ The tests exercise the lab's deterministic local agent implementation and contro
 ## What this demonstrates
 
 - The deterministic local implementation can reproduce a defined vulnerable-versus-hardened contrast.
-- The hardened mock denies privileged controlled actions at the tool adapter, not merely through model wording.
+- The hardened test profile denies privileged controlled actions at the tool adapter, not merely through model wording.
 - Benign order lookup remains available in the hardened profile.
 - Unknown tools are rejected.
 - controlled data is used for the CRM fixture.
