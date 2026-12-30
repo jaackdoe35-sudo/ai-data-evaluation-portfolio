@@ -75,7 +75,7 @@ This is a conceptual workflow, not a claim that every artifact is an input to a 
 - [Project 15 — Semantic and reference-key audit](15-semantic-and-reference-audit/README.md) reviews whether labels, scores, rationales and reference judgments are supported by their task instructions and source evidence.
 - [Project 16 — QA stress test](16-annotation-qa-stress-test/README.md) exercises the validator, consistency checker, dashboard and score calculator on deterministic controlled workloads.
 
-**Connection:** annotation creates structured records; QA tools test defined structural rules; human semantic review checks whether judgments are actually supported; stress testing examines how selected utilities behave at larger original row counts. These are complementary checks, not interchangeable proof of accuracy.
+**Connection:** annotation creates structured records; QA tools test defined structural rules; human semantic review checks whether judgments are actually supported; stress testing examines how selected utilities behave at larger controlled workload sizes. These are complementary checks, not interchangeable proof of accuracy.
 
 ### 4. AI response evaluation and comparative judgment
 
@@ -133,11 +133,11 @@ The governance artifacts are client-commissioned work products. Individual contr
 
 ## How to read the portfolio responsibly
 
-- **Observed / completed practice:** use only where the repository contains the actual sample or test record.
+- **Completed client work:** use only where the repository contains the actual deliverable or test record.
 - **Documented:** a process or judgment is described in an artifact.
 - **Proposed:** a control or future process is designed but not implemented.
 - **Not tested / not run:** no effectiveness result is claimed.
-- **original:** examples are authored for practice rather than drawn from a production client.
+- **Engagement-prepared:** materials created or adapted as part of the client deliverable; controlled test records remain distinct from live production evidence.
 - **Source-derived:** the relevant external source is identified and the precise scope of comparison is stated.
 
 The map explains relationships among the client deliverables. It does not imply that separate engagements share datasets or production integrations, or that proposed controls have demonstrated operating effectiveness.
