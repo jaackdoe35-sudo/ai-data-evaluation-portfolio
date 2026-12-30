@@ -29,7 +29,7 @@ The documented workflow extracts information from applications, compares it with
 | 4. Control design | What should prevent, detect or correct each risk? | [Control matrix](control-matrix.csv) | C-001–C-010 proposed objectives; no implementation credit |
 | 5. Assurance planning | How would each control be tested? | [Control test plan](control-test-plan.csv) | TP-001–TP-010 with procedures, samples and acceptance criteria |
 | 6. Evidence collection | What evidence exists, who should own it, and what is missing? | [Evidence register](evidence-register.csv) | E-001–E-010 with evidence status and review procedure |
-| 7. Simulated test | What would a test conclude if seeded evidence were supplied? | [Controlled fixture](synthetic-control-evidence.json), [runner](run_assurance_simulation.py) | Deterministic exercise classifications, not observations of a real system |
+| 7. Simulated test | What would a test conclude if seeded evidence were supplied? | [Controlled fixture](controlled-control-evidence.json), [runner](run_assurance_simulation.py) | Deterministic exercise classifications, not observations of a real system |
 | 8. Findings and remediation | What gaps require action, ownership and closure evidence? | [Simulation report](simulation-report.md), [remediation tracker](remediation-tracker.csv) | Exercise findings with proposed corrective actions and closure tests |
 | 9. Assurance conclusion | What can be stated without overstating the evidence? | [Assurance workpaper](assurance-workpaper.md) and [report](assurance-report.md) | Design exercise completed; real system assurance not established |
 
